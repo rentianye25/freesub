@@ -15,33 +15,33 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub",
       "server": "195.238.126.20",
+      "server_port": 9008,
+      "method": "aes-256-cfb",
+      "password": "y9VURyNzJWNRYEGQ"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub",
+      "server": "195.238.126.20",
       "server_port": 9086,
       "method": "aes-256-cfb",
       "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9012,
+      "server_port": 9045,
       "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 04 🔒 - sub",
-      "server": "195.238.126.20",
-      "server_port": 9002,
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "password": "Lp27rqyJq72bZsqX"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9045,
+      "server_port": 9011,
       "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "shadowsocks",
@@ -55,9 +55,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9008,
+      "server_port": 9002,
       "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
+      "password": "b8KkNDjEd5QqFyRm"
     },
     {
       "type": "selector",
@@ -67,7 +67,7 @@
         "🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub",
-        "🇱🇹 立陶宛 (Lithuania) 04 🔒 - sub",
+        "🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 06 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub"
@@ -80,7 +80,7 @@
         "🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub",
-        "🇱🇹 立陶宛 (Lithuania) 04 🔒 - sub",
+        "🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 06 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub"

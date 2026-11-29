@@ -5,34 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 🔓2 - sub
-  server: 68.183.227.4
-  port: 8080
+  server: 149.88.107.74
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 02 🔓2 - sub
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 03 🔓2 - sub
   server: 149.88.106.73
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 04 🔓2 - sub
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 05 🔓2 - sub
+- name: 🇸🇬 新加坡 (Singapore) 03 🔓2 - sub
   server: 149.88.23.207
   port: 18000
   udp: true
@@ -40,35 +26,28 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 04 🔓2 - sub
+  server: 128.199.172.224
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 05 🔓2 - sub
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 06 🔓2 - sub
-  server: 149.88.107.74
+  server: 149.88.107.47
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 07 🔓2 - sub
-  server: 68.183.235.122
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 08 🔓2 - sub
-  server: 68.183.227.236
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 09 🔓2 - sub
-  server: leviko-sg3063.shopingggg.ir
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 10 🔓2 - sub
   server: 149.88.23.202
   port: 18000
   udp: true
@@ -76,48 +55,57 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 08 🔓2 - sub
+  server: 68.183.227.4
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 09 🔓2 - sub
+  server: 149.88.106.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 10 🔓2 - sub
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 11 🔓2 - sub
-  server: 68.183.227.45
+  server: 68.183.235.122
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 12 🔓2 - sub
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 13 🔓2 - sub
   server: 128.1.186.73
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 14 🔓2 - sub
-  server: 128.1.186.132
+- name: 🇸🇬 新加坡 (Singapore) 13 🔓2 - sub
+  server: 68.183.227.236
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 15 🔓2 - sub
-  server: 47.84.226.221
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 14 🔓2 - sub
+  server: 138.2.73.238
+  port: 50160
   udp: true
-  type: vless
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 16 🔓2 - sub
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 15 🔓2 - sub
   server: 206.206.78.36
   port: 443
   udp: true
@@ -130,20 +118,35 @@ proxies:
     short-id: 133a3f10a1581047
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 16 🔓2 - sub
+  server: 128.1.186.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 17 🔓2 - sub
-  server: 134.185.81.5
-  port: 47881
+  server: 47.84.226.221
+  port: 443
   udp: true
   type: vless
-  uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4
-    short-id: 38d72071
-  servername: www.tesla.com
-  client-fingerprint: ios
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: chrome
 - name: 🇸🇬 新加坡 (Singapore) 18 🔓2 - sub
+  server: 86.38.247.109
+  port: 2087
+  udp: true
+  type: trojan
+  password: sshs8_6481354771
+  sni: ul-singapore1.09vpn.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 19 🔓2 - sub
   server: 140.245.113.33
   port: 443
   udp: true
@@ -156,34 +159,27 @@ proxies:
     short-id: c940a3b6d60b8611
   servername: learn.microsoft.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 19 🔓2 - sub
-  server: 138.2.73.238
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: f87376e17da040ed04c9665ce8972930
-  sni: www.bing.com
-  skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 20 🔓2 - sub
-  server: 138.2.89.249
-  port: 443
+  server: 8.222.172.146
+  port: 54327
   udp: true
-  type: hysteria2
-  password: d042d150716709bb778cc73889cddb02
-  sni: www.bing.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 309502c4a8df10b46fb976d4a8c43f42
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
 - name: 🇸🇬 新加坡 (Singapore) 21 🔓2 - sub
-  server: 139.180.221.53
+  server: 172.104.48.194
   port: 443
   udp: true
   type: vless
-  uuid: 2b30d0df-6ebe-4aed-9bad-b7c554e35e1d
+  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
   tls: true
   reality-opts:
-    public-key: plfXwkb-ewI6iibJBTRmPnf8eqPId1BfdArMIm3_mB4
-    short-id: 2f6f6f87
+    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
+    short-id: b0af872e
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -192,40 +188,6 @@ proxies:
     headers:
       Host: itunes.apple.com
 - name: 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
-  server: 149.28.152.20
-  port: 443
-  udp: true
-  type: vless
-  uuid: e17ca473-bd02-4fe6-873f-5866d729b0a3
-  tls: true
-  reality-opts:
-    public-key: sli7AT0WEhYMVMARhHh-ZQMK7zHHn0cGsxw2gPhoBis
-    short-id: 107ff148
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
-  server: 172.104.186.185
-  port: 443
-  udp: true
-  type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  tls: true
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
   server: 139.162.27.96
   port: 2096
   udp: true
@@ -240,31 +202,16 @@ proxies:
     path: /free-server.techsonic.dev
     headers:
       Host: free-server.techsonic.dev
-- name: 🇸🇬 新加坡 (Singapore) 25 🔓1 - sub
-  server: 43.159.41.66
-  port: 8443
-  udp: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  tls: true
-  servername: senflarelink-node-il65vh.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-il65vh.pages.dev
-- name: 🇸🇬 新加坡 (Singapore) 26 🔓2 - sub
-  server: 139.180.215.25
+- name: 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
+  server: 172.104.48.162
   port: 443
   udp: true
   type: vless
-  uuid: bbc20d3e-0391-48f1-ad72-90a6802f728e
+  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
   tls: true
   reality-opts:
-    public-key: ybu5pFdSV23WsnMNhbpa8TwV6TJd6NLZ6HX-ggww61A
-    short-id: 83f673ba
+    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+    short-id: 9360f0d0
   servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
@@ -272,21 +219,17 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 27 🔓2 - sub
-  server: 43.134.187.97
-  port: 8443
+- name: 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
+  server: support.zoom.us
+  port: 80
   udp: true
   type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  tls: true
-  servername: senflarelink-node-2ott2x.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  uuid: 5b551a75-d320-4233-88f8-c46dc496eecc
   network: ws
   ws-opts:
-    path: /flow=
+    path: /
     headers:
-      Host: senflarelink-node-2ott2x.pages.dev
+      Host: highspeed.sahanwickramasinghe.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -316,9 +259,6 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 25 🔓1 - sub
-  - 🇸🇬 新加坡 (Singapore) 26 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 27 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -348,8 +288,5 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 25 🔓1 - sub
-  - 🇸🇬 新加坡 (Singapore) 26 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 27 🔓2 - sub
 rules:
 - MATCH,PROXIES

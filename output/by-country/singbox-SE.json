@@ -14,7 +14,7 @@
     {
       "type": "vmess",
       "tag": "🇸🇪 瑞典 (Sweden) 02 🔓2 - sub",
-      "server": "138.199.55.230",
+      "server": "62.93.166.184",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -45,8 +45,21 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 🔓2 - sub",
+      "server": "138.199.55.230",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 🔓1 - sub",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 🔓1 - sub",
       "server": "5.178.109.174",
       "server_port": 14430,
       "uuid": "80de563a-cac8-40ea-8cb0-4cb082dd92f9",
@@ -59,19 +72,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 🔓2 - sub",
-      "server": "62.93.166.184",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -79,8 +79,8 @@
         "🇸🇪 瑞典 (Sweden) 01 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 02 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 03 🔓2 - sub",
-        "🇸🇪 瑞典 (Sweden) 04 🔓1 - sub",
-        "🇸🇪 瑞典 (Sweden) 05 🔓2 - sub"
+        "🇸🇪 瑞典 (Sweden) 04 🔓2 - sub",
+        "🇸🇪 瑞典 (Sweden) 05 🔓1 - sub"
       ]
     },
     {
@@ -90,8 +90,8 @@
         "🇸🇪 瑞典 (Sweden) 01 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 02 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 03 🔓2 - sub",
-        "🇸🇪 瑞典 (Sweden) 04 🔓1 - sub",
-        "🇸🇪 瑞典 (Sweden) 05 🔓2 - sub"
+        "🇸🇪 瑞典 (Sweden) 04 🔓2 - sub",
+        "🇸🇪 瑞典 (Sweden) 05 🔓1 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

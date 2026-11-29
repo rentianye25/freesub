@@ -4,70 +4,77 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇸 西班牙 (Spain) 01 🔓2 - sub
+- name: 🇪🇸 西班牙 (Spain) 01 🔓1 - sub
   server: 5.188.181.201
-  port: 9031
+  port: 9040
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
-- name: 🇪🇸 西班牙 (Spain) 02 🔓2 - sub
+  password: p9z5BVADH2YFs3MN
+- name: 🇪🇸 西班牙 (Spain) 02 🔒 - sub
+  server: 5.188.181.201
+  port: 9025
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: XPtzA9sCug3SPR4c
+- name: 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
   server: 5.188.181.201
   port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: S7KwUu7yBy58S3Ga
-- name: 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
+- name: 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
   server: 5.188.181.201
   port: 9027
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: EXN3S3eQpjE7EJu8
-- name: 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
+- name: 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
+  server: 5.188.181.201
+  port: 9019
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
+- name: 🇪🇸 西班牙 (Spain) 06 🔓2 - sub
   server: 5.188.181.201
   port: 9020
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: BNmAXXxAHYpTRdzu
-- name: 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
-  server: 5.188.181.201
-  port: 9003
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-- name: 🇪🇸 西班牙 (Spain) 06 🔓2 - sub
-  server: 5.188.181.201
-  port: 9014
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
 - name: 🇪🇸 西班牙 (Spain) 07 🔓2 - sub
   server: 5.188.181.201
-  port: 9000
+  port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: a3GFYt36Sm82Vys9
+  password: U6qnYRhfyDmn8sgn
 - name: 🇪🇸 西班牙 (Spain) 08 🔓2 - sub
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 09 🔓2 - sub
   server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 09 🔓2 - sub
+  server: 108.181.121.170
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 (Spain) 10 🔓2 - sub
+  server: 108.181.71.154
+  port: 15996
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
+- name: 🇪🇸 西班牙 (Spain) 11 🔓2 - sub
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -79,35 +86,13 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 11 🔓2 - sub
-  server: 194.58.60.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
-  tls: true
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: c5548af15927b698
-  servername: node43.lmdscdn.ru
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: livestreamcontent
-- name: 🇪🇸 西班牙 (Spain) 12 🔓2 - sub
-  server: 5.188.181.201
-  port: 9019
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 (Spain) 01 🔓2 - sub
-  - 🇪🇸 西班牙 (Spain) 02 🔓2 - sub
+  - 🇪🇸 西班牙 (Spain) 01 🔓1 - sub
+  - 🇪🇸 西班牙 (Spain) 02 🔒 - sub
   - 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
@@ -117,14 +102,13 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 10 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 11 🔓2 - sub
-  - 🇪🇸 西班牙 (Spain) 12 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 (Spain) 01 🔓2 - sub
-  - 🇪🇸 西班牙 (Spain) 02 🔓2 - sub
+  - 🇪🇸 西班牙 (Spain) 01 🔓1 - sub
+  - 🇪🇸 西班牙 (Spain) 02 🔒 - sub
   - 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
@@ -134,6 +118,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 10 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 11 🔓2 - sub
-  - 🇪🇸 西班牙 (Spain) 12 🔓2 - sub
 rules:
 - MATCH,PROXIES
