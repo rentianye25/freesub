@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   server: 217.30.10.44
-  port: 9076
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   server: 217.30.10.44
-  port: 9062
+  port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
   server: 217.30.10.44
   port: 9099
@@ -27,89 +27,26 @@ proxies:
   password: 7heRqkPG3hg4UnRm
 - name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
   server: 217.30.10.44
-  port: 9052
+  port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
+  password: S7KwUu7yBy58S3Ga
 - name: 🇵🇱 波兰 (Poland) 05 🔓2 - sub
   server: 217.30.10.44
-  port: 9063
+  port: 9006
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: aQqJbtwFGcCCaeL3
+  password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 06 🔓2 - sub
   server: 217.30.10.44
-  port: 9071
+  port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
+  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 07 🔓2 - sub
-  server: 177.202.76.30
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  servername: lesson14.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
-  server: 201.58.178.197
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-  servername: lesson4.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 09 🔓2 - sub
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
-  server: 48.102.174.147
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
-    short-id: 4e1a1a1c3d18869e
-  servername: lesson15.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
-  server: 201.58.178.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  servername: lesson2.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 12 🔓2 - sub
   server: 201.58.178.236
   port: 443
   udp: true
@@ -122,8 +59,8 @@ proxies:
     short-id: d14566fcec627162
   servername: lesson1.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 13 🔓2 - sub
-  server: lesson3.schoolpizorbz.xyz
+- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+  server: 48.102.174.147
   port: 443
   udp: true
   type: vless
@@ -131,10 +68,60 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M
-    short-id: fda0df7561508080
-  servername: lesson3.schoolpizorbz.xyz
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+  servername: lesson15.schoolpizorbz.xyz
   client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 09 🔓2 - sub
+  server: 177.202.76.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+  servername: lesson14.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+  server: 201.58.178.207
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: fd417540c0fab072
+  servername: lesson2.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  server: 45.194.66.177
+  port: 443
+  udp: true
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  server: 201.58.178.197
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  servername: lesson4.schoolpizorbz.xyz
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -152,7 +139,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 10 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
-  - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -170,6 +156,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 10 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
-  - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
 rules:
 - MATCH,PROXIES
