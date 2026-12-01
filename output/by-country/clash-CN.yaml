@@ -4,24 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇴 挪威 (Norway) 01 🔓2 - sub
-  server: 185.213.23.63
-  port: 990
+- name: 🇨🇳 CN 01 🔒 - sub
+  server: 150.242.244.116
+  port: 2648
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+  type: vmess
+  uuid: ad298d1d-2ae9-46fa-895c-f0401f38b02c
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 (Norway) 01 🔓2 - sub
+  - 🇨🇳 CN 01 🔒 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 (Norway) 01 🔓2 - sub
+  - 🇨🇳 CN 01 🔒 - sub
 rules:
 - MATCH,PROXIES
