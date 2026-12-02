@@ -12,8 +12,20 @@
       "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇷🇴 罗马尼亚 (Romania) 02 🔓2 - sub",
+      "server": "185.156.44.99",
+      "server_port": 443,
+      "password": "gf1:gfhysteria2024",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 🔓2 - sub",
       "server": "46.28.67.55",
       "server_port": 443,
       "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
@@ -33,23 +45,11 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 🔓2 - sub",
-      "server": "185.156.44.99",
-      "server_port": 443,
-      "password": "gf1:gfhysteria2024",
-      "tls": {
-        "enabled": true,
-        "server_name": "185.156.44.99",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇷🇴 罗马尼亚 (Romania) 04 🔓2 - sub",
-      "server": "pawuk.belka.tv",
+      "server": "168.113.253.145",
       "server_port": 443,
-      "uuid": "c7ed6b2d-7496-474d-8814-2959ff256d80",
+      "uuid": "2765f87d-9245-4109-9b29-b3750c8dce49",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
