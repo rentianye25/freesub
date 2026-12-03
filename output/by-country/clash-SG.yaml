@@ -5,104 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 🔓2 - sub
-  server: 104.25.0.1
-  port: 8080
+  server: 149.88.106.73
+  port: 19999
   udp: true
-  type: vless
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  network: ws
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 (Singapore) 02 🔓2 - sub
-  server: 57.129.130.34
-  port: 52014
-  udp: true
-  type: vless
-  uuid: dbd6583b-cea2-4c81-8da7-d4a62108edbe
-  tls: true
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 03 🔓2 - sub
-  server: 57.129.130.10
-  port: 52014
-  udp: true
-  type: vless
-  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
-  tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 04 🔓2 - sub
-  server: 57.129.130.57
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 5cf5ed7b-6032-44a6-b008-f33fbc82530a
-  tls: true
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 05 🔓2 - sub
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 06 🔓2 - sub
-  server: 149.88.107.47
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 07 🔓2 - sub
-  server: 149.88.106.74
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 08 🔓2 - sub
-  server: 129.150.59.74
-  port: 14384
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-- name: 🇸🇬 新加坡 (Singapore) 09 🔓2 - sub
-  server: 68.183.227.4
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 10 🔓2 - sub
-  server: 68.183.227.45
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 11 🔓2 - sub
   server: 149.88.23.202
   port: 18000
   udp: true
@@ -110,6 +19,69 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 03 🔓2 - sub
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 04 🔓2 - sub
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 05 🔓2 - sub
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 06 🔓2 - sub
+  server: 149.88.106.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 07 🔓2 - sub
+  server: 149.88.107.74
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬 新加坡 (Singapore) 08 🔓2 - sub
+  server: 128.199.172.224
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 09 🔓2 - sub
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 10 🔓2 - sub
+  server: 129.150.59.74
+  port: 14384
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+- name: 🇸🇬 新加坡 (Singapore) 11 🔓2 - sub
+  server: 68.183.227.4
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 (Singapore) 12 🔓2 - sub
   server: 149.88.23.207
   port: 18000
@@ -119,80 +91,6 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇸🇬 新加坡 (Singapore) 13 🔓2 - sub
-  server: 149.88.106.73
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 (Singapore) 14 🔓2 - sub
-  server: 128.199.172.224
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 15 🔓2 - sub
-  server: 185.125.103.62
-  port: 8082
-  udp: true
-  type: vless
-  uuid: 20d44edd-fccd-4b52-926b-956b693c6aa3
-  tls: true
-  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 16 🔓2 - sub
-  server: 178.105.133.160
-  port: 4443
-  udp: true
-  type: vless
-  uuid: d43249eb-f80a-49a8-b2ed-9ddb08a448c7
-  tls: true
-  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 17 🔓2 - sub
-  server: 5.75.195.83
-  port: 56879
-  udp: true
-  type: vless
-  uuid: 57706df6-58d8-4441-b7e3-bfb266b3aa8d
-  tls: true
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 18 🔓2 - sub
-  server: 31.56.227.253
-  port: 443
-  udp: true
-  type: vless
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  tls: true
-  servername: wallweb8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
-- name: 🇸🇬 新加坡 (Singapore) 19 🔓2 - sub
   server: 107.191.53.86
   port: 4798
   udp: true
@@ -207,7 +105,121 @@ proxies:
     path: /@Marisa_kristifp=chrome
     headers:
       Host: d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 20 🔓1 - sub
+- name: 🇸🇬 新加坡 (Singapore) 14 🔓2 - sub
+  server: 107.191.53.86
+  port: 4798
+  udp: true
+  type: vless
+  uuid: 07a5f594-cd6c-4e96-abed-a0a39cbbfa9f
+  tls: true
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 15 🔓2 - sub
+  server: 154.31.112.237
+  port: 26418
+  udp: true
+  type: vless
+  uuid: 6e2d24ab-a0c7-4913-88f3-34d4ef83adc2
+  tls: true
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 16 🔓2 - sub
+  server: 107.191.53.86
+  port: 4798
+  udp: true
+  type: vless
+  uuid: 82cbbe11-47eb-493c-a71e-6a654e4c9024
+  tls: true
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 17 🔓2 - sub
+  server: 47.84.226.221
+  port: 443
+  udp: true
+  type: vless
+  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
+    short-id: e1c483f9d4437d42
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 18 🔓2 - sub
+  server: 68.183.227.236
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 19 🔓2 - sub
+  server: 128.1.186.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 20 🔓2 - sub
+  server: 149.88.107.51
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 21 🔓2 - sub
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
+  server: 8.222.172.146
+  port: 54327
+  udp: true
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /pages
+- name: 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
+  server: 206.206.78.36
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
+    short-id: 133a3f10a1581047
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
   server: 178.105.133.160
   port: 4443
   udp: true
@@ -222,77 +234,15 @@ proxies:
     path: /@Marisa_kristi
     headers:
       Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 21 🔓2 - sub
-  server: 68.183.235.240
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
-  server: 128.1.186.132
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
-  server: 47.84.226.221
+- name: 🇸🇬 新加坡 (Singapore) 25 🔓2 - sub
+  server: 37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com
   port: 443
   udp: true
-  type: vless
-  uuid: 49b91402-f8e3-4390-9d7b-b7eddc2684a4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gVQsvRtzd77zlvKW4Gk0dAOJNPRa7cfN1-jVe_AJ8Bo
-    short-id: e1c483f9d4437d42
-  servername: www.samsung.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
-  server: 68.183.235.122
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 25 🔓2 - sub
-  server: 68.183.227.236
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: hysteria2
+  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
+  sni: 37d6e9a8-tpneo0-truoje-1uni.sg7.hyhuawei.com
+  skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 26 🔓2 - sub
-  server: 128.1.186.73
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 (Singapore) 27 🔓2 - sub
-  server: 8.222.172.146
-  port: 54327
-  udp: true
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /pages
-- name: 🇸🇬 新加坡 (Singapore) 28 🔓2 - sub
-  server: 149.88.107.51
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 (Singapore) 29 🔓2 - sub
   server: 203.27.107.67
   port: 52014
   udp: true
@@ -305,189 +255,28 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 30 🔓2 - sub
-  server: b6ed6d0d-tpneo0-u10a65-1os43.sg7.hyhuawei.com
-  port: 443
+- name: 🇸🇬 新加坡 (Singapore) 27 🔓1 - sub
+  server: dog-sg.kunlun01dns.com
+  port: 21028
+  udp: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 (Singapore) 28 🔓2 - sub
+  server: 138.2.73.238
+  port: 50160
   udp: true
   type: hysteria2
-  password: 96c798f6-4645-11ee-b8a1-f23c9164ca5d
-  sni: b6ed6d0d-tpneo0-u10a65-1os43.sg7.hyhuawei.com
+  password: f87376e17da040ed04c9665ce8972930
+  sni: 138.2.73.238
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 31 🔓2 - sub
-  server: 206.206.78.36
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3f0c894-0f76-4683-a751-6a93da8fd14d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ
-    short-id: 133a3f10a1581047
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 32 🔓2 - sub
-  server: 149.88.106.72
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 33 🔓2 - sub
-  server: 85.206.161.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
-  tls: true
-  servername: wallweb8.pages.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: wallweb8.pages.dev
-- name: 🇸🇬 新加坡 (Singapore) 34 🔓2 - sub
-  server: 140.245.113.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: f4ca59b2-767d-3425-8dfc-95a96a0e6802
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY
-    short-id: c940a3b6d60b8611
-  servername: learn.microsoft.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 35 🔓2 - sub
-  server: 172.104.48.194
-  port: 443
-  udp: true
-  type: vless
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-  tls: true
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: b0af872e
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 36 🔓2 - sub
-  server: 172.104.186.185
-  port: 443
-  udp: true
-  type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
-  tls: true
-  reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: b29516da
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 37 🔓2 - sub
-  server: 172.104.186.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: eafa7d0d-db1c-4c91-8fd8-587cd218008e
-  tls: true
-  reality-opts:
-    public-key: dT50iKOzQz2utAi1tcwsU86hbaS78JeDY_xST0nP5D4
-    short-id: aea01663
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 38 🔓2 - sub
-  server: 139.162.20.241
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7f0270f9-1abc-4c4f-960d-0a23e32f1eb8
-  tls: true
-  reality-opts:
-    public-key: fG1u2AZj5pgSNWO3MBmkoY6K61xBwnuYX3_z1fSeR0o
-    short-id: 640c807d
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 39 🔓2 - sub
-  server: 172.104.48.162
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-  tls: true
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: 9360f0d0
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇸🇬 新加坡 (Singapore) 40 🔓2 - sub
-  server: 139.162.27.96
-  port: 2096
-  udp: true
-  type: vless
-  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
-  tls: true
-  servername: free-server.techsonic.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /free-server.techsonic.dev
-    headers:
-      Host: free-server.techsonic.dev
-- name: 🇸🇬 新加坡 (Singapore) 41 🔓2 - sub
-  server: 45.77.241.190
-  port: 8441
-  udp: true
-  type: vless
-  uuid: b3ddac6f-b2b7-43a6-bd69-413013f30040
-  tls: true
-  servername: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: wjwkhoaftdgrt8qus.mp8pmwdgwf3sdapasouszjobjr57nrxxgtx9n.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 42 🔓2 - sub
+- name: 🇸🇬 新加坡 (Singapore) 29 🔓2 - sub
   server: 142.91.101.39
   port: 627
   udp: true
   type: vless
-  uuid: e27ffb19-314e-449b-ac9b-44b28cf50ef5
+  uuid: 50f7f0fe-32be-4d5a-9432-095160ff7775
   tls: true
   servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
   skip-cert-verify: false
@@ -497,23 +286,38 @@ proxies:
     path: /@Marisa_kristi
     headers:
       Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
-- name: 🇸🇬 新加坡 (Singapore) 43 🔓2 - sub
-  server: 43.134.187.97
-  port: 8443
+- name: 🇸🇬 新加坡 (Singapore) 30 🔓2 - sub
+  server: 185.220.68.226
+  port: 20205
   udp: true
   type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  uuid: a1740f4c-a0c4-4f8d-b72c-7bdf50ec1193
   tls: true
-  servername: senflarelink-node-2ott2x.pages.dev
+  servername: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /flow=
+    path: /@Marisa_kristi
     headers:
-      Host: senflarelink-node-2ott2x.pages.dev
-- name: 🇸🇬 新加坡 (Singapore) 44 🔓2 - sub
-  server: 146.235.18.14
+      Host: jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 31 🔓2 - sub
+  server: 185.220.68.226
+  port: 20205
+  udp: true
+  type: vless
+  uuid: 6dcb1301-7446-4393-ac95-be93812d952a
+  tls: true
+  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 32 🔓2 - sub
+  server: sg.075661.xyz
   port: 47776
   udp: true
   type: vless
@@ -525,6 +329,19 @@ proxies:
     short-id: d819a4be9016
   servername: yahoo.com
   client-fingerprint: firefox
+- name: 🇸🇬 新加坡 (Singapore) 33 🔓2 - sub
+  server: 147.93.173.45
+  port: 10444
+  udp: true
+  type: vless
+  uuid: 75c5f51b-d548-4eab-a26e-aa10fc3dbc7b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  servername: video.yandex.ru
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -549,31 +366,20 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 17 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 18 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 19 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 20 🔓1 - sub
+  - 🇸🇬 新加坡 (Singapore) 20 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 21 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 25 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 26 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 27 🔓2 - sub
+  - 🇸🇬 新加坡 (Singapore) 27 🔓1 - sub
   - 🇸🇬 新加坡 (Singapore) 28 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 29 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 30 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 31 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 32 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 33 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 34 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 35 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 36 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 37 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 38 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 39 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 40 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 41 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 42 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 43 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 44 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -598,30 +404,19 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 17 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 18 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 19 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 20 🔓1 - sub
+  - 🇸🇬 新加坡 (Singapore) 20 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 21 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 22 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 23 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 24 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 25 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 26 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 27 🔓2 - sub
+  - 🇸🇬 新加坡 (Singapore) 27 🔓1 - sub
   - 🇸🇬 新加坡 (Singapore) 28 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 29 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 30 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 31 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 32 🔓2 - sub
   - 🇸🇬 新加坡 (Singapore) 33 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 34 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 35 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 36 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 37 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 38 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 39 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 40 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 41 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 42 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 43 🔓2 - sub
-  - 🇸🇬 新加坡 (Singapore) 44 🔓2 - sub
 rules:
 - MATCH,PROXIES

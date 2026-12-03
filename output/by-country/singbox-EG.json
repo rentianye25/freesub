@@ -4,30 +4,26 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 01 🔓2 - sub",
-      "server": "82.117.225.12",
+      "type": "shadowsocks",
+      "tag": "🇪🇬 埃及 (Egypt) 01 🔓2 - sub",
+      "server": "38.54.59.102",
       "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": false
-      }
+      "method": "aes-256-gcm",
+      "password": "pKEW8JPByTVTLtM"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇺 澳大利亚 (Australia) 01 🔓2 - sub"
+        "🇪🇬 埃及 (Egypt) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇺 澳大利亚 (Australia) 01 🔓2 - sub"
+        "🇪🇬 埃及 (Egypt) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
