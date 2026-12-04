@@ -12,6 +12,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 🔓2 - sub
+  server: 88.216.130.34
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+  tls: true
+  reality-opts:
+    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
+    short-id: 349f9f0a3b3c50ea
+  servername: push.shiftsforge.com
+  client-fingerprint: safari
+  network: grpc
+  grpc-opts:
+    grpc-service-name: stats.v1.MetricsService
+- name: 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
   server: 138.199.55.246
   port: 52014
   udp: true
@@ -23,18 +38,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 04 🔓2 - sub
   server: 62.93.166.155
   port: 52014
@@ -57,7 +61,7 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
@@ -73,7 +77,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select

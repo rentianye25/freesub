@@ -4,22 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 01 🔒 - sub",
-      "server": "188.114.98.0",
+      "type": "trojan",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) 🔓2 - sub",
+      "server": "12.217.32.106",
       "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "password": "5DBEA857D0AAD6AF2D056DC38500E67E",
       "tls": {
         "enabled": true,
-        "server_name": "jp3.yohototo.top",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/tyxyws",
-        "headers": {
-          "Host": "jp3.yohototo.top"
-        }
+        "server_name": "a7x2a06a22.boredgamings.xyz",
+        "insecure": true
       }
     },
     {
@@ -27,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 🔒 - sub"
+        "🇺🇸 美国 (United States) 01 (家宽) 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 🔒 - sub"
+        "🇺🇸 美国 (United States) 01 (家宽) 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

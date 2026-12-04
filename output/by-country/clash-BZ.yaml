@@ -4,31 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 🔒 - sub
-  server: 188.114.98.0
+- name: 🇧🇿 BZ 01 🔓2 - sub
+  server: 104.21.26.207
   port: 443
   udp: true
   type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
   tls: true
-  servername: jp3.yohototo.top
+  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
     headers:
-      Host: jp3.yohototo.top
+      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 🔒 - sub
+  - 🇧🇿 BZ 01 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 🔒 - sub
+  - 🇧🇿 BZ 01 🔓2 - sub
 rules:
 - MATCH,PROXIES

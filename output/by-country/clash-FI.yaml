@@ -13,33 +13,11 @@ proxies:
   tls: true
   servername: help-b8i3.saffronheath.org
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
-  server: 95.216.27.15
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: c3c2decd9adc6231
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
-  server: fi3.nucu4ka.space
+  server: 144.31.119.115
   port: 4443
   udp: true
   type: vless
@@ -51,85 +29,21 @@ proxies:
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
   client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  server: 201.58.176.19
+- name: 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
+  server: 77.232.140.7
   port: 443
   udp: true
   type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
   tls: true
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
-  server: 31.76.8.195
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
-    short-id: ae3cdc4eca7374a8
-  servername: lesson12.schoolpizorbz.xyz
-  client-fingerprint: safari
-- name: 🇫🇮 芬兰 (Finland) 07 🔓2 - sub
-  server: 48.102.138.212
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
-    short-id: 68bf8009e520f8da
-  servername: lesson13.schoolpizorbz.xyz
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 08 🔓2 - sub
-  server: 31.77.17.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: kEtGermhVoTO4QWTy88C6Y52xDqOyR9f3bxR2oWqUA8
-    short-id: 32772060abd44e31
-  servername: lesson6.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 09 🔓2 - sub
-  server: 83.143.112.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: edge
-- name: 🇫🇮 芬兰 (Finland) 10 🔓2 - sub
-  server: 31.76.21.252
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  servername: lesson5.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 11 🔓2 - sub
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
   server: 2.27.122.255
   port: 443
   udp: true
@@ -141,35 +55,20 @@ proxies:
     public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
-  client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 12 🔓2 - sub
-  server: 77.232.140.7
-  port: 443
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
+  server: 45.15.186.177
+  port: 23545
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
-  tls: true
-  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/5a447647929f
-    headers:
-      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 13 🔓2 - sub
-  server: 48.102.201.124
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  uuid: 254c0d38-c3b3-46cc-879b-b16191c1a7fb
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE
-    short-id: a16c828fc2b70207
-  servername: lesson11.schoolpizorbz.xyz
-  client-fingerprint: edge
+    public-key: IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0
+    short-id: 4c9499e6fc251e0c
+  servername: fi-1.udpstream.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -180,14 +79,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 07 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 08 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 09 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 10 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 11 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 12 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 13 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -198,13 +89,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 07 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 08 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 09 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 10 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 11 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 12 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 13 🔓2 - sub
 rules:
 - MATCH,PROXIES
