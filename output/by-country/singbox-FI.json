@@ -6,22 +6,6 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-      "server": "77.90.161.15",
-      "server_port": 443,
-      "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
-      "tls": {
-        "enabled": true,
-        "server_name": "help-b8i3.saffronheath.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
       "server": "144.31.119.115",
       "server_port": 4443,
       "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
@@ -42,26 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
-      "server": "77.232.140.7",
-      "server_port": 443,
-      "uuid": "50414e45-4c5f-5a45-5553-5a447647929f",
-      "tls": {
-        "enabled": true,
-        "server_name": "bbz1x6eau6gs.88bahpu62r.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/5a447647929ffp=chrome",
-        "headers": {
-          "Host": "bbz1x6eau6gs.88bahpu62r.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
       "server": "2.27.122.255",
       "server_port": 443,
       "uuid": "e307f400-d65e-4afd-bfe2-9a54deca5678",
@@ -71,7 +36,7 @@
         "server_name": "sun9-37.userapi.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -82,22 +47,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
-      "server": "45.15.186.177",
-      "server_port": 23545,
-      "uuid": "254c0d38-c3b3-46cc-879b-b16191c1a7fb",
+      "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
+      "server": "72.35.246.39",
+      "server_port": 2053,
+      "uuid": "b6c29ae7-4748-4049-b642-b695c0d2c776",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi-1.udpstream.shop",
+        "server_name": "vk.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
-          "short_id": "4c9499e6fc251e0c"
+          "public_key": "TSOm7XIZvGzYoCbh_lFFA9PTQJqI-JU5kKIAffGmUWg",
+          "short_id": "5e39e518bfac6392"
         }
       }
     },
@@ -108,9 +73,7 @@
         "auto",
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 03 🔓2 - sub"
       ]
     },
     {
@@ -119,9 +82,7 @@
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

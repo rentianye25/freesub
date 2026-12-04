@@ -7,21 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 🔓2 - sub",
       "server": "5.188.181.201",
-      "server_port": 9042,
+      "server_port": 9005,
       "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
+      "password": "ZET59LF6DvCC8KVt"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 02 🔓1 - sub",
+      "tag": "🇪🇸 西班牙 (Spain) 02 🔓2 - sub",
       "server": "5.188.181.201",
-      "server_port": 9025,
+      "server_port": 9027,
       "method": "aes-256-cfb",
-      "password": "XPtzA9sCug3SPR4c"
+      "password": "EXN3S3eQpjE7EJu8"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03 🔓1 - sub",
+      "tag": "🇪🇸 西班牙 (Spain) 03 🔓2 - sub",
       "server": "5.188.181.201",
       "server_port": 9025,
       "method": "aes-256-cfb",
@@ -30,18 +30,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 04 🔓2 - sub",
-      "server": "5.188.181.201",
-      "server_port": 9020,
-      "method": "aes-256-cfb",
-      "password": "BNmAXXxAHYpTRdzu"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 05 🔓2 - sub",
       "server": "108.181.121.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "qItG8SueYQcP"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 🔓2 - sub",
+      "server": "5.188.181.201",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "shadowsocks",
@@ -52,16 +52,8 @@
       "password": "WSyL4XTwNsdv"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 🔓2 - sub",
-      "server": "5.188.181.201",
-      "server_port": 9019,
-      "method": "aes-256-cfb",
-      "password": "GA9KzeEgvfxNrgmM"
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 08 🔓2 - sub",
+      "tag": "🇪🇸 西班牙 (Spain) 07 🔓2 - sub",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -70,7 +62,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -81,7 +73,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 09 🔓2 - sub",
+      "tag": "🇪🇸 西班牙 (Spain) 08 🔒 - sub",
       "server": "179.255.176.26",
       "server_port": 20113,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -91,7 +83,7 @@
         "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -102,15 +94,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 10 🔓1 - sub",
-      "server": "5.188.181.201",
-      "server_port": 9054,
-      "method": "aes-256-cfb",
-      "password": "VcFuyXvND2yQWSFY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 11 🔓2 - sub",
+      "tag": "🇪🇸 西班牙 (Spain) 09 🔓2 - sub",
       "server": "5.188.181.201",
       "server_port": 9014,
       "method": "aes-256-cfb",
@@ -118,19 +102,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 12 🔓2 - sub",
+      "tag": "🇪🇸 西班牙 (Spain) 10 🔓2 - sub",
       "server": "5.188.181.201",
-      "server_port": 9040,
+      "server_port": 9020,
       "method": "aes-256-cfb",
-      "password": "p9z5BVADH2YFs3MN"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 13 🔓1 - sub",
-      "server": "5.188.181.201",
-      "server_port": 9011,
-      "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
+      "password": "BNmAXXxAHYpTRdzu"
     },
     {
       "type": "selector",
@@ -138,18 +114,15 @@
       "outbounds": [
         "auto",
         "🇪🇸 西班牙 (Spain) 01 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 02 🔓1 - sub",
-        "🇪🇸 西班牙 (Spain) 03 🔓1 - sub",
+        "🇪🇸 西班牙 (Spain) 02 🔓2 - sub",
+        "🇪🇸 西班牙 (Spain) 03 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 04 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 05 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 06 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 07 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 08 🔓2 - sub",
+        "🇪🇸 西班牙 (Spain) 08 🔒 - sub",
         "🇪🇸 西班牙 (Spain) 09 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 10 🔓1 - sub",
-        "🇪🇸 西班牙 (Spain) 11 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 12 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 13 🔓1 - sub"
+        "🇪🇸 西班牙 (Spain) 10 🔓2 - sub"
       ]
     },
     {
@@ -157,18 +130,15 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇸 西班牙 (Spain) 01 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 02 🔓1 - sub",
-        "🇪🇸 西班牙 (Spain) 03 🔓1 - sub",
+        "🇪🇸 西班牙 (Spain) 02 🔓2 - sub",
+        "🇪🇸 西班牙 (Spain) 03 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 04 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 05 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 06 🔓2 - sub",
         "🇪🇸 西班牙 (Spain) 07 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 08 🔓2 - sub",
+        "🇪🇸 西班牙 (Spain) 08 🔒 - sub",
         "🇪🇸 西班牙 (Spain) 09 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 10 🔓1 - sub",
-        "🇪🇸 西班牙 (Spain) 11 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 12 🔓2 - sub",
-        "🇪🇸 西班牙 (Spain) 13 🔓1 - sub"
+        "🇪🇸 西班牙 (Spain) 10 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,32 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇿 BZ 01 🔓2 - sub
-  server: 104.21.26.207
-  port: 443
+- name: 🇨🇿 捷克 (Czech) 01 🔓2 - sub
+  server: 153.76.190.31
+  port: 2083
   udp: true
   type: vless
-  uuid: 50414e45-4c5f-5a45-5553-647c99716a54
+  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
   tls: true
-  servername: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+  servername: speedtestmark.com
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/647c99716a54/loc-0
+    path: /vless-ws
     headers:
-      Host: 1pzep5e9up1s.b7zk1gewun8s.workers.dev
+      Host: speedtestmark.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇿 BZ 01 🔓2 - sub
+  - 🇨🇿 捷克 (Czech) 01 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇿 BZ 01 🔓2 - sub
+  - 🇨🇿 捷克 (Czech) 01 🔓2 - sub
 rules:
 - MATCH,PROXIES
