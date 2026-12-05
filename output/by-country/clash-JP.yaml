@@ -5,77 +5,367 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 🔓2 - sub
-  server: 8.216.8.176
-  port: 5555
+  server: 129.153.71.28
+  port: 28863
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 3e956106-7f92-4cbf-bf77-715d3890fa84
+  tls: true
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristifp=chrome
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
 - name: 🇯🇵 日本 (Japan) 02 🔓2 - sub
-  server: 8.211.131.30
-  port: 5555
+  server: 129.153.71.28
+  port: 28863
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 7ec90e95-2de2-4e30-a647-e4a29c64f08f
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristifp=chrome
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
 - name: 🇯🇵 日本 (Japan) 03 🔓2 - sub
-  server: 47.91.15.175
-  port: 5555
+  server: 57.129.130.57
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 98286408-b683-4c0f-96c5-7e00da649d90
+  tls: true
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
 - name: 🇯🇵 日本 (Japan) 04 🔓2 - sub
-  server: 8.216.9.142
-  port: 5555
+  server: 57.129.130.57
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: eb9ee088-57d8-4d68-ad00-da4ce09daca3
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
 - name: 🇯🇵 日本 (Japan) 05 🔓2 - sub
-  server: 8.216.16.98
-  port: 5555
+  server: 57.129.130.57
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  uuid: 47ba5dc6-8961-48a0-8b54-f57ec524627a
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
 - name: 🇯🇵 日本 (Japan) 06 🔓2 - sub
-  server: 47.91.2.13
-  port: 5555
+  server: 167.17.179.141
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: '123456'
+  cipher: chacha20-ietf-poly1305
+  password: wZMrP9NAAYp7RVDmqUjnEg
 - name: 🇯🇵 日本 (Japan) 07 🔓2 - sub
-  server: jpa.123069.xyz
-  port: 53758
+  server: 168.110.21.56
+  port: 18461
   udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  type: vless
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
 - name: 🇯🇵 日本 (Japan) 08 🔓2 - sub
-  server: 8.216.5.89
+  server: 8.216.17.52
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 09 🔓2 - sub
-  server: 47.74.9.21
+  server: 47.74.17.125
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 10 🔓2 - sub
+  server: 8.216.5.89
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 🔓2 - sub
+  server: 8.209.236.164
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 🔓2 - sub
+  server: 8.216.9.217
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 13 🔓1 - sub
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 🔓2 - sub
+  server: 8.216.8.0
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 🔓2 - sub
+  server: 8.216.9.15
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  server: 8.216.15.30
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  server: jpa.123069.xyz
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 18 🔓2 - sub
+  server: a.xstupid.com
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+- name: 🇯🇵 日本 (Japan) 19 🔓2 - sub
+  server: 47.74.40.77
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 20 🔓2 - sub
+  server: 8.216.3.160
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 21 🔓2 - sub
+  server: 8.216.18.139
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 22 🔓2 - sub
+  server: 8.216.18.189
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 23 🔓2 - sub
+  server: 8.216.9.42
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 24 🔓2 - sub
+  server: 8.211.174.191
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 25 🔓2 - sub
+  server: 47.74.49.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 26 🔓2 - sub
+  server: 8.216.9.41
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 27 🔓2 - sub
+  server: 8.216.8.176
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 28 🔓2 - sub
+  server: 8.216.8.135
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 29 🔓2 - sub
+  server: 8.216.18.167
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 30 🔓2 - sub
+  server: 185.125.103.62
+  port: 8082
+  udp: true
+  type: vless
+  uuid: 0a27dc3c-4c39-497c-8753-92bff7a8e3a9
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇯🇵 日本 (Japan) 31 🔓2 - sub
+  server: 178.105.133.160
+  port: 4443
+  udp: true
+  type: vless
+  uuid: d43249eb-f80a-49a8-b2ed-9ddb08a448c7
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 32 🔓2 - sub
+  server: 5.75.195.83
+  port: 56879
+  udp: true
+  type: vless
+  uuid: dd3a7790-90b9-4598-969e-c34647f36fc4
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 33 🔓2 - sub
+  server: 178.105.133.160
+  port: 4443
+  udp: true
+  type: vless
+  uuid: 4d2d8c67-74f2-4a7d-afeb-6f604b3fc00c
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 34 🔓2 - sub
+  server: 84.247.155.196
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 35 🔓2 - sub
   server: 209.33.171.73
   port: 443
   udp: true
   type: hysteria2
   password: d283bbfe-d5cd-4576-bc1a-630a7a5ad829
   sni: counterorder.newbuzideas.org
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 36 🔓2 - sub
+  server: jpk.wentibuxiaobuda.xyz
+  port: 9443
+  udp: true
+  type: trojan
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  sni: jpk.wentibuxiaobuda.xyz
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 11 🔓2 - sub
+- name: 🇯🇵 日本 (Japan) 37 🔓2 - sub
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 38 🔓2 - sub
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- name: 🇯🇵 日本 (Japan) 39 🔓2 - sub
+  server: 156.246.93.237
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
+  sni: jpk.wentibuxiaobuda.xyz
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 40 🔓2 - sub
+  server: uwz9g-g05.jp07-1f28-vm0.entry.fr0307a.art
+  port: 28787
+  udp: true
+  type: vmess
+  uuid: d4b889ad-dd2e-39ee-ba1a-05821751bb3a
+  alterId: 1
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 41 🔓2 - sub
   server: 158.101.151.157
   port: 443
   udp: true
@@ -88,112 +378,22 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: firefox
-- name: 🇯🇵 日本 (Japan) 12 🔓2 - sub
-  server: 168.138.43.75
-  port: 80
+- name: 🇯🇵 日本 (Japan) 42 🔓2 - sub
+  server: 84.22.150.39
+  port: 7443
   udp: true
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-- name: 🇯🇵 日本 (Japan) 13 🔓2 - sub
-  server: 156.246.93.237
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 36187bef1c708c82fd4099b9d70116ffd8c0f1f5bfd19cbb319eeb67899714f6
-  sni: jpk.wentibuxiaobuda.xyz
+  type: vless
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
   skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 14 🔓2 - sub
-  server: 168.110.63.247
-  port: 8081
-  udp: true
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vless
-- name: 🇯🇵 日本 (Japan) 15 🔓2 - sub
-  server: 8.209.198.176
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 16 🔓2 - sub
-  server: 139.162.91.235
-  port: 443
-  udp: true
-  type: vless
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  tls: true
-  reality-opts:
-    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
-    short-id: 04bc2d25
-  servername: itunes.apple.com
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /@Marisa_kristi
     headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 17 🔓2 - sub
-  server: 45.76.100.165
-  port: 443
-  udp: true
-  type: vless
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  tls: true
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 18 🔓2 - sub
-  server: 139.162.91.247
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  tls: true
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 19 🔓2 - sub
-  server: 139.162.91.137
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  tls: true
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 20 🔓2 - sub
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇯🇵 日本 (Japan) 43 🔓2 - sub
   server: 139.162.91.182
   port: 443
   udp: true
@@ -210,7 +410,24 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 21 🔓2 - sub
+- name: 🇯🇵 日本 (Japan) 44 🔓2 - sub
+  server: 139.162.91.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  tls: true
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 45 🔓2 - sub
   server: 172.105.197.24
   port: 443
   udp: true
@@ -227,7 +444,161 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 22 🔓1 - sub
+- name: 🇯🇵 日本 (Japan) 46 🔓2 - sub
+  server: 139.162.91.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  tls: true
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 47 🔓2 - sub
+  server: 154.31.112.237
+  port: 26418
+  udp: true
+  type: vless
+  uuid: 9e53ce49-fb61-45c3-a3c1-bd8df1f9749f
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 48 🔓2 - sub
+  server: 45.32.57.15
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-nwz76h.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /flow=fp=chrome
+    headers:
+      Host: senflarelink-node-nwz76h.pages.dev
+- name: 🇯🇵 日本 (Japan) 49 🔓2 - sub
+  server: 107.191.53.86
+  port: 4798
+  udp: true
+  type: vless
+  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇯🇵 日本 (Japan) 50 🔓2 - sub
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: 8e6709d7-5e17-4f9c-87db-afa184f513cf
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇯🇵 日本 (Japan) 51 🔓2 - sub
+  server: 45.76.100.165
+  port: 443
+  udp: true
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 52 🔓2 - sub
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: 281be80c-6034-4db1-b456-5a5307c6edee
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 53 🔓2 - sub
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  tls: true
+  reality-opts:
+    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
+    short-id: 536d7739
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 54 🔓2 - sub
+  server: 203.137.165.164
+  port: 57554
+  udp: true
+  type: vless
+  uuid: fb4c1c39-2204-43bb-853c-f8579a77feb4
+  tls: true
+  servername: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: mw5qisav.wjwqvie0wb1eqhb8e83clqdoq3m5p9a4on.workers.dev
+- name: 🇯🇵 日本 (Japan) 55 🔓2 - sub
+  server: 154.31.112.237
+  port: 26418
+  udp: true
+  type: vless
+  uuid: 6dd2feb4-ca49-4932-b0b7-44bf2109790c
+  tls: true
+  servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
+- name: 🇯🇵 日本 (Japan) 56 🔓2 - sub
   server: 140.238.55.215
   port: 46935
   udp: true
@@ -240,6 +611,48 @@ proxies:
     short-id: e582410c5e3ccd68
   servername: yahoo.com
   client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 57 🔓2 - sub
+  server: 172.111.146.64
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: zoom.us
+- name: 🇯🇵 日本 (Japan) 58 🔓2 - sub
+  server: 142.91.101.39
+  port: 627
+  udp: true
+  type: vless
+  uuid: e27ffb19-314e-449b-ac9b-44b28cf50ef5
+  tls: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+- name: 🇯🇵 日本 (Japan) 59 🔓2 - sub
+  server: 142.91.101.39
+  port: 627
+  udp: true
+  type: vless
+  uuid: 50f7f0fe-32be-4d5a-9432-095160ff7775
+  tls: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -257,7 +670,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 10 🔓2 - sub
   - 🇯🇵 日本 (Japan) 11 🔓2 - sub
   - 🇯🇵 日本 (Japan) 12 🔓2 - sub
-  - 🇯🇵 日本 (Japan) 13 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 13 🔓1 - sub
   - 🇯🇵 日本 (Japan) 14 🔓2 - sub
   - 🇯🇵 日本 (Japan) 15 🔓2 - sub
   - 🇯🇵 日本 (Japan) 16 🔓2 - sub
@@ -266,7 +679,44 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 19 🔓2 - sub
   - 🇯🇵 日本 (Japan) 20 🔓2 - sub
   - 🇯🇵 日本 (Japan) 21 🔓2 - sub
-  - 🇯🇵 日本 (Japan) 22 🔓1 - sub
+  - 🇯🇵 日本 (Japan) 22 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 23 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 24 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 25 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 26 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 27 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 28 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 29 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 30 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 31 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 32 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 33 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 34 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 35 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 36 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 37 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 38 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 39 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 40 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 41 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 42 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 43 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 44 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 45 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 46 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 47 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 48 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 49 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 50 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 51 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 52 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 53 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 54 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 55 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 56 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 57 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 58 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 59 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -284,7 +734,7 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 10 🔓2 - sub
   - 🇯🇵 日本 (Japan) 11 🔓2 - sub
   - 🇯🇵 日本 (Japan) 12 🔓2 - sub
-  - 🇯🇵 日本 (Japan) 13 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 13 🔓1 - sub
   - 🇯🇵 日本 (Japan) 14 🔓2 - sub
   - 🇯🇵 日本 (Japan) 15 🔓2 - sub
   - 🇯🇵 日本 (Japan) 16 🔓2 - sub
@@ -293,6 +743,43 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 19 🔓2 - sub
   - 🇯🇵 日本 (Japan) 20 🔓2 - sub
   - 🇯🇵 日本 (Japan) 21 🔓2 - sub
-  - 🇯🇵 日本 (Japan) 22 🔓1 - sub
+  - 🇯🇵 日本 (Japan) 22 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 23 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 24 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 25 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 26 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 27 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 28 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 29 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 30 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 31 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 32 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 33 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 34 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 35 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 36 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 37 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 38 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 39 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 40 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 41 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 42 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 43 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 44 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 45 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 46 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 47 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 48 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 49 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 50 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 51 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 52 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 53 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 54 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 55 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 56 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 57 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 58 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 59 🔓2 - sub
 rules:
 - MATCH,PROXIES
