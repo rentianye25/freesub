@@ -5,7 +5,23 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 01 🔒 - sub",
+      "tag": "🇵🇱 波兰 (Poland) 01 🔓2 - sub",
+      "server": "217.30.10.44",
+      "server_port": 9006,
+      "method": "aes-256-cfb",
+      "password": "FAdUvMJUq5vDgKEq"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 02 🔓2 - sub",
+      "server": "217.30.10.44",
+      "server_port": 9099,
+      "method": "aes-256-cfb",
+      "password": "7heRqkPG3hg4UnRm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 03 🔓2 - sub",
       "server": "217.30.10.44",
       "server_port": 9076,
       "method": "aes-256-cfb",
@@ -13,7 +29,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 02 🔓2 - sub",
+      "tag": "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
       "server": "217.30.10.44",
       "server_port": 9041,
       "method": "aes-256-cfb",
@@ -21,39 +37,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 03 🔓2 - sub",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
+      "tag": "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
       "server": "217.30.10.44",
       "server_port": 9071,
       "method": "aes-256-cfb",
       "password": "mENfxTFQpRKKh4As"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
-      "server": "217.30.10.44",
-      "server_port": 9063,
-      "method": "aes-256-cfb",
-      "password": "aQqJbtwFGcCCaeL3"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
-      "server": "217.30.10.44",
-      "server_port": 9099,
-      "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 🔓2 - sub",
+      "tag": "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
       "server": "191.217.253.12",
       "server_port": 443,
       "uuid": "c9dcf142-10a2-4864-8359-71d4a211b512",
@@ -63,7 +55,7 @@
         "server_name": "191.217.253.12",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -74,19 +66,45 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 08 🔓2 - sub",
-      "server": "45.194.66.177",
+      "tag": "🇵🇱 波兰 (Poland) 07 🔓2 - sub",
+      "server": "153.56.231.249",
       "server_port": 443,
-      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "31tawwo0.virtual-network.lol",
+        "server_name": "3dbd67t.pl11.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "wwVrEZWBjd1HI6jMSvDa2yjJY73ri56UaPFMRZMw6nc",
+          "short_id": "9f1abc4b96082001"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 08 🔓1 - sub",
+      "server": "144.31.171.1",
+      "server_port": 443,
+      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -113,66 +131,54 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 10 🔓2 - sub",
-      "server": "153.56.231.249",
+      "server": "89.40.1.66",
       "server_port": 443,
-      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "uuid": "3f726ef3-1385-4715-9ca8-f3513c687240",
       "tls": {
         "enabled": true,
-        "server_name": "b1fca7g.pl11.hopnode.icu",
+        "server_name": "4f008dg.pl9.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ",
-          "short_id": "761e084bfa7e0c78"
+          "public_key": "k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo",
+          "short_id": "5a315c38f545398e"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "9de69a52a650"
+        "service_name": "c93d46252fef"
       }
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 (Poland) 11 🔓2 - sub",
-      "server": "150.251.113.34",
+      "server": "45.194.66.177",
       "server_port": 443,
-      "uuid": "d7d724b5-17ce-4f3c-877d-dfbf0f07afa1",
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8",
-          "short_id": "150a627d15154cf2"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇵🇱 波兰 (Poland) 12 🔓2 - sub",
-      "server": "45.92.143.22",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "server": "fio.federal-usa.com",
+      "server_port": 7443,
+      "password": "PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M",
       "tls": {
         "enabled": true,
-        "server_name": "95e489t.pl17.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4",
-          "short_id": "1463e3da6fb051f8"
-        }
+        "server_name": "fio.federal-usa.com",
+        "insecure": false
       }
     },
     {
@@ -180,14 +186,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01 🔒 - sub",
+        "🇵🇱 波兰 (Poland) 01 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 02 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 03 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 07 🔓2 - sub",
-        "🇵🇱 波兰 (Poland) 08 🔓2 - sub",
+        "🇵🇱 波兰 (Poland) 08 🔓1 - sub",
         "🇵🇱 波兰 (Poland) 09 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 10 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 11 🔓2 - sub",
@@ -198,14 +204,14 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01 🔒 - sub",
+        "🇵🇱 波兰 (Poland) 01 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 02 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 03 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 07 🔓2 - sub",
-        "🇵🇱 波兰 (Poland) 08 🔓2 - sub",
+        "🇵🇱 波兰 (Poland) 08 🔓1 - sub",
         "🇵🇱 波兰 (Poland) 09 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 10 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 11 🔓2 - sub",

@@ -5,23 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 🔒 - sub",
-      "server": "37.221.76.117",
-      "server_port": 2092,
-      "uuid": "ca21222b-caf1-4418-b404-345ea713daa4",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇨🇿 捷克 (Czech) 01 🔓2 - sub",
+      "server": "187.52.45.179",
+      "server_port": 34812,
+      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
       "tls": {
         "enabled": true,
-        "server_name": "www.apple.com",
+        "server_name": "cz2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI",
-          "short_id": "716b7eba38125f3a"
+          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
+          "short_id": "8643513c64b7f35e"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7acacc2cc9d3"
       }
     },
     {
@@ -29,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 🔒 - sub"
+        "🇨🇿 捷克 (Czech) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 🔒 - sub"
+        "🇨🇿 捷克 (Czech) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

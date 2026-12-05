@@ -6,25 +6,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub",
-      "server": "188.114.98.0",
-      "server_port": 443,
-      "uuid": "c2f1f999-365f-42a7-87e7-726cbd0753ae",
-      "tls": {
-        "enabled": true,
-        "server_name": "auth-api-8be4aa-gw.prod-relay-110934.workers.dev",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/294dd38929bdec5b",
-        "headers": {
-          "Host": "auth-api-8be4aa-gw.prod-relay-110934.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 🔓2 - sub",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -44,42 +25,18 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 🔓2 - sub",
-      "server": "e89a95t.es4.nodegate.club",
-      "server_port": 443,
-      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
-      "tls": {
-        "enabled": true,
-        "server_name": "e89a95t.es4.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "iUKBATPLoOIEKrcfu55qEAIbp7mBKffOFtuE04H_rxM",
-          "short_id": "8723d5f85a95359d"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub",
-        "🇸🇨 塞舌尔 (Seychelles) 02 🔓2 - sub",
-        "🇸🇨 塞舌尔 (Seychelles) 03 🔓2 - sub"
+        "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub",
-        "🇸🇨 塞舌尔 (Seychelles) 02 🔓2 - sub",
-        "🇸🇨 塞舌尔 (Seychelles) 03 🔓2 - sub"
+        "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

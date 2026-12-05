@@ -7,17 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9028,
+      "server_port": 9030,
       "method": "aes-256-cfb",
-      "password": "9eeJ2fwnZA5Fxgz8"
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9066,
+      "server_port": 9028,
       "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
+      "password": "9eeJ2fwnZA5Fxgz8"
     },
     {
       "type": "shadowsocks",
@@ -31,29 +31,13 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9085,
-      "method": "aes-256-cfb",
-      "password": "9ej82EKe2gq7gLAM"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9029,
-      "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 🔓2 - sub",
-      "server": "213.183.63.60",
       "server_port": 9098,
       "method": "aes-256-cfb",
       "password": "aLpQtfEZe445QyHk"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
       "server": "213.183.63.60",
       "server_port": 9049,
       "method": "aes-256-cfb",
@@ -61,11 +45,27 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 🔓2 - sub",
+      "server": "213.183.63.60",
+      "server_port": 9066,
+      "method": "aes-256-cfb",
+      "password": "2KUaE2a8NWTvuCZ3"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
+      "server": "213.183.63.60",
+      "server_port": 9085,
+      "method": "aes-256-cfb",
+      "password": "9ej82EKe2gq7gLAM"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9030,
+      "server_port": 9029,
       "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
+      "password": "dU3DSNS8wYPXzEKw"
     },
     {
       "type": "vless",
@@ -79,7 +79,7 @@
         "server_name": "gateway.icloud.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -121,13 +121,33 @@
         "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
           "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
           "short_id": "c8ac2d3510a3907b"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub",
+      "server": "assets2.plumstatic.com",
+      "server_port": 443,
+      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "tls": {
+        "enabled": true,
+        "server_name": "assets2.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
       }
     },
     {
@@ -145,7 +165,8 @@
         "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub"
+        "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub"
       ]
     },
     {
@@ -162,7 +183,8 @@
         "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub"
+        "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

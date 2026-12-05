@@ -4,20 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
-  server: 187.55.160.228
+- name: 🇷🇺 俄罗斯 (Russia) 01 🔒 - sub
+  server: 37.235.217.114
   port: 443
   udp: true
   type: vless
-  uuid: f23c07c3-d266-4979-883e-53b18e979293
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
   tls: true
-  servername: dune-vale.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjeyys0xs3d98qcd
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 02 🔒 - sub
+  server: 37.235.217.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 🔒 - sub
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -29,235 +40,49 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
-  server: 145.249.109.248
-  port: 443
-  udp: true
-  type: vless
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-    short-id: 29455a3a790acbd0
-  servername: mcsp.67resserv67.info
-  client-fingerprint: random
 - name: 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  server: 130.49.189.158
-  port: 43558
+  server: 176.57.215.54
+  port: 37508
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  type: vless
+  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
+  tls: true
+  reality-opts:
+    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
+    short-id: d3
+  servername: www.oracle.com
+  client-fingerprint: ''
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 - name: 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
-  server: 212.233.90.78
+  server: 176.114.83.147
   port: 443
   udp: true
   type: vless
-  uuid: 9548ef84-b54d-41dc-b17c-9da21d52ba82
-  flow: xtls-rprx-vision
+  uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  reality-opts:
-    public-key: FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ
-    short-id: 2c6df23e
-  servername: birch-ledger.justext.space
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 06 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
+  servername: okaqyrrjjtgvihuows.fcloudservices.site
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 07 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 08 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 09 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 10 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: android
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 11 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 12 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 13 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 14 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 15 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 16 🔓2 - sub
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  tls: true
-  servername: baza221.wba-pn.ru
-  skip-cert-verify: false
-  client-fingerprint: random
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇷🇺 俄罗斯 (Russia) 17 🔓2 - sub
-  server: 13.141.36.10
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 01 🔒 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔒 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 03 🔒 - sub
   - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
-  - 🇷🇺 俄罗斯 (Russia) 06 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 07 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 08 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 09 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 10 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 11 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 12 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 13 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 14 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 15 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 16 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 17 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 01 🔒 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔒 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 03 🔒 - sub
   - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
-  - 🇷🇺 俄罗斯 (Russia) 06 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 07 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 08 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 09 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 10 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 11 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 12 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 13 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 14 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 15 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 16 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 17 🔓2 - sub
 rules:
 - MATCH,PROXIES
