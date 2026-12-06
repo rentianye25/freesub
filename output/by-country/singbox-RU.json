@@ -5,7 +5,30 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 🔒 - sub",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
+      "server": "187.55.160.228",
+      "server_port": 443,
+      "uuid": "c02437b5-e6cb-4359-8b0d-0ab6d2c49edf",
+      "tls": {
+        "enabled": true,
+        "server_name": "dune-vale.cdn.cachefleet.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "yjeyys0xs3d98qcd"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 🔒 - sub",
       "server": "37.235.217.114",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -15,7 +38,7 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -26,7 +49,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 🔒 - sub",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 🔒 - sub",
       "server": "37.235.217.232",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -47,7 +70,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 🔒 - sub",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 🔒 - sub",
       "server": "edge.bookmai.com",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -57,7 +80,7 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -68,7 +91,64 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 🔒 - sub",
+      "server": "176.114.83.147",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "okaqyrrjjtgvihuows.fcloudservices.site",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 🔒 - sub",
+      "server": "188.225.35.207",
+      "server_port": 443,
+      "uuid": "ab439f3f-f2be-40f5-8035-09c5ca9a84d1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ag.coffeezavr.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE",
+          "short_id": "1276479846f68521"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 🔒 - sub",
+      "server": "176.114.83.145",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "pahocvqbxnqezrxqgy.fcloudservices.site",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 🔓2 - sub",
       "server": "176.57.215.54",
       "server_port": 37508,
       "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
@@ -90,38 +170,32 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 🔒 - sub",
-      "server": "176.114.83.147",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "okaqyrrjjtgvihuows.fcloudservices.site",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
         "🇷🇺 俄罗斯 (Russia) 02 🔒 - sub",
         "🇷🇺 俄罗斯 (Russia) 03 🔒 - sub",
-        "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 05 🔒 - sub"
+        "🇷🇺 俄罗斯 (Russia) 04 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 05 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 06 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 07 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 08 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
         "🇷🇺 俄罗斯 (Russia) 02 🔒 - sub",
         "🇷🇺 俄罗斯 (Russia) 03 🔒 - sub",
-        "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 05 🔒 - sub"
+        "🇷🇺 俄罗斯 (Russia) 04 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 05 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 06 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 07 🔒 - sub",
+        "🇷🇺 俄罗斯 (Russia) 08 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

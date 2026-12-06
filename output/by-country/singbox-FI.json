@@ -4,24 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
       "server": "177.202.65.183",
       "server_port": 443,
       "password": "96c05d38-f509-4968-8970-4a11918983ec",
       "tls": {
         "enabled": true,
         "server_name": "fi.alderfield.apruxdomain.xyz",
-        "insecure": false
+        "insecure": true
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
-      "server": "185.106.99.187",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "YWUzZ"
     },
     {
       "type": "vless",
@@ -66,14 +69,36 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
+      "server": "45.15.186.177",
+      "server_port": 23545,
+      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi-1.udpstream.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
+          "short_id": "4c9499e6fc251e0c"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
+        "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 04 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
       ]
     },
     {
@@ -81,9 +106,10 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
+        "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 04 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
