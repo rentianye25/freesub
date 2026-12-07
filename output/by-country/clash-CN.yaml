@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub
-  server: 104.18.41.190
-  port: 8080
+- name: 🇨🇳 CN 01 🔒 - sub
+  server: 39.108.113.127
+  port: 10086
   udp: true
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  type: vmess
+  uuid: 7875fe17-1cd0-400c-a693-feb163f3b24a
+  alterId: 0
+  cipher: auto
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub
+  - 🇨🇳 CN 01 🔒 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub
+  - 🇨🇳 CN 01 🔒 - sub
 rules:
 - MATCH,PROXIES

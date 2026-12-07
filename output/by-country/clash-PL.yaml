@@ -4,63 +4,98 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 🔒 - sub
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
-- name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
-  server: 217.30.10.44
-  port: 9041
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 05 🔓2 - sub
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 (Poland) 06 🔓2 - sub
-  server: 217.30.10.44
-  port: 9042
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   server: 217.30.10.44
   port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   server: 217.30.10.44
   port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
+  server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 05 🔓2 - sub
+  server: 217.30.10.44
+  port: 9076
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S2zDyyPcmZN2h8EC
+- name: 🇵🇱 波兰 (Poland) 06 🔓2 - sub
+  server: 217.30.10.44
+  port: 9099
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+  server: 217.30.10.44
+  port: 9052
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 09 🔓2 - sub
+  server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  server: 151.245.112.156
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c93d46252fef
+- name: 🇵🇱 波兰 (Poland) 12 🔓2 - sub
   server: 45.194.66.177
   port: 443
   udp: true
@@ -70,7 +105,7 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 13 🔓2 - sub
   server: 201.8.64.248
   port: 443
   udp: true
@@ -82,26 +117,44 @@ proxies:
     public-key: Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0
     short-id: 187fa174c9540a27
   servername: d6ae3ft.pl4.nodegate.club
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
-  server: 144.31.171.20
+  client-fingerprint: random
+- name: 🇵🇱 波兰 (Poland) 14 🔒 - sub
+  server: 195.206.235.114
   port: 443
   udp: true
   type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w
+    short-id: 5cbfeb6eeec6c9d0
+  servername: 85d9e9g.pl17.hopnode.icu
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: ''
+    grpc-service-name: df97e0be0d84
+- name: 🇵🇱 波兰 (Poland) 15 🔓2 - sub
+  server: 51.83.225.123
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: cd4ffcc0-c1cc-4ffe-843d-202abc332dbe
+  alterId: 0
+  cipher: auto
+- name: 🇵🇱 波兰 (Poland) 16 🔓2 - sub
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: Jbg-RebNAdmgs5hQdbFcAmuwFkDyQs6v
+  sni: static.24ip.me
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 🔒 - sub
+  - 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 03 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 04 🔓2 - sub
@@ -112,12 +165,17 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 10 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 14 🔒 - sub
+  - 🇵🇱 波兰 (Poland) 15 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 16 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 🔒 - sub
+  - 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 03 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 04 🔓2 - sub
@@ -128,5 +186,10 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 09 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 10 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 14 🔒 - sub
+  - 🇵🇱 波兰 (Poland) 15 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 16 🔓2 - sub
 rules:
 - MATCH,PROXIES
