@@ -12,70 +12,70 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 02 🔓2 - sub
-  server: 202.50.253.45
+  server: 185.164.175.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 03 🔓2 - sub
-  server: 202.50.253.90
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 04 🔓2 - sub
-  server: 202.50.253.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 05 🔓2 - sub
-  server: 202.50.253.99
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 06 🔓2 - sub
-  server: 202.50.253.63
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 07 🔓2 - sub
-  server: 202.50.253.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 08 🔓2 - sub
-  server: 202.50.253.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 09 🔓2 - sub
-  server: 202.50.253.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 10 🔓2 - sub
   server: 202.50.253.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 04 🔓2 - sub
+  server: 202.50.253.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 05 🔓2 - sub
+  server: 202.50.253.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 06 🔓2 - sub
+  server: 202.50.253.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 07 🔓2 - sub
+  server: 202.50.253.63
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 08 🔓2 - sub
+  server: 202.50.253.99
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 09 🔓2 - sub
+  server: 202.50.253.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 10 🔓2 - sub
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 11 🔓2 - sub
-  server: 185.164.175.81
+  server: 202.50.253.45
   port: 19999
   udp: true
   type: ss
@@ -83,33 +83,31 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 12 🔓2 - sub
   server: 91.201.65.122
-  port: 9092
+  port: 9053
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: TyNkGmp9hs6eGpDK
+  password: SBM7R883jBmnqe6C
 - name: 🇮🇹 意大利 (Italy) 13 🔓2 - sub
   server: 91.201.65.122
-  port: 9065
+  port: 9097
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: PeHSHm5SqEjBuEXE
+  password: Sn5B7jTqr76aCJT8
 - name: 🇮🇹 意大利 (Italy) 14 🔓2 - sub
-  server: 91.201.65.122
-  port: 9059
+  server: 57.131.38.163
+  port: 2053
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 9XwYyZsK8SNzQDtY
+  type: vless
+  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
+  tls: true
+  reality-opts:
+    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
+    short-id: 26add55edd7d1e11
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇮🇹 意大利 (Italy) 15 🔓2 - sub
-  server: 91.201.65.122
-  port: 9074
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p5wSkb2uM3pKSS3j
-- name: 🇮🇹 意大利 (Italy) 16 🔓2 - sub
   server: 82.118.16.187
   port: 443
   udp: true
@@ -122,7 +120,7 @@ proxies:
     short-id: cd6065902eea7a02
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 17 🔓2 - sub
+- name: 🇮🇹 意大利 (Italy) 16 🔓2 - sub
   server: 82.118.16.189
   port: 443
   udp: true
@@ -135,54 +133,7 @@ proxies:
     short-id: 1e9a49dd374c1191
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 18 🔓2 - sub
-  server: 91.201.65.122
-  port: 9070
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: bf7v334KKDV3YDhH
-- name: 🇮🇹 意大利 (Italy) 19 🔓2 - sub
-  server: 57.131.38.163
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 06184d34-c8c0-403b-9df7-f5cbd865650f
-  tls: true
-  reality-opts:
-    public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
-    short-id: 26add55edd7d1e11
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇹 意大利 (Italy) 20 🔓2 - sub
-  server: 91.201.65.122
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
-- name: 🇮🇹 意大利 (Italy) 21 🔓2 - sub
-  server: 91.201.65.122
-  port: 9050
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FG5ddLsMPbV5CutE
-- name: 🇮🇹 意大利 (Italy) 22 🔓2 - sub
-  server: 91.201.65.122
-  port: 9053
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: SBM7R883jBmnqe6C
-- name: 🇮🇹 意大利 (Italy) 23 🔓2 - sub
-  server: 91.201.65.122
-  port: 9097
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Sn5B7jTqr76aCJT8
-- name: 🇮🇹 意大利 (Italy) 24 🔓2 - sub
+- name: 🇮🇹 意大利 (Italy) 17 🔓2 - sub
   server: audio.plumstatic.com
   port: 443
   udp: true
@@ -191,12 +142,9 @@ proxies:
   tls: true
   servername: audio.plumstatic.com
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-    headers:
-      Host: audio.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -219,13 +167,6 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 15 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 16 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 17 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 18 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 19 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 20 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 21 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 22 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 23 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 24 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -248,12 +189,5 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 15 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 16 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 17 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 18 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 19 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 20 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 21 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 22 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 23 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 24 🔓2 - sub
 rules:
 - MATCH,PROXIES

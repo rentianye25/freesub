@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇱 智利 (Chile) 01 🔓2 - sub",
-      "server": "155.181.43.62",
-      "server_port": 60702,
-      "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓1 - sub",
+      "server": "194.87.138.206",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "kz4.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
+          "public_key": "dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418",
+          "short_id": "c47eebaddf019503"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 🔓2 - sub"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓1 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 🔓2 - sub"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓1 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

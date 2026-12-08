@@ -7,17 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9085,
+      "server_port": 9030,
       "method": "aes-256-cfb",
-      "password": "9ej82EKe2gq7gLAM"
+      "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 🔒 - sub",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9029,
+      "server_port": 9066,
       "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
+      "password": "2KUaE2a8NWTvuCZ3"
     },
     {
       "type": "shadowsocks",
@@ -31,66 +31,13 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
       "server": "213.183.63.60",
-      "server_port": 9028,
+      "server_port": 9054,
       "method": "aes-256-cfb",
-      "password": "9eeJ2fwnZA5Fxgz8"
+      "password": "VcFuyXvND2yQWSFY"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9064,
-      "method": "aes-256-cfb",
-      "password": "cp8pRSUAyLhTfVWH"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9030,
-      "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9066,
-      "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9098,
-      "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
-      "server": "170.168.43.28",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
-          "short_id": "c8ac2d3510a3907b"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -111,14 +58,60 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
-      "server": "mirror.plumstatic.com",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 🔓2 - sub",
+      "server": "170.168.43.28",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "short_id": "c8ac2d3510a3907b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
+      "server": "194.147.88.91",
+      "server_port": 20116,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "short_id": "c8ac2d3510a3907b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
+      "server": "assets2.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
-        "server_name": "mirror.plumstatic.com",
-        "insecure": false
+        "server_name": "assets2.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
@@ -127,18 +120,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub",
-      "server": "assets2.plumstatic.com",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
+      "server": "mirror.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
-        "server_name": "assets2.plumstatic.com",
-        "insecure": false
+        "server_name": "mirror.plumstatic.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/ws"
+        "path": "/ws",
+        "headers": {
+          "Host": "mirror.plumstatic.com"
+        }
       }
     },
     {
@@ -147,17 +147,14 @@
       "outbounds": [
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 02 🔒 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 03 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 06 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub"
+        "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub"
       ]
     },
     {
@@ -165,17 +162,14 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 02 🔒 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 03 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 06 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub"
+        "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

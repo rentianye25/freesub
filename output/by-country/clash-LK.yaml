@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
-  server: aisplay.ais.co.th
+- name: 🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub
+  server: 170.114.45.6
   port: 80
   udp: true
   type: vless
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
   network: ws
   ws-opts:
-    path: /zaya
+    path: /@Mr_crazy_Heart_Hacker
     headers:
-      Host: d18hybc8il36ui.cloudfront.net
+      Host: lk-free.crazyhearthacker.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
+  - 🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub
 rules:
 - MATCH,PROXIES

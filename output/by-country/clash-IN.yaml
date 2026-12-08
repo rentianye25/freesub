@@ -15,48 +15,62 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 02 🔓1 - sub
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 03 🔒 - sub
-  server: 40.80.94.58
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 02 🔓2 - sub
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
-  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
-  servername: wallweb-f078.shipzo.tech
-  skip-cert-verify: false
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 03 🔓1 - sub
+  server: 93.152.217.175
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /vless
-    headers:
-      Host: wallweb-f078.shipzo.tech
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 04 🔓1 - sub
+  server: insightfailover.ratethatrestaurant.org
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /media/ws/
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇳 印度 (India) 01 🔓2 - sub
-  - 🇮🇳 印度 (India) 02 🔓1 - sub
-  - 🇮🇳 印度 (India) 03 🔒 - sub
+  - 🇮🇳 印度 (India) 02 🔓2 - sub
+  - 🇮🇳 印度 (India) 03 🔓1 - sub
+  - 🇮🇳 印度 (India) 04 🔓1 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇳 印度 (India) 01 🔓2 - sub
-  - 🇮🇳 印度 (India) 02 🔓1 - sub
-  - 🇮🇳 印度 (India) 03 🔒 - sub
+  - 🇮🇳 印度 (India) 02 🔓2 - sub
+  - 🇮🇳 印度 (India) 03 🔓1 - sub
+  - 🇮🇳 印度 (India) 04 🔓1 - sub
 rules:
 - MATCH,PROXIES
