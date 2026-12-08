@@ -18,14 +18,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 03 🔓2 - sub
-  server: 89.125.151.127
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-- name: 🇦🇪 阿联酋 (UAE) 04 🔓2 - sub
+- name: 🇦🇪 阿联酋 (UAE) 03 🔒 - sub
   server: 144.31.130.140
   port: 443
   udp: true
@@ -37,8 +30,8 @@ proxies:
     public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
     short-id: eda3fdbedf69a6a3
   servername: ae1.nfnpx.online
-  client-fingerprint: random
-- name: 🇦🇪 阿联酋 (UAE) 05 🔓2 - sub
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 04 🔓1 - sub
   server: 212.192.3.113
   port: 9543
   udp: true
@@ -51,29 +44,7 @@ proxies:
     short-id: 123abcdf
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 07 🔓2 - sub
-  server: 95.174.68.188
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 08 🔓2 - sub
+- name: 🇦🇪 阿联酋 (UAE) 05 🔓2 - sub
   server: 138.124.121.153
   port: 443
   udp: true
@@ -84,6 +55,15 @@ proxies:
   servername: img.photostockhub.online
   skip-cert-verify: false
   client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
+  server: 95.174.68.188
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,12 +71,10 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 🔓2 - sub
   - 🇦🇪 阿联酋 (UAE) 02 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 03 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 04 🔓2 - sub
+  - 🇦🇪 阿联酋 (UAE) 03 🔒 - sub
+  - 🇦🇪 阿联酋 (UAE) 04 🔓1 - sub
   - 🇦🇪 阿联酋 (UAE) 05 🔓2 - sub
   - 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 07 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 08 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -104,11 +82,9 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 🔓2 - sub
   - 🇦🇪 阿联酋 (UAE) 02 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 03 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 04 🔓2 - sub
+  - 🇦🇪 阿联酋 (UAE) 03 🔒 - sub
+  - 🇦🇪 阿联酋 (UAE) 04 🔓1 - sub
   - 🇦🇪 阿联酋 (UAE) 05 🔓2 - sub
   - 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 07 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 08 🔓2 - sub
 rules:
 - MATCH,PROXIES
