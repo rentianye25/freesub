@@ -18,29 +18,33 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 03 🔓2 - sub
-  server: 89.125.151.127
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-- name: 🇦🇪 阿联酋 (UAE) 04 🔓2 - sub
-  server: 31.59.169.173
-  port: 443
+- name: 🇦🇪 阿联酋 (UAE) 03 🔓1 - sub
+  server: 212.192.3.237
+  port: 9543
   udp: true
   type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
-    short-id: f3893dce87b95694
-  servername: 31-59-169-173.sslip.io
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 (UAE) 05 🔒 - sub
+- name: 🇦🇪 阿联酋 (UAE) 04 🔓1 - sub
+  server: 212.192.3.237
+  port: 9543
+  udp: true
+  type: vless
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: random
+- name: 🇦🇪 阿联酋 (UAE) 05 🔓1 - sub
   server: 212.192.3.237
   port: 9543
   udp: true
@@ -52,55 +56,33 @@ proxies:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
-  server: 144.31.130.140
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
-    short-id: eda3fdbedf69a6a3
-  servername: ae1.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 07 🔓1 - sub
-  server: 212.192.3.63
+  client-fingerprint: random
+- name: 🇦🇪 阿联酋 (UAE) 06 🔓1 - sub
+  server: 212.192.3.222
   port: 9543
   udp: true
   type: vless
-  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   servername: storage.yandexcloud.net
-  client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 08 🔓2 - sub
-  server: 84.235.244.108
-  port: 22573
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 07 🔓1 - sub
+  server: 212.192.3.63
+  port: 9543
   udp: true
   type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
-- name: 🇦🇪 阿联酋 (UAE) 09 🔓2 - sub
-  server: 95.174.68.188
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
+  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,13 +90,11 @@ proxy-groups:
   - AUTO
   - 🇦🇪 阿联酋 (UAE) 01 🔓2 - sub
   - 🇦🇪 阿联酋 (UAE) 02 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 03 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 04 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 05 🔒 - sub
-  - 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
+  - 🇦🇪 阿联酋 (UAE) 03 🔓1 - sub
+  - 🇦🇪 阿联酋 (UAE) 04 🔓1 - sub
+  - 🇦🇪 阿联酋 (UAE) 05 🔓1 - sub
+  - 🇦🇪 阿联酋 (UAE) 06 🔓1 - sub
   - 🇦🇪 阿联酋 (UAE) 07 🔓1 - sub
-  - 🇦🇪 阿联酋 (UAE) 08 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 09 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,12 +102,10 @@ proxy-groups:
   proxies:
   - 🇦🇪 阿联酋 (UAE) 01 🔓2 - sub
   - 🇦🇪 阿联酋 (UAE) 02 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 03 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 04 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 05 🔒 - sub
-  - 🇦🇪 阿联酋 (UAE) 06 🔓2 - sub
+  - 🇦🇪 阿联酋 (UAE) 03 🔓1 - sub
+  - 🇦🇪 阿联酋 (UAE) 04 🔓1 - sub
+  - 🇦🇪 阿联酋 (UAE) 05 🔓1 - sub
+  - 🇦🇪 阿联酋 (UAE) 06 🔓1 - sub
   - 🇦🇪 阿联酋 (UAE) 07 🔓1 - sub
-  - 🇦🇪 阿联酋 (UAE) 08 🔓2 - sub
-  - 🇦🇪 阿联酋 (UAE) 09 🔓2 - sub
 rules:
 - MATCH,PROXIES

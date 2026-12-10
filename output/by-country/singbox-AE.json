@@ -20,40 +20,50 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 🔓2 - sub",
-      "server": "89.125.151.127",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "2RXtncRmxOCPnNJvr9E2Ko"
-    },
-    {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 04 🔓2 - sub",
-      "server": "31.59.169.173",
-      "server_port": 443,
-      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 🔓1 - sub",
+      "server": "212.192.3.237",
+      "server_port": 9543,
+      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "31-59-169-173.sslip.io",
+        "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8",
-          "short_id": "f3893dce87b95694"
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 🔒 - sub",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 🔓1 - sub",
+      "server": "212.192.3.237",
+      "server_port": 9543,
+      "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 🔓1 - sub",
       "server": "212.192.3.237",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
@@ -63,6 +73,27 @@
         "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 🔓1 - sub",
+      "server": "212.192.3.222",
+      "server_port": 9543,
+      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
@@ -74,71 +105,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 🔓2 - sub",
-      "server": "144.31.130.140",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ae1.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo",
-          "short_id": "eda3fdbedf69a6a3"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 07 🔓1 - sub",
       "server": "212.192.3.63",
       "server_port": 9543,
-      "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
+      "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
           "short_id": "123abcdf"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 08 🔓2 - sub",
-      "server": "84.235.244.108",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 09 🔓2 - sub",
-      "server": "95.174.68.188",
-      "server_port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "95.174.68.188"
         }
       }
     },
@@ -149,13 +131,11 @@
         "auto",
         "🇦🇪 阿联酋 (UAE) 01 🔓2 - sub",
         "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 03 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 04 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 05 🔒 - sub",
-        "🇦🇪 阿联酋 (UAE) 06 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 07 🔓1 - sub",
-        "🇦🇪 阿联酋 (UAE) 08 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 09 🔓2 - sub"
+        "🇦🇪 阿联酋 (UAE) 03 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 04 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 05 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 06 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 07 🔓1 - sub"
       ]
     },
     {
@@ -164,13 +144,11 @@
       "outbounds": [
         "🇦🇪 阿联酋 (UAE) 01 🔓2 - sub",
         "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 03 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 04 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 05 🔒 - sub",
-        "🇦🇪 阿联酋 (UAE) 06 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 07 🔓1 - sub",
-        "🇦🇪 阿联酋 (UAE) 08 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 09 🔓2 - sub"
+        "🇦🇪 阿联酋 (UAE) 03 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 04 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 05 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 06 🔓1 - sub",
+        "🇦🇪 阿联酋 (UAE) 07 🔓1 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

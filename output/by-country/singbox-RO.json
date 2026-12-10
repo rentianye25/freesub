@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 01 🔓2 - sub",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 02 🔓2 - sub",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 01 🔓2 - sub",
       "server": "46.28.67.55",
       "server_port": 443,
       "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
@@ -23,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -33,48 +25,18 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 🔓2 - sub",
-      "server": "185.156.44.99",
-      "server_port": 443,
-      "password": "gf1:gfhysteria2024",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtest.tinkoff.ru",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 04 🔓2 - sub",
-      "server": "72.5.43.195",
-      "server_port": 443,
-      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
-      "tls": {
-        "enabled": true,
-        "server_name": "buch-3.turbo-tunnel.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇴 罗马尼亚 (Romania) 01 🔓2 - sub",
-        "🇷🇴 罗马尼亚 (Romania) 02 🔓2 - sub",
-        "🇷🇴 罗马尼亚 (Romania) 03 🔓2 - sub",
-        "🇷🇴 罗马尼亚 (Romania) 04 🔓2 - sub"
+        "🇷🇴 罗马尼亚 (Romania) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇴 罗马尼亚 (Romania) 01 🔓2 - sub",
-        "🇷🇴 罗马尼亚 (Romania) 02 🔓2 - sub",
-        "🇷🇴 罗马尼亚 (Romania) 03 🔓2 - sub",
-        "🇷🇴 罗马尼亚 (Romania) 04 🔓2 - sub"
+        "🇷🇴 罗马尼亚 (Romania) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

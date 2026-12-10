@@ -5,7 +5,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔒 - sub",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub",
+      "server": "79.182.169.64",
+      "server_port": 443,
+      "uuid": "1e391410-221f-4c5e-be91-fb680ef7c1c8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "drop12.rumost.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w",
+          "short_id": "79ce1f37f5bed128"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓2 - sub",
       "server": "194.87.138.206",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -15,7 +36,7 @@
         "server_name": "kz4.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -29,14 +50,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔒 - sub"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔒 - sub"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -6,26 +6,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 🔓2 - sub",
-      "server": "178.212.35.198",
-      "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 🔓2 - sub",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -44,23 +24,34 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 02 🔓2 - sub",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 🔓1 - sub",
-      "server": "93.152.217.175",
+      "tag": "🇮🇳 印度 (India) 03 🔓2 - sub",
+      "server": "178.212.35.198",
       "server_port": 443,
-      "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
         "enabled": true,
-        "server_name": "insightfailover.ratethatrestaurant.org",
-        "insecure": false,
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/media/ws/"
       }
     },
     {
@@ -70,7 +61,7 @@
         "auto",
         "🇮🇳 印度 (India) 01 🔓2 - sub",
         "🇮🇳 印度 (India) 02 🔓2 - sub",
-        "🇮🇳 印度 (India) 03 🔓1 - sub"
+        "🇮🇳 印度 (India) 03 🔓2 - sub"
       ]
     },
     {
@@ -79,7 +70,7 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 🔓2 - sub",
         "🇮🇳 印度 (India) 02 🔓2 - sub",
-        "🇮🇳 印度 (India) 03 🔓1 - sub"
+        "🇮🇳 印度 (India) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
