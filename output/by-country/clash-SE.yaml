@@ -27,20 +27,22 @@ proxies:
   grpc-opts:
     grpc-service-name: api.v1.StreamService
 - name: 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
-  server: 45.8.93.80
+  server: 88.216.130.35
   port: 443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
-  flow: xtls-rprx-vision
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
   tls: true
   reality-opts:
-    public-key: IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4
-    short-id: 6f436f54dd74608f
-  servername: st2-sitestorage.msemse.ru
-  client-fingerprint: firefox
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: 1ffa7edc68cbee82
+  servername: store.shiftsforge.com
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
 - name: 🇸🇪 瑞典 (Sweden) 04 🔓2 - sub
-  server: 138.199.55.246
+  server: 62.93.166.155
   port: 52014
   udp: true
   type: vless
@@ -53,38 +55,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
-  server: 136.148.213.56
-  port: 443
+  server: 138.199.55.246
+  port: 52014
   udp: true
   type: vless
-  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-  servername: e9cc2et.se-p1.hopnode.icu
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
-  server: 177.3.209.210
-  port: 443
-  udp: true
-  type: hysteria2
-  password: a297506d-7144-40dd-95a8-8f36294ca7ba
-  sni: se.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 08 🔓2 - sub
+- name: 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
   server: 62.93.166.168
   port: 52014
   udp: true
@@ -96,22 +79,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
-  server: 62.93.166.155
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇪 瑞典 (Sweden) 10 🔓2 - sub
-  server: 138.199.55.230
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
+  server: 62.93.166.184
   port: 1270
   udp: true
   type: vmess
@@ -121,31 +91,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 11 🔓2 - sub
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
-  server: 153.56.228.241
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -158,11 +103,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 08 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 10 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 11 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -175,10 +115,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 08 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 10 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 11 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
 rules:
 - MATCH,PROXIES

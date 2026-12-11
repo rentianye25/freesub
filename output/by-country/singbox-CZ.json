@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 🔓2 - sub",
+      "tag": "🇨🇿 捷克 (Czech) 01 🔓1 - sub",
       "server": "195.133.93.179",
       "server_port": 9543,
       "uuid": "3d8554fe-5048-49cb-851c-b5f7074dd83b",
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 🔓2 - sub"
+        "🇨🇿 捷克 (Czech) 01 🔓1 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 🔓2 - sub"
+        "🇨🇿 捷克 (Czech) 01 🔓1 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

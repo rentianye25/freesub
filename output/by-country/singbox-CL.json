@@ -5,22 +5,14 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 01 🔓1 - sub",
-      "server": "104.19.250.20",
-      "server_port": 8443,
-      "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
+      "tag": "🇨🇱 智利 (Chile) 01 🔓2 - sub",
+      "server": "170.239.86.176",
+      "server_port": 40708,
+      "uuid": "53005ac8-eed1-4e32-8183-7152e099877a",
       "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "v2ray1.dozapp.xyz",
-        "insecure": false
-      },
       "transport": {
         "type": "ws",
-        "path": "/lMnsZUN4/",
-        "headers": {
-          "Host": "v2ray1.dozapp.xyz"
-        }
+        "path": "/arki"
       }
     },
     {
@@ -28,14 +20,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 🔓1 - sub"
+        "🇨🇱 智利 (Chile) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 🔓1 - sub"
+        "🇨🇱 智利 (Chile) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
