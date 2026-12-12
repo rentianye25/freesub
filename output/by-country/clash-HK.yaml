@@ -4,38 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 🔓1 - sub
-  server: 87.242.127.127
-  port: 15297
-  udp: true
-  type: vless
-  uuid: 5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84
-  tls: true
-  servername: it.amplik.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇭🇰 中国香港 (Hong Kong) 02 🔓2 - sub
-  server: 64.118.134.42
+- name: 🇭🇰 中国香港 (Hong Kong) 01 🔓2 - sub
+  server: 202.146.222.89
   port: 443
   udp: true
-  type: vless
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
-  tls: true
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-    short-id: 644b6810b537edec
-  servername: hk01.nube.mirrorspeed.com
-  client-fingerprint: firefox
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 02 🔓2 - sub
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: t.me
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 03 🔓2 - sub
   server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%255cx9f%255cx87%25c2%25a8%25c3%25b0%255cx9f%255cx87%25c2%25b3
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 04 🔓2 - sub
   server: 156.226.168.221
@@ -50,23 +41,38 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 05 🔓2 - sub
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 🔓1 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 01 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 02 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 03 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 04 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 05 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 🔓1 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 01 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 02 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 03 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 04 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 05 🔓2 - sub
 rules:
 - MATCH,PROXIES
