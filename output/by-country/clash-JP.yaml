@@ -5,90 +5,62 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 🔓2 - sub
-  server: 8.216.17.52
+  server: 8.209.249.190
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 02 🔓2 - sub
-  server: 161.33.20.255
-  port: 8880
+  server: 8.216.4.158
+  port: 5555
   udp: true
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 03 🔓2 - sub
-  server: 129.225.181.46
-  port: 8443
+  server: 47.91.16.50
+  port: 5555
   udp: true
-  type: hysteria2
-  password: oracle_hy2_pass_2026
-  sni: off,jp
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 04 🔓2 - sub
-  server: 158.101.151.157
-  port: 443
+  server: 8.216.9.151
+  port: 5555
   udp: true
-  type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 05 🔓2 - sub
-  server: 45.63.127.213
-  port: 443
+  server: 47.91.15.175
+  port: 5555
   udp: true
-  type: vless
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-  tls: true
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 06 🔓2 - sub
-  server: 23.175.24.62
-  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 🔓1 - sub
+  server: 8.216.8.135
+  port: 5555
   udp: true
-  type: vless
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: a63367d06006b716
-  servername: www.apple.com
-  client-fingerprint: safari
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 07 🔓2 - sub
-  server: 103.137.215.121
-  port: 443
+  server: 84.247.155.196
+  port: 80
   udp: true
-  type: vless
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  servername: www.apple.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
 - name: 🇯🇵 日本 (Japan) 08 🔓2 - sub
+  server: jp-telegram-khp25-viber-09773510813.premiumx.giize.com
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: cac43476cb1542a4830250444128b863
+- name: 🇯🇵 日本 (Japan) 09 🔓2 - sub
   server: 116.206.93.33
   port: 443
   udp: true
@@ -101,7 +73,67 @@ proxies:
     short-id: 9b395e284c122848
   servername: www.apple.com
   client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 09 🔓2 - sub
+- name: 🇯🇵 日本 (Japan) 10 🔓2 - sub
+  server: 103.137.215.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: 9de0781494911ff3
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 11 🔓2 - sub
+  server: 23.175.24.62
+  port: 443
+  udp: true
+  type: vless
+  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
+    short-id: a63367d06006b716
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 12 🔓2 - sub
+  server: 158.101.151.157
+  port: 443
+  udp: true
+  type: vless
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 13 🔓2 - sub
+  server: 161.33.20.255
+  port: 8880
+  udp: true
+  type: vmess
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 14 🔓2 - sub
+  server: 129.225.181.46
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  sni: bing.com%2cjp
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 15 🔓2 - sub
   server: 45.76.100.165
   port: 443
   udp: true
@@ -118,7 +150,31 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 10 🔓2 - sub
+- name: 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  server: 45.63.127.213
+  port: 443
+  udp: true
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  tls: true
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: b68f7194
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  server: 84.247.155.196
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+- name: 🇯🇵 日本 (Japan) 18 🔓2 - sub
   server: 139.162.91.137
   port: 443
   udp: true
@@ -135,13 +191,6 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 11 🔓2 - sub
-  server: 84.247.155.196
-  port: 80
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
 proxy-groups:
 - name: PROXIES
   type: select
@@ -152,12 +201,19 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 03 🔓2 - sub
   - 🇯🇵 日本 (Japan) 04 🔓2 - sub
   - 🇯🇵 日本 (Japan) 05 🔓2 - sub
-  - 🇯🇵 日本 (Japan) 06 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 06 🔓1 - sub
   - 🇯🇵 日本 (Japan) 07 🔓2 - sub
   - 🇯🇵 日本 (Japan) 08 🔓2 - sub
   - 🇯🇵 日本 (Japan) 09 🔓2 - sub
   - 🇯🇵 日本 (Japan) 10 🔓2 - sub
   - 🇯🇵 日本 (Japan) 11 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 12 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 13 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 14 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 15 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 18 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -168,11 +224,18 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 03 🔓2 - sub
   - 🇯🇵 日本 (Japan) 04 🔓2 - sub
   - 🇯🇵 日本 (Japan) 05 🔓2 - sub
-  - 🇯🇵 日本 (Japan) 06 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 06 🔓1 - sub
   - 🇯🇵 日本 (Japan) 07 🔓2 - sub
   - 🇯🇵 日本 (Japan) 08 🔓2 - sub
   - 🇯🇵 日本 (Japan) 09 🔓2 - sub
   - 🇯🇵 日本 (Japan) 10 🔓2 - sub
   - 🇯🇵 日本 (Japan) 11 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 12 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 13 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 14 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 15 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 18 🔓2 - sub
 rules:
 - MATCH,PROXIES
