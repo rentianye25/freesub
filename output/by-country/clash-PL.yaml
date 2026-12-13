@@ -6,32 +6,32 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   server: 217.30.10.44
-  port: 9052
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
-- name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
-  server: 217.30.10.44
-  port: 9006
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
-- name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
-  server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   server: 217.30.10.44
-  port: 9071
+  port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
+  password: S2zDyyPcmZN2h8EC
+- name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
+  server: 217.30.10.44
+  port: 9052
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: jt2ekBNc9HuVtm2a
+- name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
 - name: 🇵🇱 波兰 (Poland) 05 🔓2 - sub
   server: 217.30.10.44
   port: 9099
@@ -40,19 +40,79 @@ proxies:
   cipher: aes-256-cfb
   password: 7heRqkPG3hg4UnRm
 - name: 🇵🇱 波兰 (Poland) 06 🔓2 - sub
-  server: 144.31.171.20
+  server: 217.30.10.44
+  port: 9071
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mENfxTFQpRKKh4As
+- name: 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+  server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+  server: 217.30.10.44
+  port: 9095
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
+- name: 🇵🇱 波兰 (Poland) 09 🔓2 - sub
+  server: 217.30.10.44
+  port: 9062
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+  server: 217.30.10.44
+  port: 9063
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: aQqJbtwFGcCCaeL3
+- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  server: 45.198.0.190
+  port: 2224
+  udp: true
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: randomized
+- name: 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  server: 45.198.0.190
+  port: 8443
+  udp: true
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs
+    short-id: cd
+  servername: www.nvidia.com
+  client-fingerprint: randomized
+- name: 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  server: 144.31.171.12
   port: 443
   udp: true
   type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   tls: true
   servername: pl2.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 14 🔓2 - sub
   server: 103.112.70.144
   port: 32812
   udp: true
@@ -63,7 +123,7 @@ proxies:
     public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
     short-id: d43a51d6b0196f97
   servername: pl2.jetstoreapp.ru
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: 9d0812dacc59
@@ -79,6 +139,13 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 06 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 09 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 14 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,5 +158,12 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 06 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 09 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 14 🔓2 - sub
 rules:
 - MATCH,PROXIES

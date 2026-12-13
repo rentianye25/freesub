@@ -5,23 +5,26 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-      "server": "45.15.165.61",
-      "server_port": 443,
-      "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇨🇿 捷克 (Czech) 01 🔓2 - sub",
+      "server": "187.52.45.179",
+      "server_port": 34812,
+      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
       "tls": {
         "enabled": true,
-        "server_name": "fi.nepulsed.org",
+        "server_name": "cz2.jetstoreapp.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-          "short_id": "2d68a3ea032368b8"
+          "public_key": "3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU",
+          "short_id": "8643513c64b7f35e"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "7acacc2cc9d3"
       }
     },
     {
@@ -29,14 +32,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇮 芬兰 (Finland) 01 🔓2 - sub"
+        "🇨🇿 捷克 (Czech) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 芬兰 (Finland) 01 🔓2 - sub"
+        "🇨🇿 捷克 (Czech) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

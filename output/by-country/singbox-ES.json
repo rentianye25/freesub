@@ -7,9 +7,9 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 🔓2 - sub",
       "server": "5.188.181.201",
-      "server_port": 9014,
+      "server_port": 9020,
       "method": "aes-256-cfb",
-      "password": "KnJGad3FqTvjqbaX"
+      "password": "BNmAXXxAHYpTRdzu"
     },
     {
       "type": "shadowsocks",
@@ -23,13 +23,21 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 03 🔓2 - sub",
       "server": "5.188.181.201",
-      "server_port": 9020,
+      "server_port": 9003,
       "method": "aes-256-cfb",
-      "password": "BNmAXXxAHYpTRdzu"
+      "password": "JdmRK9gMEqFgs8nP"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 04 🔓2 - sub",
+      "server": "5.188.181.201",
+      "server_port": 9014,
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 🔓2 - sub",
       "server": "108.181.121.178",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -37,27 +45,31 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 05 🔓2 - sub",
-      "server": "5.188.181.201",
-      "server_port": 9029,
-      "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 06 🔓2 - sub",
-      "server": "leviko-es0761.shopingggg.ir",
+      "server": "108.181.121.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "qItG8SueYQcP"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇪🇸 西班牙 (Spain) 07 🔓2 - sub",
-      "server": "5.188.181.201",
-      "server_port": 9000,
-      "method": "aes-256-cfb",
-      "password": "a3GFYt36Sm82Vys9"
+      "server": "212.227.235.66",
+      "server_port": 2053,
+      "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
+          "short_id": "385366c80310403d"
+        }
+      }
     },
     {
       "type": "selector",
