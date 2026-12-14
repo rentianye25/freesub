@@ -1,0 +1,43 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "anytls",
+      "tag": "🇲🇴 MO 01 🔓2 - sub",
+      "server": "dnsjp.85s.me",
+      "server_port": 14789,
+      "password": "bf2a2884-d60e-4b50-a45e-90120755360a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dnsjp.85s.me",
+        "insecure": true
+      }
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇲🇴 MO 01 🔓2 - sub"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇲🇴 MO 01 🔓2 - sub"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

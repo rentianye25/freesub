@@ -6,24 +6,36 @@
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 🔓2 - sub",
-      "server": "103.115.109.49",
+      "server": "160.187.100.109",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/WangCai2🇨🇳",
+        "server_name": "160.187.100.109",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub",
-      "server": "vpn-tw-002.fastervpn.world",
+      "server": "103.115.109.49",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world",
+        "server_name": "https%25253a",
+        "insecure": true
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub",
+      "server": "dnsjp.85s.me",
+      "server_port": 31078,
+      "password": "bf2a2884-d60e-4b50-a45e-90120755360a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dnsjp.85s.me",
         "insecure": true
       }
     },
@@ -33,7 +45,8 @@
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 🔓2 - sub",
-        "🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub"
+        "🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub",
+        "🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub"
       ]
     },
     {
@@ -41,7 +54,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 🔓2 - sub",
-        "🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub"
+        "🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub",
+        "🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
