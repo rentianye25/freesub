@@ -4,34 +4,34 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub
-  server: 195.238.126.20
-  port: 9012
+- name: 🇱🇹 立陶宛 (Lithuania) 01 🔒 - sub
+  server: 195.238.126.84
+  port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
+  password: qYEN5HX4JKeVCdEC
 - name: 🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub
-  server: 195.238.126.20
-  port: 9008
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub
-  server: 195.238.126.20
-  port: 9011
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
   server: 195.238.126.20
   port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: Lp27rqyJq72bZsqX
+- name: 🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub
+  server: 195.238.126.20
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
+  server: 195.238.126.20
+  port: 9008
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub
   server: 195.238.126.20
   port: 9078
@@ -48,11 +48,11 @@ proxies:
   password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub
   server: 195.238.126.20
-  port: 9068
+  port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   server: 195.238.126.20
   port: 9002
@@ -65,7 +65,7 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub
+  - 🇱🇹 立陶宛 (Lithuania) 01 🔒 - sub
   - 🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
@@ -78,7 +78,7 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub
+  - 🇱🇹 立陶宛 (Lithuania) 01 🔒 - sub
   - 🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
