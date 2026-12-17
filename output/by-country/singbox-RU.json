@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
       "server": "178.130.46.77",
       "server_port": 443,
       "uuid": "f4e6c89d-42e8-4a96-9a29-99645f97f755",
@@ -25,18 +33,43 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub",
+      "server": "188.225.27.89",
+      "server_port": 443,
+      "uuid": "f13e6c02-b466-4ff5-a374-b10fd906236d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "spot.dataconflux.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tSpTkVBbCXfcjIFFiL6Vty7DeCagNJVDoc0oybw1rGw",
+          "short_id": "02c3c84909d66ef9"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub"
+        "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
+        "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
+        "🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub"
+        "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
+        "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
+        "🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
