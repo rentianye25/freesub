@@ -26,6 +26,18 @@
     {
       "type": "trojan",
       "tag": "🇦🇺 澳大利亚 (Australia) 03 🔓2 - sub",
+      "server": "87.121.33.113",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "glad-mallard.otter826.click",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇦🇺 澳大利亚 (Australia) 04 🔓2 - sub",
       "server": "87.121.33.206",
       "server_port": 443,
       "password": "UX82473651",
@@ -37,18 +49,6 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇦🇺 澳大利亚 (Australia) 04 🔓2 - sub",
-      "server": "87.121.33.113",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "glad-mallard.otter826.click",
-        "insecure": false
       }
     },
     {
