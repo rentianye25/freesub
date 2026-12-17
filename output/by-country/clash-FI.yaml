@@ -4,33 +4,13 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇫🇮 芬兰 (Finland) 01 🔓1 - sub
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
+- name: 🇫🇮 芬兰 (Finland) 01 🔓2 - sub
   server: 65.109.182.74
   port: 8585
   udp: true
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
-  server: 107.149.35.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
+- name: 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
   server: 95.216.27.15
   port: 2054
   udp: true
@@ -42,25 +22,53 @@ proxies:
     short-id: abc0f18b2c98bc7e
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  server: 109.172.54.170
-  port: 8443
+- name: 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
+  server: 196.196.208.15
+  port: 443
   udp: true
   type: vless
-  uuid: 9f195b92-1122-51ce-84de-13f339786fed
+  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
-    short-id: 36a7c1d53916950c
-  servername: fi.illusion-vpn.ru
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
+  server: leviko-fi2936.shopingggg.ir
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
+  server: 77.232.140.7
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  tls: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇫🇮 芬兰 (Finland) 01 🔓1 - sub
+  - 🇫🇮 芬兰 (Finland) 01 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
@@ -70,7 +78,7 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮 芬兰 (Finland) 01 🔓1 - sub
+  - 🇫🇮 芬兰 (Finland) 01 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub

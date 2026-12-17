@@ -5,19 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub
-  server: 195.238.126.84
-  port: 9039
+  server: 195.238.126.20
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub
   server: 195.238.126.20
-  port: 9002
+  port: 9012
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
+  password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub
   server: 195.238.126.20
   port: 9011
@@ -26,59 +26,53 @@ proxies:
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
-  server: 195.238.126.20
-  port: 9086
+  server: 87.86.208.16
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 06 🔓2 - sub
-  server: 195.238.126.20
-  port: 9012
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub
   server: 195.238.126.20
   port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
+- name: 🇱🇹 立陶宛 (Lithuania) 06 🔓2 - sub
+  server: 195.238.126.20
+  port: 9045
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: Lp27rqyJq72bZsqX
+- name: 🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub
   server: 195.238.126.20
   port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: JCJpbRbQZNw9XFZG
-- name: 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
+- name: 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   server: 195.238.126.20
-  port: 9068
+  port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
-  server: 82.24.145.123
-  port: 443
+  password: b8KkNDjEd5QqFyRm
+- name: 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
+  server: 195.238.126.20
+  port: 9086
   udp: true
-  type: vless
-  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
-  tls: true
-  reality-opts:
-    public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
-    short-id: 392a64e80208ccbf
-  servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,7 +87,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
-  - 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,6 +101,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
-  - 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
 rules:
 - MATCH,PROXIES
