@@ -12,14 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 02 🔓2 - sub
-  server: 202.50.253.90
+  server: 202.50.253.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 03 🔓2 - sub
-  server: 202.50.253.99
+  server: 185.164.175.81
   port: 19999
   udp: true
   type: ss
@@ -33,50 +33,50 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 05 🔓2 - sub
-  server: 202.50.253.18
+  server: 202.50.253.90
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 06 🔓2 - sub
-  server: 202.50.253.72
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 07 🔓2 - sub
-  server: 202.50.253.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 08 🔓2 - sub
-  server: 202.50.253.119
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 09 🔓2 - sub
-  server: 202.50.253.63
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 10 🔓2 - sub
   server: 202.50.253.54
   port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 11 🔓2 - sub
-  server: 202.50.253.45
+- name: 🇮🇹 意大利 (Italy) 07 🔓2 - sub
+  server: 202.50.253.119
   port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 08 🔓2 - sub
+  server: 202.50.253.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 09 🔓2 - sub
+  server: 202.50.253.128
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 10 🔓2 - sub
+  server: 202.50.253.108
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 11 🔓2 - sub
+  server: 202.50.253.27
+  port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
@@ -89,14 +89,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 13 🔓2 - sub
-  server: 202.50.253.81
+  server: 202.50.253.99
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 14 🔓2 - sub
-  server: 202.50.253.36
+  server: 202.50.253.72
   port: 19999
   udp: true
   type: ss
@@ -104,39 +104,47 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 15 🔓2 - sub
   server: 202.50.253.45
-  port: 2999
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 16 🔓2 - sub
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 17 🔓2 - sub
+  server: 202.50.253.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 18 🔓2 - sub
   server: 57.131.27.21
   port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
-- name: 🇮🇹 意大利 (Italy) 17 🔓2 - sub
-  server: 202.50.253.27
+- name: 🇮🇹 意大利 (Italy) 19 🔓2 - sub
+  server: 202.50.253.45
   port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 18 🔓2 - sub
-  server: 81.22.36.7
-  port: 52014
+- name: 🇮🇹 意大利 (Italy) 20 🔓2 - sub
+  server: 202.50.253.81
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 19 🔓2 - sub
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 21 🔓2 - sub
   server: 185.164.175.115
   port: 52014
   udp: true
@@ -149,8 +157,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 20 🔓2 - sub
-  server: 185.164.175.34
+- name: 🇮🇹 意大利 (Italy) 22 🔓2 - sub
+  server: 81.22.36.16
   port: 52014
   udp: true
   type: vless
@@ -162,32 +170,8 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 21 🔓2 - sub
-  server: 185.164.175.42
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 22 🔓2 - sub
-  server: 202.50.253.106
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
 - name: 🇮🇹 意大利 (Italy) 23 🔓2 - sub
-  server: 202.50.253.133
+  server: 185.164.175.134
   port: 52014
   udp: true
   type: vless
@@ -200,7 +184,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇹 意大利 (Italy) 24 🔓2 - sub
-  server: 202.50.253.6
+  server: 185.164.175.42
   port: 11371
   udp: true
   type: vmess
@@ -211,46 +195,32 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇹 意大利 (Italy) 25 🔓2 - sub
-  server: 202.50.253.123
-  port: 11371
+  server: 185.164.175.34
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇮🇹 意大利 (Italy) 26 🔓2 - sub
-  server: 202.50.253.33
-  port: 11371
+  server: 185.164.175.79
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇮🇹 意大利 (Italy) 27 🔓2 - sub
-  server: 91.201.65.122
-  port: 9074
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p5wSkb2uM3pKSS3j
-- name: 🇮🇹 意大利 (Italy) 28 🔓2 - sub
-  server: 185.164.175.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 29 🔓2 - sub
   server: 185.164.175.33
   port: 11371
   udp: true
@@ -261,20 +231,159 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 30 🔓2 - sub
-  server: 82.118.16.189
-  port: 443
+- name: 🇮🇹 意大利 (Italy) 28 🔓2 - sub
+  server: 185.164.175.97
+  port: 52014
   udp: true
   type: vless
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
-  servername: www.cloudflare.com
-  client-fingerprint: ios
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 29 🔓2 - sub
+  server: 185.164.175.143
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇹 意大利 (Italy) 30 🔓2 - sub
+  server: 185.164.175.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇮🇹 意大利 (Italy) 31 🔓2 - sub
+  server: 185.164.175.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 32 🔓2 - sub
+  server: 81.22.36.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 33 🔓2 - sub
+  server: 185.164.175.62
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 34 🔓2 - sub
+  server: 202.50.253.133
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇹 意大利 (Italy) 35 🔓2 - sub
+  server: 91.201.65.122
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇮🇹 意大利 (Italy) 36 🔓2 - sub
+  server: 91.201.65.122
+  port: 9074
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: p5wSkb2uM3pKSS3j
+- name: 🇮🇹 意大利 (Italy) 37 🔓2 - sub
+  server: 202.50.253.123
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 38 🔓2 - sub
+  server: 202.50.253.132
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 39 🔓2 - sub
+  server: 202.50.253.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 40 🔓2 - sub
+  server: 202.50.253.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 41 🔓2 - sub
+  server: 91.201.65.122
+  port: 9070
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: bf7v334KKDV3YDhH
+- name: 🇮🇹 意大利 (Italy) 42 🔓2 - sub
   server: 82.118.16.187
   port: 443
   udp: true
@@ -287,42 +396,31 @@ proxies:
     short-id: cd6065902eea7a02
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 32 🔓2 - sub
-  server: 91.201.65.122
-  port: 9070
+- name: 🇮🇹 意大利 (Italy) 43 🔓2 - sub
+  server: 82.118.16.189
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: bf7v334KKDV3YDhH
-- name: 🇮🇹 意大利 (Italy) 33 🔓2 - sub
-  server: 91.201.65.122
-  port: 9092
+  type: vless
+  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+    short-id: 1e9a49dd374c1191
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇹 意大利 (Italy) 44 🔓2 - sub
+  server: 202.50.253.42
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: TyNkGmp9hs6eGpDK
-- name: 🇮🇹 意大利 (Italy) 34 🔓2 - sub
-  server: 91.201.65.122
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
-- name: 🇮🇹 意大利 (Italy) 35 🔓2 - sub
-  server: 91.201.65.122
-  port: 9065
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: PeHSHm5SqEjBuEXE
-- name: 🇮🇹 意大利 (Italy) 36 🔓2 - sub
-  server: 91.201.65.122
-  port: 9050
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FG5ddLsMPbV5CutE
-- name: 🇮🇹 意大利 (Italy) 37 🔓2 - sub
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 45 🔓2 - sub
   server: 143.246.139.172
   port: 7272
   udp: true
@@ -330,21 +428,47 @@ proxies:
   password: NS7FURzCx_K7nfa50vG69q3qEUjgj5jy
   sni: italyannkkk.lahey.one
   skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 38 🔓2 - sub
+- name: 🇮🇹 意大利 (Italy) 46 🔓2 - sub
+  server: 202.50.253.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇹 意大利 (Italy) 47 🔓2 - sub
   server: 91.201.65.122
   port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: b8KkNDjEd5QqFyRm
-- name: 🇮🇹 意大利 (Italy) 39 🔓2 - sub
+- name: 🇮🇹 意大利 (Italy) 48 🔓2 - sub
   server: 91.201.65.122
-  port: 9097
+  port: 9059
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Sn5B7jTqr76aCJT8
-- name: 🇮🇹 意大利 (Italy) 40 🔓2 - sub
+  password: 9XwYyZsK8SNzQDtY
+- name: 🇮🇹 意大利 (Italy) 49 🔒 - sub
+  server: 87191.sdwan.digitaldashcloud.com
+  port: 50175
+  udp: true
+  type: vless
+  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
+    short-id: 39f91686f6377b
+  servername: api.adidas.com
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 50 🔓2 - sub
   server: 94.183.234.245
   port: 443
   udp: true
@@ -356,7 +480,7 @@ proxies:
     public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
     short-id: 7f1e29593aa94ad1
   servername: www.bing.com
-  client-fingerprint: qq
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -402,6 +526,16 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 38 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 39 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 40 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 41 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 42 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 43 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 44 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 45 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 46 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 47 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 48 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 49 🔒 - sub
+  - 🇮🇹 意大利 (Italy) 50 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -447,5 +581,15 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 38 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 39 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 40 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 41 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 42 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 43 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 44 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 45 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 46 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 47 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 48 🔓2 - sub
+  - 🇮🇹 意大利 (Italy) 49 🔒 - sub
+  - 🇮🇹 意大利 (Italy) 50 🔓2 - sub
 rules:
 - MATCH,PROXIES
