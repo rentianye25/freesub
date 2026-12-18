@@ -33,34 +33,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub",
-      "server": "158.173.197.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 🔓2 - sub",
-      "server": "158.173.197.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 🔓2 - sub",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub",
       "server": "158.173.197.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -80,9 +54,35 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 🔓2 - sub",
+      "server": "158.173.197.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 🔓2 - sub",
+      "server": "158.173.197.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 🔓2 - sub",
-      "server": "104.16.117.43",
+      "server": "104.16.62.25",
       "server_port": 2095,
       "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
       "transport": {

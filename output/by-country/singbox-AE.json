@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 01 🔓2 - sub",
-      "server": "151.241.19.36",
+      "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,10 +14,59 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub",
-      "server": "151.241.19.29",
+      "server": "151.241.19.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 🔓2 - sub",
+      "server": "151.245.74.121",
+      "server_port": 443,
+      "uuid": "e9a26cdb-9557-4575-971b-49ce16f905ac",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "anytype.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A",
+          "short_id": "eb3f70d5c2adb308"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 04 🔓2 - sub",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 🔓2 - sub",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
     },
     {
       "type": "selector",
@@ -25,7 +74,10 @@
       "outbounds": [
         "auto",
         "🇦🇪 阿联酋 (UAE) 01 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub"
+        "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub",
+        "🇦🇪 阿联酋 (UAE) 03 🔓2 - sub",
+        "🇦🇪 阿联酋 (UAE) 04 🔓2 - sub",
+        "🇦🇪 阿联酋 (UAE) 05 🔓2 - sub"
       ]
     },
     {
@@ -33,7 +85,10 @@
       "tag": "auto",
       "outbounds": [
         "🇦🇪 阿联酋 (UAE) 01 🔓2 - sub",
-        "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub"
+        "🇦🇪 阿联酋 (UAE) 02 🔓2 - sub",
+        "🇦🇪 阿联酋 (UAE) 03 🔓2 - sub",
+        "🇦🇪 阿联酋 (UAE) 04 🔓2 - sub",
+        "🇦🇪 阿联酋 (UAE) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
