@@ -51,14 +51,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 06 🔓2 - sub
-  server: vpn-tw-002.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,7 +61,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 06 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -80,6 +71,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 06 🔓2 - sub
 rules:
 - MATCH,PROXIES
