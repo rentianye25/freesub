@@ -13,7 +13,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 🔒 - sub",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
+      "server": "213.183.63.60",
+      "server_port": 9061,
+      "method": "aes-256-cfb",
+      "password": "4R3hUfZ2FHhDmNcP"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 🔓2 - sub",
       "server": "213.183.63.60",
       "server_port": 9064,
       "method": "aes-256-cfb",
@@ -21,27 +29,19 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9049,
-      "method": "aes-256-cfb",
-      "password": "PRBf4BS2HvJqtWxY"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
-      "server": "82.22.99.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "213.183.63.60",
+      "server_port": 9028,
+      "method": "aes-256-cfb",
+      "password": "9eeJ2fwnZA5Fxgz8"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
-      "server": "82.22.99.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "213.183.63.60",
+      "server_port": 9098,
+      "method": "aes-256-cfb",
+      "password": "aLpQtfEZe445QyHk"
     },
     {
       "type": "shadowsocks",
@@ -55,37 +55,58 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 07 🔓2 - sub",
       "server": "213.183.63.60",
+      "server_port": 9029,
+      "method": "aes-256-cfb",
+      "password": "dU3DSNS8wYPXzEKw"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
+      "server": "213.183.63.60",
+      "server_port": 9049,
+      "method": "aes-256-cfb",
+      "password": "PRBf4BS2HvJqtWxY"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
+      "server": "82.22.99.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
+      "server": "213.183.63.60",
       "server_port": 9066,
       "method": "aes-256-cfb",
       "password": "2KUaE2a8NWTvuCZ3"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9028,
-      "method": "aes-256-cfb",
-      "password": "9eeJ2fwnZA5Fxgz8"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9098,
-      "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
-      "server": "213.183.63.60",
-      "server_port": 9061,
-      "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
+      "server": "82.22.99.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub",
+      "server": "82.22.99.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 13 🔓2 - sub",
       "server": "82.22.99.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -98,7 +119,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 14 🔓2 - sub",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -108,7 +129,7 @@
         "server_name": "gateway.icloud.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -123,7 +144,7 @@
       "outbounds": [
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 02 🔒 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 03 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
@@ -133,7 +154,9 @@
         "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub"
+        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 13 🔓2 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 14 🔓2 - sub"
       ]
     },
     {
@@ -141,7 +164,7 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 02 🔒 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 02 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 03 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 04 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 05 🔓2 - sub",
@@ -151,7 +174,9 @@
         "🇧🇬 保加利亚 (Bulgaria) 09 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 10 🔓2 - sub",
         "🇧🇬 保加利亚 (Bulgaria) 11 🔓2 - sub",
-        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub"
+        "🇧🇬 保加利亚 (Bulgaria) 12 🔓2 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 13 🔓2 - sub",
+        "🇧🇬 保加利亚 (Bulgaria) 14 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,25 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇴 MO 01 🔓2 - sub
-  server: gzcmtj.alibabaapi6.com
-  port: 33028
+- name: 🇲🇽 墨西哥 (Mexico) 01 🔓2 - sub
+  server: 151.242.20.36
+  port: 19999
   udp: true
-  type: trojan
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  sni: bing.com
-  skip-cert-verify: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇴 MO 01 🔓2 - sub
+  - 🇲🇽 墨西哥 (Mexico) 01 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇴 MO 01 🔓2 - sub
+  - 🇲🇽 墨西哥 (Mexico) 01 🔓2 - sub
 rules:
 - MATCH,PROXIES

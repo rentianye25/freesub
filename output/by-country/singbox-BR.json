@@ -12,25 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 02 🔓2 - sub",
-      "server": "201.7.22.35",
-      "server_port": 443,
-      "uuid": "46fe6605-7b52-401a-a6a3-5c7de1a128de",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl-35.cdcult.ru",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
+      "server": "103.14.27.185",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -44,7 +31,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -80,19 +67,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 06 🔓2 - sub",
-      "server": "103.14.27.207",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -101,8 +75,7 @@
         "🇧🇷 巴西 (Brazil) 02 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 03 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 04 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 05 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 06 🔓2 - sub"
+        "🇧🇷 巴西 (Brazil) 05 🔓2 - sub"
       ]
     },
     {
@@ -113,8 +86,7 @@
         "🇧🇷 巴西 (Brazil) 02 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 03 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 04 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 05 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 06 🔓2 - sub"
+        "🇧🇷 巴西 (Brazil) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

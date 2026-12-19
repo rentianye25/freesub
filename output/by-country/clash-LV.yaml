@@ -16,9 +16,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub
-  server: 87.82.206.15
+  server: 87.82.206.6
   port: 11371
   udp: true
   type: vmess
@@ -53,6 +53,21 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub
+  server: 185.135.86.175
+  port: 9033
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: UTJA57ypk2XKQpnm
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub
+  server: 104.165.205.42
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: true
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub
   server: 82.24.154.98
   port: 443
   udp: true
@@ -64,15 +79,7 @@ proxies:
     short-id: 0b33dbeefa773325
   servername: e842det.lv1.hopnode.icu
   client-fingerprint: chrome
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub
-  server: 104.165.205.42
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  sni: speedtestmark.com
-  skip-cert-verify: true
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 🔓2 - sub
   server: 45.38.143.210
   port: 30584
   udp: true
@@ -83,7 +90,7 @@ proxies:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
     short-id: 67ece882d65d0f1a
   servername: m.vk.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,6 +103,7 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub
+  - 🇱🇻 拉脱维亚 (Latvia) 08 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,5 +116,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub
+  - 🇱🇻 拉脱维亚 (Latvia) 08 🔓2 - sub
 rules:
 - MATCH,PROXIES
