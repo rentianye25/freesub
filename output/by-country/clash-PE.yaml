@@ -4,28 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇳 CN 01 🔒 - sub
-  server: 120.48.133.162
-  port: 10086
+- name: 🇵🇪 秘鲁 (Peru) 01 🔓2 - sub
+  server: 82.47.13.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇳 CN 01 🔒 - sub
+  - 🇵🇪 秘鲁 (Peru) 01 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇳 CN 01 🔒 - sub
+  - 🇵🇪 秘鲁 (Peru) 01 🔓2 - sub
 rules:
 - MATCH,PROXIES
