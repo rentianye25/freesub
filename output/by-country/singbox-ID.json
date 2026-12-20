@@ -12,18 +12,33 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇩 印尼 (Indonesia) 02 🔓2 - sub",
+      "server": "87.229.48.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub"
+        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub",
+        "🇮🇩 印尼 (Indonesia) 02 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub"
+        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub",
+        "🇮🇩 印尼 (Indonesia) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
