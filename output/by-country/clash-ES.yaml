@@ -6,55 +6,55 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 🔓2 - sub
   server: 5.188.181.201
-  port: 9019
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸 西班牙 (Spain) 02 🔓2 - sub
-  server: 5.188.181.201
   port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: VcFuyXvND2yQWSFY
-- name: 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
+- name: 🇪🇸 西班牙 (Spain) 02 🔓2 - sub
   server: 5.188.181.201
   port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
+- name: 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
+  server: 5.188.181.201
+  port: 9019
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
 - name: 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
+  server: 5.188.181.201
+  port: 9030
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+- name: 🇪🇸 西班牙 (Spain) 06 🔓2 - sub
+  server: 5.188.181.201
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇪🇸 西班牙 (Spain) 07 🔓2 - sub
   server: 5.188.181.201
   port: 9020
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: BNmAXXxAHYpTRdzu
-- name: 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
-  server: 5.188.181.201
-  port: 9040
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-- name: 🇪🇸 西班牙 (Spain) 06 🔒 - sub
-  server: 5.188.181.201
-  port: 9037
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: TN2YqghxeFDKZfLU
-- name: 🇪🇸 西班牙 (Spain) 07 🔓2 - sub
-  server: 151.247.78.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 08 🔓2 - sub
-  server: 62.93.179.119
+  server: 93.177.115.27
   port: 19999
   udp: true
   type: ss
@@ -68,14 +68,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 10 🔓2 - sub
-  server: 80.174.120.9
+  server: 151.247.78.45
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 11 🔓2 - sub
-  server: 93.177.115.99
+  server: 80.174.120.9
   port: 19999
   udp: true
   type: ss
@@ -89,56 +89,56 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
 - name: 🇪🇸 西班牙 (Spain) 13 🔓2 - sub
-  server: 93.177.115.81
+  server: 93.177.115.99
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 14 🔓2 - sub
-  server: 93.177.115.36
+  server: 93.177.115.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 15 🔓2 - sub
-  server: 93.177.115.45
+  server: 62.93.179.119
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 16 🔓2 - sub
-  server: 93.177.115.9
+  server: 93.177.115.72
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 17 🔓2 - sub
-  server: 93.177.115.63
+  server: 93.177.115.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 18 🔓2 - sub
+  server: 93.177.115.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 19 🔓2 - sub
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 19 🔓2 - sub
-  server: 93.177.115.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 20 🔓2 - sub
-  server: 93.177.115.18
+  server: 93.177.115.45
   port: 19999
   udp: true
   type: ss
@@ -152,29 +152,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 22 🔓2 - sub
-  server: 151.247.78.52
-  port: 52014
+  server: 93.177.115.63
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 23 🔓2 - sub
-  server: 80.174.120.17
-  port: 1270
+  server: 93.177.115.36
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 24 🔓2 - sub
   server: 151.247.78.24
   port: 11371
@@ -187,7 +177,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇸 西班牙 (Spain) 25 🔓2 - sub
-  server: 93.177.115.43
+  server: 151.247.78.52
   port: 52014
   udp: true
   type: vless
@@ -200,13 +190,30 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇪🇸 西班牙 (Spain) 26 🔓2 - sub
-  server: 5.188.181.201
-  port: 9005
+  server: 80.174.120.17
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇪🇸 西班牙 (Spain) 27 🔓2 - sub
+  server: 93.177.115.43
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 28 🔓2 - sub
   server: 93.177.115.7
   port: 52014
   udp: true
@@ -219,6 +226,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 29 🔓2 - sub
+  server: 93.177.115.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -229,7 +243,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
-  - 🇪🇸 西班牙 (Spain) 06 🔒 - sub
+  - 🇪🇸 西班牙 (Spain) 06 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 07 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 08 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 09 🔓2 - sub
@@ -251,6 +265,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 25 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 26 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 27 🔓2 - sub
+  - 🇪🇸 西班牙 (Spain) 28 🔓2 - sub
+  - 🇪🇸 西班牙 (Spain) 29 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -261,7 +277,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 03 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 04 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 05 🔓2 - sub
-  - 🇪🇸 西班牙 (Spain) 06 🔒 - sub
+  - 🇪🇸 西班牙 (Spain) 06 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 07 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 08 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 09 🔓2 - sub
@@ -283,5 +299,7 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 25 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 26 🔓2 - sub
   - 🇪🇸 西班牙 (Spain) 27 🔓2 - sub
+  - 🇪🇸 西班牙 (Spain) 28 🔓2 - sub
+  - 🇪🇸 西班牙 (Spain) 29 🔓2 - sub
 rules:
 - MATCH,PROXIES

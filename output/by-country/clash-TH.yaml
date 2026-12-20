@@ -23,17 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
   server: 13.249.74.88
   port: 80
   udp: true
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
-  - 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
-  - 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
 rules:
 - MATCH,PROXIES
