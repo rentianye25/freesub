@@ -11,16 +11,13 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
-  server: 95.216.27.15
-  port: 8444
+- name: 🇫🇮 芬兰 (Finland) 02 🔓1 - sub
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  type: hysteria2
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   server: 107.149.35.16
   port: 52014
@@ -45,36 +42,50 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 05 🔒 - sub
-  server: 65.109.187.2
+- name: 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
+  server: 95.216.27.15
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+- name: 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
+  server: 77.83.247.149
   port: 443
   udp: true
   type: vless
-  uuid: 894bfb03-ccd6-46b8-bc62-42a081b3e539
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
   flow: xtls-rprx-vision
   tls: true
-  servername: cd6-46b8-b-fi-d.pclients.de
-  skip-cert-verify: false
-  client-fingerprint: firefox
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 芬兰 (Finland) 01 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
+  - 🇫🇮 芬兰 (Finland) 02 🔓1 - sub
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 05 🔒 - sub
+  - 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
+  - 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 芬兰 (Finland) 01 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 02 🔓2 - sub
+  - 🇫🇮 芬兰 (Finland) 02 🔓1 - sub
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 05 🔒 - sub
+  - 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
+  - 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
 rules:
 - MATCH,PROXIES
