@@ -4,12 +4,24 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 🔓2 - sub",
-      "server": "102.37.156.224",
+      "server": "187.55.160.9",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aduB9HGxQHjA2SBMRjkHX6"
+      "uuid": "650aa1bb-d281-4356-94ec-f37e18f3e3a9",
+      "tls": {
+        "enabled": true,
+        "server_name": "alder-fen.cdn.cachefleet.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "lqf494l6wg00q71y"
+      }
     },
     {
       "type": "shadowsocks",
@@ -20,12 +32,21 @@
       "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 03 🔓2 - sub",
+      "server": "102.37.156.224",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇿🇦 南非 (South Africa) 01 🔓2 - sub",
-        "🇿🇦 南非 (South Africa) 02 🔓2 - sub"
+        "🇿🇦 南非 (South Africa) 02 🔓2 - sub",
+        "🇿🇦 南非 (South Africa) 03 🔓2 - sub"
       ]
     },
     {
@@ -33,7 +54,8 @@
       "tag": "auto",
       "outbounds": [
         "🇿🇦 南非 (South Africa) 01 🔓2 - sub",
-        "🇿🇦 南非 (South Africa) 02 🔓2 - sub"
+        "🇿🇦 南非 (South Africa) 02 🔓2 - sub",
+        "🇿🇦 南非 (South Africa) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
