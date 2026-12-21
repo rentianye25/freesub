@@ -25,12 +25,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇳🇿 新西兰 (New Zealand) 03 🔓2 - sub",
+      "server": "151.241.36.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇳🇿 新西兰 (New Zealand) 01 🔓2 - sub",
-        "🇳🇿 新西兰 (New Zealand) 02 🔓2 - sub"
+        "🇳🇿 新西兰 (New Zealand) 02 🔓2 - sub",
+        "🇳🇿 新西兰 (New Zealand) 03 🔓2 - sub"
       ]
     },
     {
@@ -38,7 +47,8 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇿 新西兰 (New Zealand) 01 🔓2 - sub",
-        "🇳🇿 新西兰 (New Zealand) 02 🔓2 - sub"
+        "🇳🇿 新西兰 (New Zealand) 02 🔓2 - sub",
+        "🇳🇿 新西兰 (New Zealand) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

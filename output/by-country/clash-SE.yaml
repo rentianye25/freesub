@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 🔓2 - sub
-  server: 151.247.88.18
+  server: 45.159.13.9
   port: 19999
   udp: true
   type: ss
@@ -19,14 +19,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
-  server: 45.159.13.9
+  server: 151.247.88.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 04 🔓2 - sub
-  server: 151.247.88.27
+  server: 151.247.88.9
   port: 19999
   udp: true
   type: ss
@@ -47,19 +47,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
-  server: 48.103.230.79
-  port: 443
+  server: 151.247.88.36
+  port: 19999
   udp: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: random
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 08 🔓2 - sub
-  server: 62.93.166.168
+  server: 151.247.88.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
+  server: 62.93.166.155
   port: 52014
   udp: true
   type: vless
@@ -70,20 +72,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: safari
-- name: 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
-  server: 62.93.166.180
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 10 🔓2 - sub
-  server: 151.247.88.44
+  server: 151.247.88.8
   port: 1270
   udp: true
   type: vmess
@@ -94,7 +85,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 11 🔓2 - sub
-  server: 138.199.55.230
+  server: 45.159.13.8
   port: 1270
   udp: true
   type: vmess
@@ -116,20 +107,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: ios
+  client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 13 🔓2 - sub
-  server: 151.247.88.87
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 14 🔓2 - sub
-  server: 62.93.166.155
+  server: 62.93.166.168
   port: 52014
   udp: true
   type: vless
@@ -140,10 +120,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: edge
+- name: 🇸🇪 瑞典 (Sweden) 14 🔓2 - sub
+  server: 62.93.166.180
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 15 🔓2 - sub
-  server: 45.159.13.8
-  port: 1270
+  server: 151.247.88.87
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -153,20 +144,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 16 🔓2 - sub
-  server: 138.124.86.230
-  port: 48115
+  server: 138.199.55.230
+  port: 1270
   udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: 138-124-86-230.sslip.io
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 17 🔓2 - sub
-  server: 62.93.166.184
+  server: 151.247.88.44
   port: 1270
   udp: true
   type: vmess
@@ -177,16 +166,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 18 🔓2 - sub
-  server: 151.247.88.8
-  port: 1270
+  server: 138.124.86.230
+  port: 48115
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   tls: true
-  servername: xmfhlpy.com
+  servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 19 🔓2 - sub
   server: 62.93.166.132
   port: 52014
@@ -199,6 +190,18 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇸🇪 瑞典 (Sweden) 20 🔓2 - sub
+  server: 48.103.230.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: random
 proxy-groups:
 - name: PROXIES
@@ -224,6 +227,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 17 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 18 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 19 🔓2 - sub
+  - 🇸🇪 瑞典 (Sweden) 20 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -248,5 +252,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 17 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 18 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 19 🔓2 - sub
+  - 🇸🇪 瑞典 (Sweden) 20 🔓2 - sub
 rules:
 - MATCH,PROXIES

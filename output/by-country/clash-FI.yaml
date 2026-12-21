@@ -30,7 +30,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
   server: 107.149.35.15
   port: 11371
@@ -43,46 +43,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  server: 94.183.234.245
-  port: 443
+  server: 95.216.27.15
+  port: 8444
   udp: true
-  type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
-  client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 07 🔓2 - sub
-  server: 84.22.150.39
-  port: 7443
-  udp: true
-  type: vless
-  uuid: 5cc814de-2bbb-4409-ad8c-ee841ca7bad1
-  tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,8 +62,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 07 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,7 +72,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 04 🔓2 - sub
   - 🇫🇮 芬兰 (Finland) 05 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 06 🔓2 - sub
-  - 🇫🇮 芬兰 (Finland) 07 🔓2 - sub
 rules:
 - MATCH,PROXIES
