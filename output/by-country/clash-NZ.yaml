@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇿 新西兰 (New Zealand) 02 🔓2 - sub
-  server: 151.241.36.9
+  server: 151.241.36.18
   port: 19999
   udp: true
   type: ss
