@@ -10,17 +10,8 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
-- name: 🇷🇺 俄罗斯 (Russia) 02 🔓1 - sub
-  server: 194.26.229.207
-  port: 2200
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-- name: 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
+- name: 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -35,49 +26,19 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  server: 168.113.187.116
-  port: 443
-  udp: true
-  type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: files.vpvi.store
-  skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: 110bbb92-bdb1-4970-8989-7b2c6e5a1762
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 02 🔓1 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
+  - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 02 🔓1 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
+  - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
 rules:
 - MATCH,PROXIES

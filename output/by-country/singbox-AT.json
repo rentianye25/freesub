@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 01 🔓2 - sub",
-      "server": "95.177.87.58",
+      "server": "82.110.60.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 02 🔓2 - sub",
-      "server": "154.47.19.45",
+      "server": "154.47.19.38",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,22 +22,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 03 🔓2 - sub",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 04 🔓2 - sub",
-      "server": "31.77.117.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇹 奥地利 (Austria) 05 🔓2 - sub",
       "server": "154.47.19.43",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -45,8 +29,24 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 04 🔓2 - sub",
+      "server": "154.47.19.33",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 05 🔓2 - sub",
+      "server": "154.47.19.45",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 06 🔓2 - sub",
-      "server": "31.77.117.18",
+      "server": "31.77.117.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -54,16 +54,24 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 07 🔓2 - sub",
-      "server": "82.110.60.9",
+      "server": "31.77.117.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇦🇹 奥地利 (Austria) 08 🔓2 - sub",
+      "server": "95.177.87.58",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇦🇹 奥地利 (Austria) 08 🔓2 - sub",
-      "server": "95.177.87.46",
-      "server_port": 1270,
+      "tag": "🇦🇹 奥地利 (Austria) 09 🔓2 - sub",
+      "server": "154.47.19.226",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -73,22 +81,10 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇦🇹 奥地利 (Austria) 09 🔓2 - sub",
-      "server": "62.60.239.64",
-      "server_port": 8443,
-      "password": "0eb8aa8e7d845ff385fb1f6307c8a95a",
-      "tls": {
-        "enabled": true,
-        "server_name": "vienna.allgoodvpn.su",
-        "insecure": false
-      }
-    },
-    {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 10 🔓2 - sub",
-      "server": "154.47.19.226",
-      "server_port": 11371,
+      "server": "95.177.87.46",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -113,8 +109,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 12 🔓2 - sub",
-      "server": "95.177.87.58",
-      "server_port": 1270,
+      "server": "154.47.19.45",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -139,8 +135,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 14 🔓2 - sub",
-      "server": "154.47.19.45",
-      "server_port": 11371,
+      "server": "95.177.87.58",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -150,8 +146,20 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇦🇹 奥地利 (Austria) 15 🔓2 - sub",
+      "server": "62.60.239.64",
+      "server_port": 8443,
+      "password": "0eb8aa8e7d845ff385fb1f6307c8a95a",
+      "tls": {
+        "enabled": true,
+        "server_name": "vienna.allgoodvpn.su",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 16 🔓2 - sub",
       "server": "95.177.87.46",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -181,7 +189,8 @@
         "🇦🇹 奥地利 (Austria) 12 🔓2 - sub",
         "🇦🇹 奥地利 (Austria) 13 🔓2 - sub",
         "🇦🇹 奥地利 (Austria) 14 🔓2 - sub",
-        "🇦🇹 奥地利 (Austria) 15 🔓2 - sub"
+        "🇦🇹 奥地利 (Austria) 15 🔓2 - sub",
+        "🇦🇹 奥地利 (Austria) 16 🔓2 - sub"
       ]
     },
     {
@@ -202,7 +211,8 @@
         "🇦🇹 奥地利 (Austria) 12 🔓2 - sub",
         "🇦🇹 奥地利 (Austria) 13 🔓2 - sub",
         "🇦🇹 奥地利 (Austria) 14 🔓2 - sub",
-        "🇦🇹 奥地利 (Austria) 15 🔓2 - sub"
+        "🇦🇹 奥地利 (Austria) 15 🔓2 - sub",
+        "🇦🇹 奥地利 (Austria) 16 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

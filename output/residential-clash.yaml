@@ -4,22 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) 🔓2 - sub
-  server: 104.21.1.78
-  port: 443
-  udp: true
-  type: vless
-  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
-  tls: true
-  servername: ld.235231.xyz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ld.235231.xyz
-- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) 🔓2 - sub
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -32,29 +17,17 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) 🔓2 - sub
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) 🔓2 - sub
-  - 🇬🇧 英国 (United Kingdom) 02 (家宽) 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) 🔓2 - sub
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) 🔓2 - sub
-  - 🇬🇧 英国 (United Kingdom) 02 (家宽) 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) 🔓2 - sub
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub
 rules:
 - MATCH,PROXIES
