@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 🔓2 - sub
-  server: 151.247.44.18
+  server: 151.247.44.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 🔓2 - sub
-  server: 151.247.44.9
+  server: 151.247.44.18
   port: 19999
   udp: true
   type: ss
@@ -30,21 +30,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 04 🔓2 - sub
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 05 🔓2 - sub
+- name: 🇭🇰 中国香港 (Hong Kong) 04 🔓2 - sub
   server: 151.247.44.7
   port: 52014
   udp: true
@@ -56,8 +43,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 06 🔓2 - sub
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 05 🔓2 - sub
   server: 151.247.44.8
   port: 1270
   udp: true
@@ -68,7 +55,31 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 06 🔓2 - sub
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 07 🔓2 - sub
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  servername: www.ebay.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   server: 151.247.44.17
   port: 1270
   udp: true
@@ -79,7 +90,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
+- name: 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
   server: 87.83.171.8
   port: 1270
   udp: true
@@ -90,8 +101,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
-  server: 185.14.47.138
+- name: 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
+  server: peaceful-lamprey.otter826.click
   port: 443
   udp: true
   type: trojan
@@ -112,6 +123,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -126,5 +138,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 07 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
 rules:
 - MATCH,PROXIES

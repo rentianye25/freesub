@@ -4,20 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 🔓2 - sub",
-      "server": "102.37.156.224",
+      "server": "187.55.160.118",
       "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aduB9HGxQHjA2SBMRjkHX6"
+      "uuid": "03d92e9d-fded-4cde-85a8-619bec6cfe1c",
+      "tls": {
+        "enabled": true,
+        "server_name": "quartz-nook.cdn.cachefleet.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "c8x3crmft37rre36"
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 02 🔓2 - sub",
-      "server": "102.133.165.160",
-      "server_port": 16233,
+      "server": "102.37.156.224",
+      "server_port": 443,
       "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
       "type": "selector",
