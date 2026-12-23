@@ -5,106 +5,106 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 🔓2 - sub
-  server: 202.50.253.63
-  port: 19999
+  server: 57.131.27.21
+  port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: itzvpn@321
 - name: 🇮🇹 意大利 (Italy) 02 🔓2 - sub
-  server: 202.50.253.54
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 03 🔓2 - sub
-  server: 202.50.253.18
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 04 🔓2 - sub
-  server: 202.50.253.36
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 05 🔓2 - sub
-  server: 202.50.253.45
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 06 🔓2 - sub
-  server: 202.50.253.29
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 07 🔓2 - sub
-  server: 202.50.253.119
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 08 🔓2 - sub
   server: 202.50.253.72
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 03 🔓2 - sub
+  server: 202.50.253.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 04 🔓2 - sub
+  server: 202.50.253.45
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 05 🔓2 - sub
+  server: 202.50.253.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 06 🔓2 - sub
+  server: 202.50.253.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 07 🔓2 - sub
+  server: 202.50.253.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 08 🔓2 - sub
+  server: 202.50.253.135
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 09 🔓2 - sub
-  server: 202.50.253.101
+  server: 202.50.253.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 10 🔓2 - sub
-  server: 202.50.253.27
+  server: 202.50.253.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 11 🔓2 - sub
-  server: 202.50.253.38
+  server: 202.50.253.137
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 12 🔓2 - sub
-  server: 202.50.253.99
+  server: 81.22.36.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 13 🔓2 - sub
-  server: 202.50.253.54
-  port: 2999
+  server: 202.50.253.128
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 14 🔓2 - sub
-  server: 202.50.253.144
-  port: 2999
+  server: 202.50.253.119
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 15 🔓2 - sub
-  server: 202.50.253.18
-  port: 19999
+  server: 202.50.253.54
+  port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
@@ -117,63 +117,63 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 17 🔓2 - sub
-  server: 185.164.175.81
+  server: 202.50.253.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 18 🔓2 - sub
-  server: 202.50.253.90
+  server: 202.50.253.38
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 19 🔓2 - sub
-  server: 81.22.36.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 20 🔓2 - sub
-  server: 202.50.253.108
+  server: 202.50.253.9
   port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 21 🔓2 - sub
-  server: 202.50.253.137
+- name: 🇮🇹 意大利 (Italy) 20 🔓2 - sub
+  server: 185.164.175.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 21 🔓2 - sub
+  server: 202.50.253.18
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 22 🔓2 - sub
-  server: 202.50.253.128
+  server: 202.50.253.99
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 23 🔓2 - sub
-  server: 57.131.27.21
-  port: 8388
+  server: 202.50.253.108
+  port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: itzvpn@321
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 24 🔓2 - sub
-  server: 202.50.253.81
+  server: 202.50.253.101
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 25 🔓2 - sub
-  server: 202.50.253.9
+  server: 202.50.253.36
   port: 2999
   udp: true
   type: ss
@@ -181,84 +181,54 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 26 🔓2 - sub
   server: 91.201.65.122
-  port: 9070
+  port: 9053
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: bf7v334KKDV3YDhH
+  password: SBM7R883jBmnqe6C
 - name: 🇮🇹 意大利 (Italy) 27 🔓2 - sub
-  server: 91.201.65.122
-  port: 9050
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: FG5ddLsMPbV5CutE
-- name: 🇮🇹 意大利 (Italy) 28 🔓2 - sub
-  server: 91.201.65.122
-  port: 9059
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 9XwYyZsK8SNzQDtY
-- name: 🇮🇹 意大利 (Italy) 29 🔓2 - sub
-  server: 202.50.253.133
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 30 🔓2 - sub
-  server: 91.201.65.122
-  port: 9065
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: PeHSHm5SqEjBuEXE
-- name: 🇮🇹 意大利 (Italy) 31 🔓2 - sub
-  server: 202.50.253.135
-  port: 2999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 32 🔓2 - sub
   server: 91.201.65.122
   port: 9097
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: Sn5B7jTqr76aCJT8
-- name: 🇮🇹 意大利 (Italy) 33 🔓2 - sub
-  server: 104.105.95.253
-  port: 52446
-  udp: true
-  type: hysteria2
-  password: 28b48446ccb714a831ed40b9dbd845e9
-  sni: api.push.apple.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 38db7215428a2328ac66f512b3782c7d
-- name: 🇮🇹 意大利 (Italy) 34 🔒 - sub
-  server: 91.201.65.122
-  port: 9053
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: SBM7R883jBmnqe6C
-- name: 🇮🇹 意大利 (Italy) 35 🔓2 - sub
+- name: 🇮🇹 意大利 (Italy) 28 🔓2 - sub
   server: 91.201.65.122
   port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: qYEN5HX4JKeVCdEC
-- name: 🇮🇹 意大利 (Italy) 36 🔓2 - sub
+- name: 🇮🇹 意大利 (Italy) 29 🔓2 - sub
+  server: 91.201.65.122
+  port: 9070
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: bf7v334KKDV3YDhH
+- name: 🇮🇹 意大利 (Italy) 30 🔓2 - sub
+  server: 91.201.65.122
+  port: 9074
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: p5wSkb2uM3pKSS3j
+- name: 🇮🇹 意大利 (Italy) 31 🔓2 - sub
+  server: 91.201.65.122
+  port: 9092
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: TyNkGmp9hs6eGpDK
+- name: 🇮🇹 意大利 (Italy) 32 🔓2 - sub
+  server: 202.50.253.144
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 33 🔓2 - sub
   server: 185.164.175.26
   port: 1270
   udp: true
@@ -269,8 +239,33 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 34 🔓2 - sub
+  server: 91.201.65.122
+  port: 9050
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FG5ddLsMPbV5CutE
+- name: 🇮🇹 意大利 (Italy) 35 🔓2 - sub
+  server: 185.164.175.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 36 🔓2 - sub
+  server: 149.22.91.238
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 37 🔓2 - sub
-  server: 202.50.253.106
+  server: 202.50.253.133
   port: 52014
   udp: true
   type: vless
@@ -283,12 +278,18 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇮🇹 意大利 (Italy) 38 🔓2 - sub
-  server: 91.201.65.122
-  port: 9074
+  server: 82.118.16.189
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p5wSkb2uM3pKSS3j
+  type: vless
+  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+    short-id: 1e9a49dd374c1191
+  servername: www.cloudflare.com
+  client-fingerprint: edge
 - name: 🇮🇹 意大利 (Italy) 39 🔓2 - sub
   server: 82.118.16.187
   port: 443
@@ -301,69 +302,58 @@ proxies:
     public-key: R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU
     short-id: cd6065902eea7a02
   servername: www.cloudflare.com
-  client-fingerprint: ios
+  client-fingerprint: chrome
 - name: 🇮🇹 意大利 (Italy) 40 🔓2 - sub
-  server: 91.201.65.122
-  port: 9092
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: TyNkGmp9hs6eGpDK
-- name: 🇮🇹 意大利 (Italy) 41 🔓2 - sub
-  server: 202.50.253.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 42 🔓2 - sub
-  server: 91.201.65.122
-  port: 9002
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
-- name: 🇮🇹 意大利 (Italy) 43 🔓2 - sub
-  server: 82.118.16.189
-  port: 443
+  server: 202.50.253.106
+  port: 52014
   udp: true
   type: vless
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 44 🔓2 - sub
-  server: 185.164.175.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇹 意大利 (Italy) 45 🔓1 - sub
-  server: 87191.sdwan.digitaldashcloud.com
-  port: 50175
-  udp: true
-  type: vless
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
-    short-id: 39f91686f6377b
-  servername: api.adidas.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: random
+- name: 🇮🇹 意大利 (Italy) 41 🔓2 - sub
+  server: 91.201.65.122
+  port: 9065
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: PeHSHm5SqEjBuEXE
+- name: 🇮🇹 意大利 (Italy) 42 🔓2 - sub
+  server: 149.22.91.238
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇹 意大利 (Italy) 43 🔓2 - sub
+  server: 149.22.91.238
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
+- name: 🇮🇹 意大利 (Italy) 44 🔓2 - sub
+  server: 91.201.65.122
+  port: 9059
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 9XwYyZsK8SNzQDtY
 proxy-groups:
 - name: PROXIES
   type: select
@@ -402,7 +392,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 31 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 32 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 33 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 34 🔒 - sub
+  - 🇮🇹 意大利 (Italy) 34 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 35 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 36 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 37 🔓2 - sub
@@ -413,7 +403,6 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 42 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 43 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 44 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 45 🔓1 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -452,7 +441,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 31 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 32 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 33 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 34 🔒 - sub
+  - 🇮🇹 意大利 (Italy) 34 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 35 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 36 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 37 🔓2 - sub
@@ -463,6 +452,5 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 42 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 43 🔓2 - sub
   - 🇮🇹 意大利 (Italy) 44 🔓2 - sub
-  - 🇮🇹 意大利 (Italy) 45 🔓1 - sub
 rules:
 - MATCH,PROXIES

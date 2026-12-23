@@ -62,6 +62,14 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 🔓2 - sub",
+      "server": "5.253.176.70",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -69,7 +77,8 @@
         "🇪🇪 爱沙尼亚 (Estonia) 01 🔓2 - sub",
         "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub",
         "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 04 🔓2 - sub"
+        "🇪🇪 爱沙尼亚 (Estonia) 04 🔓2 - sub",
+        "🇪🇪 爱沙尼亚 (Estonia) 05 🔓2 - sub"
       ]
     },
     {
@@ -79,7 +88,8 @@
         "🇪🇪 爱沙尼亚 (Estonia) 01 🔓2 - sub",
         "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub",
         "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 04 🔓2 - sub"
+        "🇪🇪 爱沙尼亚 (Estonia) 04 🔓2 - sub",
+        "🇪🇪 爱沙尼亚 (Estonia) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
