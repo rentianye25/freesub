@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -46,27 +46,13 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇯 TJ 04 🔓2 - sub",
-      "server": "186.241.190.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇯 TJ 01 🔓2 - sub",
         "🇹🇯 TJ 02 🔓2 - sub",
-        "🇹🇯 TJ 03 🔓2 - sub",
-        "🇹🇯 TJ 04 🔓2 - sub"
+        "🇹🇯 TJ 03 🔓2 - sub"
       ]
     },
     {
@@ -75,8 +61,7 @@
       "outbounds": [
         "🇹🇯 TJ 01 🔓2 - sub",
         "🇹🇯 TJ 02 🔓2 - sub",
-        "🇹🇯 TJ 03 🔓2 - sub",
-        "🇹🇯 TJ 04 🔓2 - sub"
+        "🇹🇯 TJ 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

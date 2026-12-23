@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -46,31 +46,13 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
-      "server": "185.135.86.175",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub",
-      "server": "185.135.86.175",
-      "server_port": 9034,
-      "method": "aes-256-cfb",
-      "password": "Yg4MbdXFQ9HFFVY6"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
         "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub"
       ]
     },
     {
@@ -79,9 +61,7 @@
       "outbounds": [
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
         "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

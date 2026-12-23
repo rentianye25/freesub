@@ -26,6 +26,25 @@ proxies:
     path: /hag
     headers:
       Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
+  server: sclass-01.catcat321.com
+  port: 20006
+  udp: true
+  type: trojan
+  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +52,8 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
+  - 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
+  - 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +61,7 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
+  - 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
+  - 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
 rules:
 - MATCH,PROXIES

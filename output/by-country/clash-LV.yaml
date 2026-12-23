@@ -23,7 +23,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub
   server: 87.82.206.15
   port: 11371
@@ -35,20 +35,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub
-  server: 185.135.86.175
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub
-  server: 185.135.86.175
-  port: 9034
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,8 +43,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub
-  - 🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub
-  - 🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,7 +51,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub
-  - 🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub
-  - 🇱🇻 拉脱维亚 (Latvia) 05 🔓2 - sub
 rules:
 - MATCH,PROXIES
