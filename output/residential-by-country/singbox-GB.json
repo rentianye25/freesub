@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓1 - sub",
       "server": "87.82.61.108",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -16,14 +16,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓1 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓1 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

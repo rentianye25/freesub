@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -35,6 +35,19 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
+      "server": "87.82.206.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
       "server": "87.82.206.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -46,13 +59,41 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 🔒 - sub",
+      "server": "185.135.86.175",
+      "server_port": 9007,
+      "method": "aes-256-cfb",
+      "password": "kSPmvwdFzGMMW5pY"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub",
+      "server": "185.135.86.175",
+      "server_port": 9033,
+      "method": "aes-256-cfb",
+      "password": "UTJA57ypk2XKQpnm"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub",
+      "server": "185.135.86.175",
+      "server_port": 9094,
+      "method": "aes-256-cfb",
+      "password": "rpgbNnU9rDDU4aWZ"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
         "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 05 🔒 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub"
       ]
     },
     {
@@ -61,7 +102,11 @@
       "outbounds": [
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
         "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 05 🔒 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 06 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 07 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

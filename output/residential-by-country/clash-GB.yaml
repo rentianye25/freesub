@@ -4,7 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub
+- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓1 - sub
   server: 87.82.61.108
   port: 19999
   udp: true
@@ -16,12 +16,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓1 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓2 - sub
+  - 🇬🇧 英国 (United Kingdom) 01 (家宽) 🔓1 - sub
 rules:
 - MATCH,PROXIES

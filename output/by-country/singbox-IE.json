@@ -12,8 +12,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub",
+      "server": "151.245.149.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
       "server": "149.34.243.244",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -25,50 +46,118 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
-      "server": "151.245.149.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
+      "server": "aws49-1d3e.ir-learn.com",
+      "server_port": 443,
+      "uuid": "576e7234-470e-4fef-b094-6d1ddad49d35",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "aws49-1d3e.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo"
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
-      "server": "151.245.149.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
+      "server": "aws14-9484.ir-learn.com",
+      "server_port": 443,
+      "uuid": "50a6b5fc-c9f5-47f3-a419-d5f130afc5d9",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "aws14-9484.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
         }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji"
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
-      "server": "151.245.149.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub",
+      "server": "aws4873-91dd.ir-learn.com",
+      "server_port": 443,
+      "uuid": "50dbb011-4bed-4354-b657-eb464aea0a05",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "aws4873-91dd.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub",
+      "server": "aws5.ir-learn.com",
+      "server_port": 443,
+      "uuid": "cf140a83-9a10-4ab8-bfd4-9742b9a449e4",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws5.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=65sef1es23f4ef1s6ef4se3f1se5f4s569663639526"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 08 🔓2 - sub",
+      "server": "aws50-3e74.ir-learn.com",
+      "server_port": 443,
+      "uuid": "23edfcca-b804-4fbf-a284-f54ca645192c",
+      "tls": {
+        "enabled": true,
+        "server_name": "aws50-3e74.ir-learn.com",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai"
       }
     },
     {
@@ -80,7 +169,10 @@
         "🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub"
+        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
+        "🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub",
+        "🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub",
+        "🇮🇪 爱尔兰 (Ireland) 08 🔓2 - sub"
       ]
     },
     {
@@ -91,7 +183,10 @@
         "🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub"
+        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
+        "🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub",
+        "🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub",
+        "🇮🇪 爱尔兰 (Ireland) 08 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
