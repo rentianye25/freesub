@@ -20,8 +20,21 @@
       "password": "oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w"
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -31,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -42,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -63,16 +76,11 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "tag": "🇫🇮 芬兰 (Finland) 06 🔓2 - sub",
+      "server": "dashboard.parsishop.top",
+      "server_port": 5390,
+      "uuid": "e6dc7f2b-cb9a-46bd-b710-e8b54469a8d5",
+      "security": "auto"
     },
     {
       "type": "selector",
@@ -83,7 +91,8 @@
         "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
+        "🇫🇮 芬兰 (Finland) 06 🔓2 - sub"
       ]
     },
     {
@@ -94,7 +103,8 @@
         "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
+        "🇫🇮 芬兰 (Finland) 06 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

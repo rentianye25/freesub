@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub",
+      "server": "95.134.118.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇰 斯里兰卡 (Sri Lanka) 02 🔓2 - sub",
       "server": "158.173.246.98",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -21,14 +29,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub"
+        "🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub",
+        "🇱🇰 斯里兰卡 (Sri Lanka) 02 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub"
+        "🇱🇰 斯里兰卡 (Sri Lanka) 01 🔓2 - sub",
+        "🇱🇰 斯里兰卡 (Sri Lanka) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
