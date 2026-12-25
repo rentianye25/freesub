@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub
-  server: 87.86.208.9
+  server: 87.86.208.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub
-  server: 87.86.208.18
+  server: 87.86.208.9
   port: 19999
   udp: true
   type: ss
@@ -20,25 +20,25 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub
   server: 195.238.126.20
+  port: 9078
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
+  server: 195.238.126.20
+  port: 9086
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub
+  server: 195.238.126.20
   port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: b8KkNDjEd5QqFyRm
-- name: 🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub
-  server: 195.238.126.20
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub
-  server: 195.238.126.84
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
 - name: 🇱🇹 立陶宛 (Lithuania) 06 🔓2 - sub
   server: 195.238.126.20
   port: 9008
@@ -48,40 +48,33 @@ proxies:
   password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub
   server: 195.238.126.20
-  port: 9086
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   server: 195.238.126.20
-  port: 9078
+  port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
+  password: UkXRsXvR6buDMG2Y
 - name: 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
   server: 195.238.126.20
   port: 9012
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 11 🔒 - sub
+- name: 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
   server: 195.238.126.20
-  port: 9011
+  port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub
+  password: Lp27rqyJq72bZsqX
+- name: 🇱🇹 立陶宛 (Lithuania) 11 🔓2 - sub
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -93,8 +86,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -105,14 +98,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub
-  server: 195.238.126.20
-  port: 9001
+- name: 🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub
+  server: 195.238.126.84
+  port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub
+  password: qYEN5HX4JKeVCdEC
+- name: 🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub
   server: app.streamru19.net
   port: 443
   udp: true
@@ -123,7 +116,20 @@ proxies:
   servername: app.streamru19.net
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 16 🔓1 - sub
+- name: 🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub
+  server: 84.32.215.100
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk
+    short-id: 4fa44664f6a566d3
+  servername: ltnew.aether-runet.top
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 16 🔓2 - sub
   server: 157.22.192.234
   port: 443
   udp: true
@@ -151,12 +157,12 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
-  - 🇱🇹 立陶宛 (Lithuania) 11 🔒 - sub
+  - 🇱🇹 立陶宛 (Lithuania) 11 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub
-  - 🇱🇹 立陶宛 (Lithuania) 16 🔓1 - sub
+  - 🇱🇹 立陶宛 (Lithuania) 16 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -172,11 +178,11 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub
-  - 🇱🇹 立陶宛 (Lithuania) 11 🔒 - sub
+  - 🇱🇹 立陶宛 (Lithuania) 11 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub
   - 🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub
-  - 🇱🇹 立陶宛 (Lithuania) 16 🔓1 - sub
+  - 🇱🇹 立陶宛 (Lithuania) 16 🔓2 - sub
 rules:
 - MATCH,PROXIES

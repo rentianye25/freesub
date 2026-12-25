@@ -5,40 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
-  server: 119.59.98.52
-  port: 443
-  udp: true
-  type: vless
-  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-  tls: true
-  reality-opts:
-    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
-    short-id: a6d88500078b6e0e
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
-  server: 13.249.74.88
-  port: 80
-  udp: true
-  type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -49,6 +15,17 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
+  server: 13.249.74.88
+  port: 80
+  udp: true
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -56,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
-  - 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
-  - 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 🔓2 - sub
   - 🇹🇭 泰国 (Thailand) 02 🔓2 - sub
-  - 🇹🇭 泰国 (Thailand) 03 🔓2 - sub
-  - 🇹🇭 泰国 (Thailand) 04 🔓2 - sub
 rules:
 - MATCH,PROXIES

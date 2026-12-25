@@ -4,13 +4,13 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 🔒 - sub
+- name: 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   server: 217.30.10.44
-  port: 9099
+  port: 9052
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   server: 217.30.10.44
   port: 9006
@@ -20,18 +20,18 @@ proxies:
   password: FAdUvMJUq5vDgKEq
 - name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
   server: 217.30.10.44
-  port: 9042
+  port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
+  password: tkhHVxxfM2QErBWe
 - name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
   server: 217.30.10.44
-  port: 9052
+  port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
+  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 05 🔓2 - sub
   server: 217.30.10.44
   port: 9063
@@ -41,26 +41,40 @@ proxies:
   password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 06 🔓2 - sub
   server: 217.30.10.44
-  port: 9062
+  port: 9042
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
+  password: S7KwUu7yBy58S3Ga
 - name: 🇵🇱 波兰 (Poland) 07 🔓2 - sub
+  server: 217.30.10.44
+  port: 9095
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: N7j3pdTYkKmsy8CR
+- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
   server: 217.30.10.44
   port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 08 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 09 🔓2 - sub
   server: 178.95.224.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇱 波兰 (Poland) 09 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+  server: 217.30.10.44
+  port: 9099
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -71,7 +85,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 10 🔓2 - sub
+- name: 🇵🇱 波兰 (Poland) 12 🔓2 - sub
+  server: 178.95.224.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 13 🔓2 - sub
   server: 178.95.224.7
   port: 52014
   udp: true
@@ -84,33 +109,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 11 🔓2 - sub
-  server: 178.95.224.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 12 🔓2 - sub
-  server: 138.124.245.12
+- name: 🇵🇱 波兰 (Poland) 14 🔓2 - sub
+  server: 82.118.22.161
   port: 443
   udp: true
   type: vless
-  uuid: 91a4cc43-7cf6-40cc-8756-0b796394b14c
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  flow: xtls-rprx-vision
   tls: true
-  servername: gw-nl.bruhvpn.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /bruh-vpn-pl
-    headers:
-      Host: gw-nl.bruhvpn.ru
-- name: 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: fa3ea655619a3e78
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 (Poland) 15 🔓2 - sub
   server: app-sh-1.worlds-aii-agents.com
   port: 443
   udp: true
@@ -128,7 +140,7 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 🔒 - sub
+  - 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 03 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 04 🔓2 - sub
@@ -141,12 +153,14 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 14 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 15 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 🔒 - sub
+  - 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 03 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 04 🔓2 - sub
@@ -159,5 +173,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 11 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 12 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 13 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 14 🔓2 - sub
+  - 🇵🇱 波兰 (Poland) 15 🔓2 - sub
 rules:
 - MATCH,PROXIES

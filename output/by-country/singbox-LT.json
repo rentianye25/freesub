@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 🔓2 - sub",
-      "server": "87.86.208.9",
+      "server": "87.86.208.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 🔓2 - sub",
-      "server": "87.86.208.18",
+      "server": "87.86.208.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -23,25 +23,25 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9002,
+      "server_port": 9078,
       "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "password": "JCJpbRbQZNw9XFZG"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 04 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9068,
+      "server_port": 9086,
       "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 05 🔓2 - sub",
-      "server": "195.238.126.84",
-      "server_port": 9039,
+      "server": "195.238.126.20",
+      "server_port": 9002,
       "method": "aes-256-cfb",
-      "password": "qYEN5HX4JKeVCdEC"
+      "password": "b8KkNDjEd5QqFyRm"
     },
     {
       "type": "shadowsocks",
@@ -55,29 +55,21 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 07 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9086,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9078,
+      "server_port": 9001,
       "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
+      "password": "UkXRsXvR6buDMG2Y"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub",
-      "server": "195.238.126.20",
-      "server_port": 9045,
-      "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub",
       "server": "195.238.126.20",
       "server_port": 9012,
       "method": "aes-256-cfb",
@@ -85,15 +77,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 11 🔒 - sub",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub",
       "server": "195.238.126.20",
-      "server_port": 9011,
+      "server_port": 9045,
       "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
+      "password": "Lp27rqyJq72bZsqX"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 11 🔓2 - sub",
       "server": "87.86.208.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -103,7 +95,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -114,7 +106,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub",
       "server": "87.86.208.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -127,15 +119,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub",
-      "server": "195.238.126.20",
-      "server_port": 9001,
+      "tag": "🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub",
+      "server": "195.238.126.84",
+      "server_port": 9039,
       "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
+      "password": "qYEN5HX4JKeVCdEC"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub",
       "server": "app.streamru19.net",
       "server_port": 443,
       "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
@@ -152,7 +144,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 16 🔓1 - sub",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub",
+      "server": "84.32.215.100",
+      "server_port": 443,
+      "uuid": "7914b0c4-dbef-437c-8034-13f45ea204ea",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ltnew.aether-runet.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 16 🔓2 - sub",
       "server": "157.22.192.234",
       "server_port": 443,
       "uuid": "d96d4e3a-a2ff-4f63-979e-632b79d16fcb",
@@ -186,12 +199,12 @@
         "🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub",
-        "🇱🇹 立陶宛 (Lithuania) 11 🔒 - sub",
+        "🇱🇹 立陶宛 (Lithuania) 11 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub",
-        "🇱🇹 立陶宛 (Lithuania) 16 🔓1 - sub"
+        "🇱🇹 立陶宛 (Lithuania) 16 🔓2 - sub"
       ]
     },
     {
@@ -208,12 +221,12 @@
         "🇱🇹 立陶宛 (Lithuania) 08 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 09 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 10 🔓2 - sub",
-        "🇱🇹 立陶宛 (Lithuania) 11 🔒 - sub",
+        "🇱🇹 立陶宛 (Lithuania) 11 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 12 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 13 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 14 🔓2 - sub",
         "🇱🇹 立陶宛 (Lithuania) 15 🔓2 - sub",
-        "🇱🇹 立陶宛 (Lithuania) 16 🔓1 - sub"
+        "🇱🇹 立陶宛 (Lithuania) 16 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -13,7 +13,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
       "server": "65.109.214.14",
       "server_port": 3036,
       "method": "chacha20-ietf-poly1305",
@@ -21,7 +29,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
       "server": "107.149.35.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -30,27 +38,6 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-      "server": "107.149.35.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
       }
     },
     {
@@ -65,7 +52,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
@@ -75,24 +62,15 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 06 🔓2 - sub",
-      "server": "dashboard.parsishop.top",
-      "server_port": 5390,
-      "uuid": "e6dc7f2b-cb9a-46bd-b710-e8b54469a8d5",
-      "security": "auto"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
+        "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 06 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
       ]
     },
     {
@@ -100,11 +78,10 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
+        "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 06 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

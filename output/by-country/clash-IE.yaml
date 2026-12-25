@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 🔓2 - sub
-  server: 151.245.149.18
+  server: 151.245.149.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub
-  server: 151.245.149.9
+  server: 151.245.149.18
   port: 19999
   udp: true
   type: ss
@@ -30,16 +30,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub
-  server: 151.245.149.15
-  port: 11371
+  server: aws23-5f99.ir-learn.com
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   tls: true
-  servername: xmfhlpy.com
+  servername: aws23-5f99.ir-learn.com
   skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
 - name: 🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub
   server: aws50-3e74.ir-learn.com
   port: 443
@@ -54,30 +56,6 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai
 - name: 🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub
-  server: 151.245.149.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub
-  server: aws14-9484.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 50a6b5fc-c9f5-47f3-a419-d5f130afc5d9
-  tls: true
-  servername: aws14-9484.ir-learn.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=y9vfh21uzkfvkfxtlfcss1mluazir9oayifp75107obquqkjrtf9zgz3m4h97dji
-- name: 🇮🇪 爱尔兰 (Ireland) 08 🔓2 - sub
   server: aws4873-91dd.ir-learn.com
   port: 443
   udp: true
@@ -90,7 +68,7 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx
-- name: 🇮🇪 爱尔兰 (Ireland) 09 🔓2 - sub
+- name: 🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub
   server: aws49-1d3e.ir-learn.com
   port: 443
   udp: true
@@ -115,8 +93,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub
-  - 🇮🇪 爱尔兰 (Ireland) 08 🔓2 - sub
-  - 🇮🇪 爱尔兰 (Ireland) 09 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -129,7 +105,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub
-  - 🇮🇪 爱尔兰 (Ireland) 08 🔓2 - sub
-  - 🇮🇪 爱尔兰 (Ireland) 09 🔓2 - sub
 rules:
 - MATCH,PROXIES

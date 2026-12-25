@@ -5,7 +5,7 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇱 以色列 (Israel) 01 🔓2 - sub",
+      "tag": "🇮🇱 以色列 (Israel) 01 🔓1 - sub",
       "server": "185.95.231.156",
       "server_port": 443,
       "uuid": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
@@ -37,7 +37,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇱 以色列 (Israel) 01 🔓2 - sub",
+        "🇮🇱 以色列 (Israel) 01 🔓1 - sub",
         "🇮🇱 以色列 (Israel) 02 🔓2 - sub"
       ]
     },
@@ -45,7 +45,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇱 以色列 (Israel) 01 🔓2 - sub",
+        "🇮🇱 以色列 (Israel) 01 🔓1 - sub",
         "🇮🇱 以色列 (Israel) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
