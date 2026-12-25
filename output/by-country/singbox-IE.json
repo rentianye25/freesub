@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇪 爱尔兰 (Ireland) 01 🔓2 - sub",
-      "server": "151.245.149.9",
+      "server": "151.245.149.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub",
-      "server": "151.245.149.18",
+      "server": "151.245.149.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,6 +22,19 @@
     {
       "type": "vmess",
       "tag": "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
+      "server": "151.245.149.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
       "server": "149.34.243.244",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -34,7 +47,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
       "server": "aws23-5f99.ir-learn.com",
       "server_port": 443,
       "uuid": "8ebb90ec-bc3e-4a67-b230-040cb9fd2229",
@@ -56,75 +69,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
-      "server": "aws50-3e74.ir-learn.com",
-      "server_port": 443,
-      "uuid": "23edfcca-b804-4fbf-a284-f54ca645192c",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws50-3e74.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=pk3lsvv98szjmzteqek4smpkdb6eghc3t74daurnxvxymmwud6aktlnsaictobai"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub",
-      "server": "aws4873-91dd.ir-learn.com",
-      "server_port": 443,
-      "uuid": "50dbb011-4bed-4354-b657-eb464aea0a05",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws4873-91dd.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=qsjvsuzh7tr36o8vl73a4fd8s5el137j6j78n5e04ii7rkfuzq68npefs7w12gzx"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub",
-      "server": "aws49-1d3e.ir-learn.com",
-      "server_port": 443,
-      "uuid": "576e7234-470e-4fef-b094-6d1ddad49d35",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws49-1d3e.ir-learn.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/Cpanel/Api/Logs/key=a6v18wfw23q4e7e60juzjt2nhfqre1mh0ak05aw5egfkeezk1p598t4orqyylbyo"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -133,9 +77,7 @@
         "🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub"
+        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub"
       ]
     },
     {
@@ -146,9 +88,7 @@
         "🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub",
         "🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 06 🔓2 - sub",
-        "🇮🇪 爱尔兰 (Ireland) 07 🔓2 - sub"
+        "🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

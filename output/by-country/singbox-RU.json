@@ -4,64 +4,33 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
-      "server": "222.167.237.12",
-      "server_port": 443,
-      "uuid": "e4fbe023-396f-4a12-aee7-7ebe84d7dac8",
-      "tls": {
-        "enabled": true,
-        "server_name": "tansy-crest.cdn.cachefleet.com",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "3fa1cdac1830d911"
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o="
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub",
-      "server": "194.26.229.207",
-      "server_port": 2200,
-      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
-      "transport": {
-        "type": "ws",
-        "path": "/v1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub",
-      "server": "168.113.187.116",
-      "server_port": 443,
-      "uuid": "ecf65acd-ea72-0002-be5f-cd23afb2722f",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
-        "server_name": "files.vpvi.store",
+        "server_name": "xinnusvpn.duckdns.org",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
         }
       }
     },
@@ -71,9 +40,7 @@
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub",
-        "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub"
+        "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub"
       ]
     },
     {
@@ -81,9 +48,7 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub",
-        "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub"
+        "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,45 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
-  server: 222.167.237.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: e4fbe023-396f-4a12-aee7-7ebe84d7dac8
-  tls: true
-  servername: tansy-crest.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
-- name: 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
-- name: 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
-  server: 194.26.229.207
-  port: 2200
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
+  server: xinnusvpn.duckdns.org
+  port: 8443
   udp: true
   type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xinnusvpn.duckdns.org
+  skip-cert-verify: false
+  client-fingerprint: ios
   network: ws
   ws-opts:
-    path: /v1
-- name: 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  server: 168.113.187.116
-  port: 443
-  udp: true
-  type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: files.vpvi.store
-  skip-cert-verify: false
-  client-fingerprint: edge
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
-  - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
-  - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
 rules:
 - MATCH,PROXIES

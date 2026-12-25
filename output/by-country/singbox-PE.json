@@ -20,12 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇵🇪 秘鲁 (Peru) 03 🔓2 - sub",
+      "server": "79.127.176.65",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇵🇪 秘鲁 (Peru) 01 🔓2 - sub",
-        "🇵🇪 秘鲁 (Peru) 02 🔓2 - sub"
+        "🇵🇪 秘鲁 (Peru) 02 🔓2 - sub",
+        "🇵🇪 秘鲁 (Peru) 03 🔓2 - sub"
       ]
     },
     {
@@ -33,7 +42,8 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇪 秘鲁 (Peru) 01 🔓2 - sub",
-        "🇵🇪 秘鲁 (Peru) 02 🔓2 - sub"
+        "🇵🇪 秘鲁 (Peru) 02 🔓2 - sub",
+        "🇵🇪 秘鲁 (Peru) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

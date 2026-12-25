@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 🔓2 - sub
-  server: 87.83.171.18
+  server: 151.247.44.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 02 🔓2 - sub
-  server: 151.247.44.9
+  server: 87.83.171.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 03 🔓2 - sub
-  server: 151.247.44.18
+  server: 151.247.44.9
   port: 19999
   udp: true
   type: ss
@@ -39,20 +39,17 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 05 🔓2 - sub
-  server: 151.247.44.16
-  port: 52014
+  server: 152.32.254.68
+  port: 5010
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 152.32.254.68
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 - name: 🇭🇰 中国香港 (Hong Kong) 06 🔓2 - sub
-  server: 151.247.44.7
+  server: 151.247.44.16
   port: 52014
   udp: true
   type: vless
@@ -65,17 +62,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇭🇰 中国香港 (Hong Kong) 07 🔓2 - sub
-  server: 87.83.171.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   server: 151.247.44.17
   port: 1270
   udp: true
@@ -86,7 +72,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
+- name: 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   server: 151.247.44.8
   port: 1270
   udp: true
@@ -97,16 +83,56 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
-  server: 152.32.254.68
-  port: 5010
+- name: 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
+  server: 151.247.44.7
+  port: 52014
   udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: 152.32.254.68
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
+  server: 87.83.171.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 11 🔓2 - sub
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 12 🔓2 - sub
+  server: 162.159.152.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  tls: true
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,6 +148,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 11 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 12 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -137,5 +165,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 08 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 09 🔓2 - sub
   - 🇭🇰 中国香港 (Hong Kong) 10 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 11 🔓2 - sub
+  - 🇭🇰 中国香港 (Hong Kong) 12 🔓2 - sub
 rules:
 - MATCH,PROXIES
