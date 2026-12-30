@@ -35,20 +35,6 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 03 🔓2 - sub",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "4dad12f6-2e17-4578-90d0-2111db0f9404",
-      "transport": {
-        "type": "ws",
-        "path": "/pro",
-        "headers": {
-          "Host": "d3m1rd0rqz4xie.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 04 🔓2 - sub",
       "server": "119.59.98.52",
       "server_port": 443,
       "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63",
@@ -73,8 +59,7 @@
         "auto",
         "🇹🇭 泰国 (Thailand) 01 🔓2 - sub",
         "🇹🇭 泰国 (Thailand) 02 🔓2 - sub",
-        "🇹🇭 泰国 (Thailand) 03 🔓2 - sub",
-        "🇹🇭 泰国 (Thailand) 04 🔓2 - sub"
+        "🇹🇭 泰国 (Thailand) 03 🔓2 - sub"
       ]
     },
     {
@@ -83,8 +68,7 @@
       "outbounds": [
         "🇹🇭 泰国 (Thailand) 01 🔓2 - sub",
         "🇹🇭 泰国 (Thailand) 02 🔓2 - sub",
-        "🇹🇭 泰国 (Thailand) 03 🔓2 - sub",
-        "🇹🇭 泰国 (Thailand) 04 🔓2 - sub"
+        "🇹🇭 泰国 (Thailand) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

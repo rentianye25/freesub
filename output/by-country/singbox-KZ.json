@@ -13,7 +13,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓1 - sub",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔒 - sub",
       "server": "38.107.234.57",
       "server_port": 80,
       "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
@@ -27,28 +27,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 🔓1 - sub",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓1 - sub",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 🔓1 - sub"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔒 - sub"
       ]
     },
     {
@@ -56,8 +40,7 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓1 - sub",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 🔓1 - sub"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔒 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

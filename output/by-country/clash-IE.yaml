@@ -33,19 +33,6 @@ proxies:
     headers:
       Host: aws95-03d6.ir-learn.com
 - name: 🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub
-  server: 149.33.28.231
-  port: 443
-  udp: true
-  type: vless
-  uuid: c2b8afb8-4421-4dd6-acc4-4000d6a9378d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: eySQ9gQm-PivYVMlgvYkU46HSN4wBIGlbaEjh9RI9TU
-    short-id: 6a6680c01e3f601a
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub
   server: 34.255.236.200
   port: 443
   udp: true
@@ -67,7 +54,6 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub
-  - 🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,6 +63,5 @@ proxy-groups:
   - 🇮🇪 爱尔兰 (Ireland) 02 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 03 🔓2 - sub
   - 🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub
-  - 🇮🇪 爱尔兰 (Ireland) 05 🔓2 - sub
 rules:
 - MATCH,PROXIES

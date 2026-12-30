@@ -6,57 +6,31 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   server: 217.30.10.44
-  port: 9052
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
-- name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
-  server: 217.30.10.44
   port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 (Poland) 02 🔓2 - sub
+  server: 217.30.10.44
+  port: 9052
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: jt2ekBNc9HuVtm2a
 - name: 🇵🇱 波兰 (Poland) 03 🔓2 - sub
-  server: 151.115.90.48
-  port: 7298
+  server: 177.202.71.170
+  port: 443
   udp: true
   type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  servername: velitkm.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 04 🔓2 - sub
-  server: 151.115.89.182
-  port: 6679
-  udp: true
-  type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  servername: utks.nl
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 05 🔓2 - sub
-  server: 151.115.88.57
-  port: 6613
-  udp: true
-  type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  servername: consequaturvk.biz
-  client-fingerprint: chrome
+    public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+    short-id: 58b281371fb21d07
+  servername: plcdn-a1.msemse.ru
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,8 +39,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 03 🔓2 - sub
-  - 🇵🇱 波兰 (Poland) 04 🔓2 - sub
-  - 🇵🇱 波兰 (Poland) 05 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,7 +47,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 01 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 02 🔓2 - sub
   - 🇵🇱 波兰 (Poland) 03 🔓2 - sub
-  - 🇵🇱 波兰 (Poland) 04 🔓2 - sub
-  - 🇵🇱 波兰 (Poland) 05 🔓2 - sub
 rules:
 - MATCH,PROXIES
