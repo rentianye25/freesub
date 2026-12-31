@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 🔓2 - sub
-  server: 103.227.210.196
-  port: 443
-  udp: true
-  type: vless
-  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
-    short-id: 8a3e55808583dedd
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 02 🔓2 - sub
   server: 217.217.250.170
   port: 443
   udp: true
@@ -36,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇳 印度 (India) 01 🔓2 - sub
-  - 🇮🇳 印度 (India) 02 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇳 印度 (India) 01 🔓2 - sub
-  - 🇮🇳 印度 (India) 02 🔓2 - sub
 rules:
 - MATCH,PROXIES

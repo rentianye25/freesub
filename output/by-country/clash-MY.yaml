@@ -12,6 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub
+  server: 209.92.170.222
+  port: 443
+  udp: true
+  type: vless
+  uuid: ed7aa612-07d5-42e6-b578-c229aac1585c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw
+    short-id: 5bd51b0f5942e2ed
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub
   server: 152.233.3.33
   port: 1270
   udp: true
@@ -29,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇲🇾 马来西亚 (Malaysia) 01 🔓2 - sub
   - 🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub
+  - 🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇲🇾 马来西亚 (Malaysia) 01 🔓2 - sub
   - 🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub
+  - 🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub
 rules:
 - MATCH,PROXIES

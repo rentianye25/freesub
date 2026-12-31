@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 01 🔓2 - sub",
-      "server": "185.231.233.146",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub",
+      "tag": "🇵🇹 葡萄牙 (Portugal) 01 🔓2 - sub",
       "server": "188.241.16.211",
       "server_port": 443,
       "uuid": "9e5ca10a-8a82-4479-80de-c4f6045ff888",
@@ -33,17 +25,12 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 03 🔓2 - sub",
+      "type": "shadowsocks",
+      "tag": "🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub",
       "server": "185.231.233.146",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -51,8 +38,7 @@
       "outbounds": [
         "auto",
         "🇵🇹 葡萄牙 (Portugal) 01 🔓2 - sub",
-        "🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub",
-        "🇵🇹 葡萄牙 (Portugal) 03 🔓2 - sub"
+        "🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub"
       ]
     },
     {
@@ -60,8 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇵🇹 葡萄牙 (Portugal) 01 🔓2 - sub",
-        "🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub",
-        "🇵🇹 葡萄牙 (Portugal) 03 🔓2 - sub"
+        "🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

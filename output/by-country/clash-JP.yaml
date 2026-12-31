@@ -5,54 +5,77 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 🔓2 - sub
+  server: 8.216.3.83
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 02 🔓2 - sub
+  server: 116.206.92.180
+  port: 443
+  udp: true
+  type: vmess
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+- name: 🇯🇵 日本 (Japan) 03 🔓2 - sub
   server: 163.8.44.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 02 🔓2 - sub
-  server: 8.211.175.236
-  port: 8443
+- name: 🇯🇵 日本 (Japan) 04 🔓2 - sub
+  server: jp.sth-outline.giize.com
+  port: 1081
   udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: off%2cjp%2cjp
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 03 🔓2 - sub
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: zfIzZ8ra2qDXGu9LthR1uA
+- name: 🇯🇵 日本 (Japan) 05 🔓2 - sub
+  server: 82.47.148.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 06 🔓2 - sub
+  server: 8.209.221.183
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 07 🔓2 - sub
+  server: 82.47.148.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 08 🔓2 - sub
   server: 163.8.44.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 04 🔓2 - sub
-  server: 129.225.216.246
-  port: 2053
+- name: 🇯🇵 日本 (Japan) 09 🔓2 - sub
+  server: 149.88.103.207
+  port: 19999
   udp: true
-  type: vless
-  uuid: bbeb1d86-f4a6-46c3-adcb-e67290d95ad7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM
-    short-id: 4cec9735d61bb53e
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 05 🔓2 - sub
-  server: 158.101.151.157
-  port: 443
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 10 🔓2 - sub
+  server: 82.47.148.27
+  port: 19999
   udp: true
-  type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: 684c7531e599dec0
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 06 🔓2 - sub
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵 日本 (Japan) 11 🔓2 - sub
   server: 38.207.136.179
   port: 443
   udp: true
@@ -64,63 +87,10 @@ proxies:
     public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
     short-id: e60808a5876b245d
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 07 🔓2 - sub
-  server: 140.245.91.236
-  port: 52923
-  udp: true
-  type: vless
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇯🇵 日本 (Japan) 08 🔓2 - sub
-  server: 163.8.44.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇯🇵 日本 (Japan) 09 🔓2 - sub
-  server: 178.157.60.192
-  port: 8446
-  udp: true
-  type: trojan
-  password: XRFfRVHwDS9knO5G
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 10 🔓2 - sub
-  server: 116.206.93.33
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: 9b395e284c122848
-  servername: www.apple.com
   client-fingerprint: safari
-- name: 🇯🇵 日本 (Japan) 11 🔓2 - sub
-  server: 177.3.88.104
-  port: 46977
-  udp: true
-  type: vless
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-  servername: www.amazon.com
-  client-fingerprint: firefox
 - name: 🇯🇵 日本 (Japan) 12 🔓2 - sub
-  server: 163.8.44.8
-  port: 1270
+  server: 82.47.148.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -130,7 +100,16 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇯🇵 日本 (Japan) 13 🔓2 - sub
-  server: 31.76.91.98
+  server: 140.245.91.236
+  port: 52923
+  udp: true
+  type: vless
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇯🇵 日本 (Japan) 14 🔓2 - sub
+  server: fuji.etherhub.cc
   port: 443
   udp: true
   type: vless
@@ -141,20 +120,80 @@ proxies:
     public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
     short-id: bd6f67b6b2152b45
   servername: fuji.etherhub.cc
-  client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 14 🔓2 - sub
-  server: 82.41.50.104
-  port: 20057
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 15 🔓2 - sub
+  server: 82.47.148.16
+  port: 52014
   udp: true
   type: vless
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-    short-id: 46e3b75cd192562a
-  servername: aws.amazon.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  server: 82.47.148.25
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇯🇵 日本 (Japan) 15 🔓2 - sub
+- name: 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  server: 82.47.148.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 18 🔓2 - sub
+  server: 82.47.148.26
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 19 🔓2 - sub
+  server: node2.565651.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 20 🔓2 - sub
+  server: 82.47.148.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 21 🔓2 - sub
   server: 96.62.214.20
   port: 443
   udp: true
@@ -167,6 +206,112 @@ proxies:
     short-id: 4c9c63a5f4c30175
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 22 🔓2 - sub
+  server: 82.47.148.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 23 🔓2 - sub
+  server: 82.47.148.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 24 🔓2 - sub
+  server: node2.565651.xyz
+  port: 22
+  udp: true
+  type: vless
+  uuid: 5fdf9447-06e8-46a9-9cd2-67e949f32f17
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: 814461672b42cf54
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 25 🔓2 - sub
+  server: 116.206.93.33
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇯🇵 日本 (Japan) 26 🔓2 - sub
+  server: 163.8.44.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 27 🔓2 - sub
+  server: 82.41.50.104
+  port: 20057
+  udp: true
+  type: vless
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  tls: true
+  reality-opts:
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: 46e3b75cd192562a
+  servername: aws.amazon.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 28 🔓2 - sub
+  server: 82.47.148.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇯🇵 日本 (Japan) 29 🔓2 - sub
+  server: 82.47.148.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇯🇵 日本 (Japan) 30 🔓2 - sub
+  server: 163.8.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -187,6 +332,21 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 13 🔓2 - sub
   - 🇯🇵 日本 (Japan) 14 🔓2 - sub
   - 🇯🇵 日本 (Japan) 15 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 18 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 19 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 20 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 21 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 22 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 23 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 24 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 25 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 26 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 27 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 28 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 29 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 30 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -207,5 +367,20 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 13 🔓2 - sub
   - 🇯🇵 日本 (Japan) 14 🔓2 - sub
   - 🇯🇵 日本 (Japan) 15 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 16 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 17 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 18 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 19 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 20 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 21 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 22 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 23 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 24 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 25 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 26 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 27 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 28 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 29 🔓2 - sub
+  - 🇯🇵 日本 (Japan) 30 🔓2 - sub
 rules:
 - MATCH,PROXIES

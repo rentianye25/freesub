@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 01 🔓2 - sub",
-      "server": "45.159.13.18",
+      "server": "151.247.88.72",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 02 🔓2 - sub",
-      "server": "151.247.88.81",
+      "server": "151.247.88.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 03 🔓2 - sub",
-      "server": "62.93.166.143",
+      "server": "151.247.88.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,7 +30,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 04 🔓2 - sub",
-      "server": "138.199.55.248",
+      "server": "62.93.166.143",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -38,7 +38,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 05 🔓2 - sub",
-      "server": "151.247.88.36",
+      "server": "151.247.88.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -46,7 +46,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 06 🔓2 - sub",
-      "server": "151.247.88.63",
+      "server": "151.247.88.90",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,7 +62,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 08 🔓2 - sub",
-      "server": "151.247.88.90",
+      "server": "45.159.13.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -70,7 +70,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 09 🔓2 - sub",
-      "server": "151.247.88.72",
+      "server": "151.247.88.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -78,7 +78,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 10 🔓2 - sub",
-      "server": "151.247.88.9",
+      "server": "151.247.88.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -88,7 +88,7 @@
       "tag": "🇸🇪 瑞典 (Sweden) 11 🔓2 - sub",
       "server": "136.148.172.228",
       "server_port": 443,
-      "uuid": "64f59576-d568-4ef5-a041-83aad7f48f99",
+      "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
       "tls": {
         "enabled": true,
         "server_name": "a17658g.se5.h1clayd.shop",
@@ -110,26 +110,52 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇪 瑞典 (Sweden) 12 🔓2 - sub",
-      "server": "151.247.88.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇪 瑞典 (Sweden) 13 🔓2 - sub",
       "server": "45.159.13.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 13 🔓2 - sub",
+      "server": "144.31.179.119",
+      "server_port": 443,
+      "uuid": "f1922178-9f16-4084-ba86-a4c36831e439",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.orechkin.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk",
+          "short_id": "a010989006a71b7d"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 14 🔓2 - sub",
-      "server": "151.247.88.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "edge.dzen-se-1.com",
+      "server_port": 443,
+      "uuid": "f10742d5-8660-44aa-a5db-2074c03be851",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge.dzen-se-1.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg",
+          "short_id": "19aa22f681923dc8"
+        }
+      }
     },
     {
       "type": "vless",
@@ -152,6 +178,14 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇸🇪 瑞典 (Sweden) 16 🔓2 - sub",
+      "server": "151.247.88.63",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -170,7 +204,8 @@
         "🇸🇪 瑞典 (Sweden) 12 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 13 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 14 🔓2 - sub",
-        "🇸🇪 瑞典 (Sweden) 15 🔓2 - sub"
+        "🇸🇪 瑞典 (Sweden) 15 🔓2 - sub",
+        "🇸🇪 瑞典 (Sweden) 16 🔓2 - sub"
       ]
     },
     {
@@ -191,7 +226,8 @@
         "🇸🇪 瑞典 (Sweden) 12 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 13 🔓2 - sub",
         "🇸🇪 瑞典 (Sweden) 14 🔓2 - sub",
-        "🇸🇪 瑞典 (Sweden) 15 🔓2 - sub"
+        "🇸🇪 瑞典 (Sweden) 15 🔓2 - sub",
+        "🇸🇪 瑞典 (Sweden) 16 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

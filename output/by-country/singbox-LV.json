@@ -14,48 +14,6 @@
     {
       "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-      "server": "195.123.208.230",
-      "server_port": 443,
-      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
-          "short_id": "0487227ce0c90d69"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
-      "server": "46.28.64.160",
-      "server_port": 443,
-      "uuid": "351955cd-fcd8-437a-85fa-1e8f223aa662",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UdORWupnFMb9iXNe961xx4QrCuVwuEg9XCkLOE5eRSg",
-          "short_id": "532e18d89700dc9b"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub",
       "server": "31.76.104.19",
       "server_port": 2083,
       "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed",
@@ -65,7 +23,7 @@
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -79,9 +37,7 @@
       "outbounds": [
         "auto",
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub"
       ]
     },
     {
@@ -89,9 +45,7 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 04 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

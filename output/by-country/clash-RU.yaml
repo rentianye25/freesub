@@ -17,8 +17,8 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: HQW9+LRPACRMivwHJBH1voKp59L5IyIHjY7tKvupBYQ=
-- name: 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
   server: russia-tcp.h1.vpnprime.ru
   port: 443
   udp: true
@@ -39,11 +39,27 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
+  client-fingerprint: ios
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
+- name: 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
+  server: cdn.playremote.stream
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: cdn.playremote.stream
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,8 +67,9 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
   - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -60,7 +77,8 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
   - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
+  - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
 rules:
 - MATCH,PROXIES

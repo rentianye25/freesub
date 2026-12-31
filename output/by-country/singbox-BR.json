@@ -6,38 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 01 🔓2 - sub",
-      "server": "151.244.213.63",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 02 🔓2 - sub",
-      "server": "151.244.213.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 03 🔓2 - sub",
-      "server": "151.244.213.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 04 🔓2 - sub",
-      "server": "151.244.213.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 05 🔓2 - sub",
       "server": "151.244.213.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -45,7 +13,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 06 🔓2 - sub",
+      "tag": "🇧🇷 巴西 (Brazil) 02 🔓2 - sub",
+      "server": "151.244.213.63",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 03 🔓2 - sub",
       "server": "151.244.213.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -53,8 +29,32 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 07 🔓2 - sub",
+      "tag": "🇧🇷 巴西 (Brazil) 04 🔓2 - sub",
       "server": "151.244.213.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 05 🔓2 - sub",
+      "server": "151.244.213.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 06 🔓2 - sub",
+      "server": "151.244.213.9",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 07 🔓2 - sub",
+      "server": "151.244.213.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -71,7 +71,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -81,25 +81,12 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 09 🔓2 - sub",
-      "server": "151.244.213.34",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
+      "server": "103.88.232.253",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
@@ -125,7 +112,7 @@
     {
       "type": "vless",
       "tag": "🇧🇷 巴西 (Brazil) 11 🔓2 - sub",
-      "server": "151.244.213.25",
+      "server": "151.244.213.52",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -134,7 +121,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -146,48 +133,6 @@
     {
       "type": "vless",
       "tag": "🇧🇷 巴西 (Brazil) 12 🔓2 - sub",
-      "server": "151.244.213.61",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 13 🔓2 - sub",
-      "server": "151.244.213.52",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 14 🔓2 - sub",
       "server": "151.244.213.43",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -208,29 +153,29 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 15 🔓2 - sub",
-      "server": "140.99.164.184",
-      "server_port": 443,
-      "uuid": "0a769f28-2789-49bf-97ce-e7d6bb736577",
+      "tag": "🇧🇷 巴西 (Brazil) 13 🔓2 - sub",
+      "server": "151.244.213.61",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8",
-          "short_id": "d99d912db48510d1"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 16 🔓2 - sub",
-      "server": "151.244.213.62",
+      "tag": "🇧🇷 巴西 (Brazil) 14 🔓2 - sub",
+      "server": "103.14.27.207",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -241,21 +186,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 17 🔓2 - sub",
-      "server": "151.244.213.42",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 18 🔓2 - sub",
+      "tag": "🇧🇷 巴西 (Brazil) 15 🔓2 - sub",
       "server": "151.243.137.69",
       "server_port": 443,
       "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
@@ -275,8 +207,50 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇧🇷 巴西 (Brazil) 16 🔓2 - sub",
+      "server": "151.244.213.25",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇷 巴西 (Brazil) 17 🔓2 - sub",
+      "server": "151.244.213.34",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇧🇷 巴西 (Brazil) 19 🔓2 - sub",
+      "tag": "🇧🇷 巴西 (Brazil) 18 🔓2 - sub",
       "server": "103.88.232.253",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -309,8 +283,7 @@
         "🇧🇷 巴西 (Brazil) 15 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 16 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 17 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 18 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 19 🔓2 - sub"
+        "🇧🇷 巴西 (Brazil) 18 🔓2 - sub"
       ]
     },
     {
@@ -334,8 +307,7 @@
         "🇧🇷 巴西 (Brazil) 15 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 16 🔓2 - sub",
         "🇧🇷 巴西 (Brazil) 17 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 18 🔓2 - sub",
-        "🇧🇷 巴西 (Brazil) 19 🔓2 - sub"
+        "🇧🇷 巴西 (Brazil) 18 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,13 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 🔓2 - sub
-  server: 136.176.200.18
+  server: 136.176.200.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub
+  server: 136.176.200.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   server: 136.176.200.17
   port: 1270
   udp: true
@@ -22,8 +29,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
-  server: 136.176.200.15
+- name: 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
+  server: 136.176.200.6
   port: 11371
   udp: true
   type: vmess
@@ -33,7 +40,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
+- name: 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
   server: 35.236.181.93
   port: 443
   udp: true
@@ -46,7 +53,20 @@ proxies:
     short-id: af7c64
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 05 🔓1 - sub
+- name: 🇹🇼 中国台湾 (Taiwan) 06 🔓2 - sub
+  server: 136.176.200.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇹🇼 中国台湾 (Taiwan) 07 🔓2 - sub
   server: 130.94.36.68
   port: 443
   udp: true
@@ -68,7 +88,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 05 🔓1 - sub
+  - 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
+  - 🇹🇼 中国台湾 (Taiwan) 06 🔓2 - sub
+  - 🇹🇼 中国台湾 (Taiwan) 07 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,6 +100,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 05 🔓1 - sub
+  - 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
+  - 🇹🇼 中国台湾 (Taiwan) 06 🔓2 - sub
+  - 🇹🇼 中国台湾 (Taiwan) 07 🔓2 - sub
 rules:
 - MATCH,PROXIES
