@@ -29,7 +29,7 @@ proxies:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
     short-id: ec25ece1e3a2ca63
   servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: firefox
+  client-fingerprint: edge
 - name: 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
   server: xinnusvpn.duckdns.org
   port: 8443

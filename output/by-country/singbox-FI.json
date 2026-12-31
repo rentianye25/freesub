@@ -12,29 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
-    },
-    {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
-      "server": "107.149.35.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
       "server": "107.149.35.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,7 +26,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
       "server": "107.149.35.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -59,8 +38,21 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
+      "server": "107.149.35.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 06 🔓2 - sub",
+      "tag": "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
       "server": "s.vnexjet.ir",
       "server_port": 9443,
       "uuid": "VnexVpn",
@@ -80,11 +72,10 @@
       "outbounds": [
         "auto",
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
+        "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 06 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
       ]
     },
     {
@@ -92,11 +83,10 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 02 🔓1 - sub",
+        "🇫🇮 芬兰 (Finland) 02 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 03 🔓2 - sub",
         "🇫🇮 芬兰 (Finland) 04 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub",
-        "🇫🇮 芬兰 (Finland) 06 🔓2 - sub"
+        "🇫🇮 芬兰 (Finland) 05 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -20,34 +20,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub",
-      "server": "germanyhetz.onlineblog.ir",
-      "server_port": 443,
-      "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
-      "tls": {
-        "enabled": true,
-        "server_name": "germanyhetz.onlineblog.ir",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/",
-        "host": "germanyhetz.onlineblog.ir"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇪 爱沙尼亚 (Estonia) 01 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub"
+        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub"
       ]
     },
     {
@@ -55,8 +33,7 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇪 爱沙尼亚 (Estonia) 01 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub"
+        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇭 BH 01 🔓2 - sub
-  server: 38.54.2.249
+- name: 🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub
+  server: 84.75.64.134
   port: 443
   udp: true
   type: vless
-  uuid: 0c2f6be2-2152-412f-8919-fb6d5ebecb33
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI
-    short-id: 77c67b671efb02c2
-  servername: www.ubuntu.com
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇭 BH 01 🔓2 - sub
+  - 🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇭 BH 01 🔓2 - sub
+  - 🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub
 rules:
 - MATCH,PROXIES
