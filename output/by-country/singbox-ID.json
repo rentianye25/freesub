@@ -12,18 +12,32 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "hysteria2",
+      "tag": "🇮🇩 印尼 (Indonesia) 02 🔓2 - sub",
+      "server": "172.235.244.154",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "tls": {
+        "enabled": true,
+        "server_name": "ja.freeguard.org",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub"
+        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub",
+        "🇮🇩 印尼 (Indonesia) 02 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub"
+        "🇮🇩 印尼 (Indonesia) 01 🔓2 - sub",
+        "🇮🇩 印尼 (Indonesia) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -11,7 +11,7 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔒 - sub
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓2 - sub
   server: 38.107.234.57
   port: 80
   udp: true
@@ -23,20 +23,37 @@ proxies:
   ws-opts:
     path: /vmess/
     headers:
-      Host: viber.com
+      Host: 3h-kazakhstan1.09vpn.com
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 🔓1 - sub
+  server: 38.107.234.57
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔒 - sub
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓2 - sub
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 🔓1 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 🔓2 - sub
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔒 - sub
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 🔓2 - sub
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 🔓1 - sub
 rules:
 - MATCH,PROXIES
