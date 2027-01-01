@@ -4,8 +4,29 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 01 🔓2 - sub",
+      "server": "43.202.192.75",
+      "server_port": 443,
+      "uuid": "09c7dca9-db0c-47ab-b653-f7aae52ec890",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ",
+          "short_id": "5de9fa4747c27016"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 02 🔓2 - sub",
       "server": "132.226.226.189",
       "server_port": 50160,
       "password": "1671a252e2a97dc2bda4e515475931da",
@@ -20,14 +41,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 🔓2 - sub"
+        "🇰🇷 韩国 (South Korea) 01 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 02 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 🔓2 - sub"
+        "🇰🇷 韩国 (South Korea) 01 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 02 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,14 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
-- name: 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
-  server: russia-tcp.h1.vpnprime.ru
+  server: 94.228.173.228
   port: 443
   udp: true
   type: vless
@@ -29,7 +22,14 @@ proxies:
     public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
     short-id: ec25ece1e3a2ca63
   servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: edge
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
 - name: 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
   server: xinnusvpn.duckdns.org
   port: 8443
@@ -39,27 +39,12 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
-  server: cdn.playremote.stream
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.playremote.stream
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,9 +52,8 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
+  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,8 +61,7 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub
+  - 🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub
   - 🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub
-  - 🇷🇺 俄罗斯 (Russia) 05 🔒 - sub
 rules:
 - MATCH,PROXIES

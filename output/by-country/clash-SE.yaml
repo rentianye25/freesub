@@ -5,76 +5,96 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 🔓2 - sub
-  server: 151.247.88.72
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 02 🔓2 - sub
-  server: 151.247.88.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
-  server: 151.247.88.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 04 🔓2 - sub
   server: 62.93.166.143
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
-  server: 151.247.88.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
-  server: 151.247.88.90
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
-  server: 151.247.88.45
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 08 🔓2 - sub
-  server: 45.159.13.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
-  server: 151.247.88.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 10 🔓2 - sub
+- name: 🇸🇪 瑞典 (Sweden) 02 🔓2 - sub
   server: 151.247.88.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
+  server: 151.247.88.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 04 🔓1 - sub
+  server: 151.247.88.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
+  server: 151.247.88.72
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
+  server: 151.247.88.63
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
+  server: 151.247.88.90
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 08 🔓2 - sub
+  server: 151.247.88.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 09 🔓2 - sub
+  server: 45.159.13.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 10 🔓2 - sub
+  server: 151.247.88.27
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 11 🔓2 - sub
+  server: 151.247.88.45
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
+  server: 144.31.179.119
+  port: 443
+  udp: true
+  type: vless
+  uuid: f1922178-9f16-4084-ba86-a4c36831e439
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
+    short-id: a010989006a71b7d
+  servername: api.orechkin.store
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 13 🔓2 - sub
   server: 136.148.172.228
   port: 443
   udp: true
@@ -89,40 +109,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 85238ecc0656
-- name: 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
-  server: 45.159.13.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 13 🔓2 - sub
-  server: 144.31.179.119
-  port: 443
-  udp: true
-  type: vless
-  uuid: f1922178-9f16-4084-ba86-a4c36831e439
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk
-    short-id: a010989006a71b7d
-  servername: api.orechkin.store
-  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 14 🔓2 - sub
-  server: edge.dzen-se-1.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: f10742d5-8660-44aa-a5db-2074c03be851
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 9F7JxyyP-TNLt0dY2xOB0_34I8W0xXIpFY7rZ7-L0Gg
-    short-id: 19aa22f681923dc8
-  servername: edge.dzen-se-1.com
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 15 🔓2 - sub
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -135,13 +122,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 16 🔓2 - sub
-  server: 151.247.88.63
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -150,7 +130,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 02 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 04 🔓2 - sub
+  - 🇸🇪 瑞典 (Sweden) 04 🔓1 - sub
   - 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
@@ -161,8 +141,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 13 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 14 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 15 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 16 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -171,7 +149,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 01 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 02 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 03 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 04 🔓2 - sub
+  - 🇸🇪 瑞典 (Sweden) 04 🔓1 - sub
   - 🇸🇪 瑞典 (Sweden) 05 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 06 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 07 🔓2 - sub
@@ -182,7 +160,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 12 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 13 🔓2 - sub
   - 🇸🇪 瑞典 (Sweden) 14 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 15 🔓2 - sub
-  - 🇸🇪 瑞典 (Sweden) 16 🔓2 - sub
 rules:
 - MATCH,PROXIES

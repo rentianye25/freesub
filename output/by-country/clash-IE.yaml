@@ -32,7 +32,7 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 (Ireland) 04 🔓2 - sub
-  server: 151.245.149.8
+  server: 151.245.149.17
   port: 1270
   udp: true
   type: vmess
