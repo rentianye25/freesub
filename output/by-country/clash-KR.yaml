@@ -5,39 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 (South Korea) 01 🔓2 - sub
-  server: 43.202.192.75
-  port: 443
+  server: 141.164.34.105
+  port: 8443
   udp: true
   type: vless
-  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ
-    short-id: 5de9fa4747c27016
-  servername: www.microsoft.com
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: adfstat.yandex.ru
   client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 02 🔓2 - sub
-  server: 132.226.226.189
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1671a252e2a97dc2bda4e515475931da
-  sni: www.bing.com,kr,kr
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇰🇷 韩国 (South Korea) 01 🔓2 - sub
-  - 🇰🇷 韩国 (South Korea) 02 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇷 韩国 (South Korea) 01 🔓2 - sub
-  - 🇰🇷 韩国 (South Korea) 02 🔓2 - sub
 rules:
 - MATCH,PROXIES

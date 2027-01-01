@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 01 🔓2 - sub",
-      "server": "178.83.209.117",
+      "server": "178.83.209.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 02 🔓2 - sub",
-      "server": "178.83.209.81",
+      "server": "82.153.233.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 03 🔓2 - sub",
-      "server": "178.94.213.18",
+      "server": "178.83.209.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,7 +30,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 04 🔓2 - sub",
-      "server": "82.153.233.81",
+      "server": "178.83.209.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -38,7 +38,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 05 🔓2 - sub",
-      "server": "178.83.209.135",
+      "server": "178.83.209.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -46,7 +46,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 06 🔓2 - sub",
-      "server": "82.153.233.63",
+      "server": "178.83.209.126",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -54,7 +54,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 07 🔓2 - sub",
-      "server": "82.153.233.27",
+      "server": "178.83.209.162",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -62,7 +62,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 08 🔓2 - sub",
-      "server": "82.153.233.45",
+      "server": "178.94.213.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -70,7 +70,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 09 🔓2 - sub",
-      "server": "79.127.184.89",
+      "server": "178.83.209.72",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -78,7 +78,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 10 🔓2 - sub",
-      "server": "79.127.184.78",
+      "server": "178.83.209.171",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -86,7 +86,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 11 🔓2 - sub",
-      "server": "178.94.213.9",
+      "server": "178.83.209.117",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -102,22 +102,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 13 🔓2 - sub",
-      "server": "79.127.184.76",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 14 🔓2 - sub",
-      "server": "149.50.214.5",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 15 🔓2 - sub",
       "server": "82.153.233.72",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -125,23 +109,23 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 14 🔓2 - sub",
+      "server": "79.127.184.76",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 15 🔓2 - sub",
+      "server": "178.83.209.135",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 16 🔓2 - sub",
-      "server": "178.83.209.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 17 🔓2 - sub",
-      "server": "178.83.209.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 18 🔓2 - sub",
       "server": "82.153.233.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -149,8 +133,24 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 17 🔓2 - sub",
+      "server": "79.127.184.89",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 18 🔓2 - sub",
+      "server": "79.127.184.78",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 19 🔓2 - sub",
-      "server": "178.83.209.171",
+      "server": "82.153.233.63",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -158,14 +158,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 20 🔓2 - sub",
-      "server": "178.83.209.162",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 21 🔓2 - sub",
       "server": "208.69.78.133",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -173,8 +165,16 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 21 🔓2 - sub",
+      "server": "149.50.214.5",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 22 🔓2 - sub",
-      "server": "82.153.233.54",
+      "server": "82.153.233.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -182,30 +182,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 23 🔓2 - sub",
-      "server": "178.83.209.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 24 🔓2 - sub",
-      "server": "178.83.209.90",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 25 🔓2 - sub",
-      "server": "178.83.209.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇭 瑞士 (Switzerland) 26 🔓2 - sub",
       "server": "79.127.184.90",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -213,8 +189,32 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 24 🔓2 - sub",
+      "server": "178.94.213.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 25 🔓2 - sub",
+      "server": "178.83.209.36",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇭 瑞士 (Switzerland) 26 🔓2 - sub",
+      "server": "178.83.209.90",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 27 🔓2 - sub",
-      "server": "178.83.209.126",
+      "server": "82.153.233.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -230,26 +230,43 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 29 🔓2 - sub",
-      "server": "178.83.209.45",
+      "server": "178.83.209.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇨🇭 瑞士 (Switzerland) 30 🔓2 - sub",
-      "server": "140.238.213.114",
-      "server_port": 50160,
-      "password": "84a506ca5aca505696a454d828420b3f",
+      "server": "82.153.233.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇭 瑞士 (Switzerland) 31 🔓1 - sub",
+      "server": "45.90.59.15",
+      "server_port": 443,
+      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.bing.com",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY",
+          "short_id": "19253fae84102271"
+        }
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇨🇭 瑞士 (Switzerland) 31 🔓2 - sub",
+      "tag": "🇨🇭 瑞士 (Switzerland) 32 🔓2 - sub",
       "server": "152.67.75.161",
       "server_port": 443,
       "password": "3a702d4d1de4949005d8431220e040fb",
@@ -265,7 +282,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇨🇭 瑞士 (Switzerland) 32 🔓2 - sub",
+      "tag": "🇨🇭 瑞士 (Switzerland) 33 🔓2 - sub",
       "server": "178.83.209.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -274,6 +291,18 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇭 瑞士 (Switzerland) 34 🔓2 - sub",
+      "server": "140.238.213.114",
+      "server_port": 50160,
+      "password": "84a506ca5aca505696a454d828420b3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "140.238.213.114",
+        "insecure": true
       }
     },
     {
@@ -311,8 +340,10 @@
         "🇨🇭 瑞士 (Switzerland) 28 🔓2 - sub",
         "🇨🇭 瑞士 (Switzerland) 29 🔓2 - sub",
         "🇨🇭 瑞士 (Switzerland) 30 🔓2 - sub",
-        "🇨🇭 瑞士 (Switzerland) 31 🔓2 - sub",
-        "🇨🇭 瑞士 (Switzerland) 32 🔓2 - sub"
+        "🇨🇭 瑞士 (Switzerland) 31 🔓1 - sub",
+        "🇨🇭 瑞士 (Switzerland) 32 🔓2 - sub",
+        "🇨🇭 瑞士 (Switzerland) 33 🔓2 - sub",
+        "🇨🇭 瑞士 (Switzerland) 34 🔓2 - sub"
       ]
     },
     {
@@ -349,8 +380,10 @@
         "🇨🇭 瑞士 (Switzerland) 28 🔓2 - sub",
         "🇨🇭 瑞士 (Switzerland) 29 🔓2 - sub",
         "🇨🇭 瑞士 (Switzerland) 30 🔓2 - sub",
-        "🇨🇭 瑞士 (Switzerland) 31 🔓2 - sub",
-        "🇨🇭 瑞士 (Switzerland) 32 🔓2 - sub"
+        "🇨🇭 瑞士 (Switzerland) 31 🔓1 - sub",
+        "🇨🇭 瑞士 (Switzerland) 32 🔓2 - sub",
+        "🇨🇭 瑞士 (Switzerland) 33 🔓2 - sub",
+        "🇨🇭 瑞士 (Switzerland) 34 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

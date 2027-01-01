@@ -12,9 +12,17 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
-      "server": "94.228.173.228",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub",
+      "server": "russia-tcp.h1.vpnprime.ru",
       "server_port": 443,
       "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
       "tls": {
@@ -22,7 +30,7 @@
         "server_name": "90ac46t.msk1.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
@@ -30,14 +38,6 @@
           "short_id": "ec25ece1e3a2ca63"
         }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
     },
     {
       "type": "vless",
@@ -69,7 +69,7 @@
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
         "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub",
+        "🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub",
         "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub"
       ]
     },
@@ -79,7 +79,7 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 🔓2 - sub",
         "🇷🇺 俄罗斯 (Russia) 02 🔓2 - sub",
-        "🇷🇺 俄罗斯 (Russia) 03 🔓2 - sub",
+        "🇷🇺 俄罗斯 (Russia) 03 🔓1 - sub",
         "🇷🇺 俄罗斯 (Russia) 04 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"

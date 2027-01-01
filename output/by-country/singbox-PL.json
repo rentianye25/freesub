@@ -29,7 +29,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
+      "tag": "🇵🇱 波兰 (Poland) 04 🔓1 - sub",
+      "server": "82.118.22.161",
+      "server_port": 443,
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
       "server": "82.22.40.107",
       "server_port": 443,
       "uuid": "06285b43-b428-4512-9e49-715154406d4a",
@@ -50,7 +71,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
+      "tag": "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
+      "server": "151.115.90.68",
+      "server_port": 9193,
+      "uuid": "859b7d71-a9fc-4234-8e03-42eb876a170a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "perferendisfh.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM",
+          "short_id": "8c01e365"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 07 🔓2 - sub",
       "server": "178.20.46.61",
       "server_port": 2053,
       "uuid": "ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426",
@@ -77,8 +119,10 @@
         "🇵🇱 波兰 (Poland) 01 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 02 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 03 🔓2 - sub",
-        "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
-        "🇵🇱 波兰 (Poland) 05 🔓2 - sub"
+        "🇵🇱 波兰 (Poland) 04 🔓1 - sub",
+        "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
+        "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
+        "🇵🇱 波兰 (Poland) 07 🔓2 - sub"
       ]
     },
     {
@@ -88,8 +132,10 @@
         "🇵🇱 波兰 (Poland) 01 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 02 🔓2 - sub",
         "🇵🇱 波兰 (Poland) 03 🔓2 - sub",
-        "🇵🇱 波兰 (Poland) 04 🔓2 - sub",
-        "🇵🇱 波兰 (Poland) 05 🔓2 - sub"
+        "🇵🇱 波兰 (Poland) 04 🔓1 - sub",
+        "🇵🇱 波兰 (Poland) 05 🔓2 - sub",
+        "🇵🇱 波兰 (Poland) 06 🔓2 - sub",
+        "🇵🇱 波兰 (Poland) 07 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

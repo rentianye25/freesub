@@ -4,54 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 01 🔓2 - sub",
-      "server": "188.114.99.0",
-      "server_port": 443,
-      "uuid": "474562b1-efd0-48db-a751-fb34d034da5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "c882303c.fortitude.ccwu.cc",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "c882303c.fortitude.ccwu.cc"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 🔓2 - sub",
       "server": "152.233.3.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "trojan",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub",
-      "server": "47.250.84.25",
-      "server_port": 443,
-      "password": "5931134d1cde66bf83a54acdfebe7ab2",
-      "tls": {
-        "enabled": true,
-        "server_name": "47.250.84.25",
-        "insecure": true
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 04 🔓2 - sub",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub",
       "server": "152.233.3.33",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -64,7 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 05 🔓2 - sub",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub",
       "server": "209.92.170.222",
       "server_port": 443,
       "uuid": "ed7aa612-07d5-42e6-b578-c229aac1585c",
@@ -90,9 +52,7 @@
         "auto",
         "🇲🇾 马来西亚 (Malaysia) 01 🔓2 - sub",
         "🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub",
-        "🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub",
-        "🇲🇾 马来西亚 (Malaysia) 04 🔓2 - sub",
-        "🇲🇾 马来西亚 (Malaysia) 05 🔓2 - sub"
+        "🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub"
       ]
     },
     {
@@ -101,9 +61,7 @@
       "outbounds": [
         "🇲🇾 马来西亚 (Malaysia) 01 🔓2 - sub",
         "🇲🇾 马来西亚 (Malaysia) 02 🔓2 - sub",
-        "🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub",
-        "🇲🇾 马来西亚 (Malaysia) 04 🔓2 - sub",
-        "🇲🇾 马来西亚 (Malaysia) 05 🔓2 - sub"
+        "🇲🇾 马来西亚 (Malaysia) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
