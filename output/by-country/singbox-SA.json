@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇭🇺 匈牙利 (Hungary) 01 🔓2 - sub",
-      "server": "87.229.35.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tag": "🇸🇦 沙特 (Saudi Arabia) 01 🔓2 - sub",
+      "server": "130.94.120.81",
+      "server_port": 443,
+      "uuid": "02889acc-ec94-4529-bb57-1ea9c0c82d92",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w",
+          "short_id": "bab903504066c4ca"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇺 匈牙利 (Hungary) 01 🔓2 - sub"
+        "🇸🇦 沙特 (Saudi Arabia) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇺 匈牙利 (Hungary) 01 🔓2 - sub"
+        "🇸🇦 沙特 (Saudi Arabia) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

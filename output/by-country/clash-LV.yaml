@@ -12,18 +12,16 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub
-  server: 31.76.104.19
-  port: 2083
+  server: 87.82.206.15
+  port: 11371
   udp: true
-  type: vless
-  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: onecloudstream.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vless-ws
 proxy-groups:
 - name: PROXIES
   type: select

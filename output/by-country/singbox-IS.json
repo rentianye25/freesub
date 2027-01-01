@@ -20,12 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇮🇸 冰岛 (Iceland) 03 🔓2 - sub",
+      "server": "45.133.192.254",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇸 冰岛 (Iceland) 01 🔓2 - sub",
-        "🇮🇸 冰岛 (Iceland) 02 🔓2 - sub"
+        "🇮🇸 冰岛 (Iceland) 02 🔓2 - sub",
+        "🇮🇸 冰岛 (Iceland) 03 🔓2 - sub"
       ]
     },
     {
@@ -33,7 +42,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇸 冰岛 (Iceland) 01 🔓2 - sub",
-        "🇮🇸 冰岛 (Iceland) 02 🔓2 - sub"
+        "🇮🇸 冰岛 (Iceland) 02 🔓2 - sub",
+        "🇮🇸 冰岛 (Iceland) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

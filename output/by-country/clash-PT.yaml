@@ -11,32 +11,17 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub
-  server: 188.241.16.211
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9e5ca10a-8a82-4479-80de-c4f6045ff888
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LlFiL8hk33yWWUgW_mTrTizRE4VD4TQV8sKuRXiIYB4
-    short-id: 737ab3e088bc33c4
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇵🇹 葡萄牙 (Portugal) 01 🔓2 - sub
-  - 🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇹 葡萄牙 (Portugal) 01 🔓2 - sub
-  - 🇵🇹 葡萄牙 (Portugal) 02 🔓2 - sub
 rules:
 - MATCH,PROXIES

@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) 🔓2 - sub",
-      "server": "209.9.201.184",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub",
+      "server": "156.238.231.248",
       "server_port": 443,
-      "uuid": "6fd67056-b936-4e7c-bf43-fc4b69c965d8",
+      "uuid": "7ce6f3d9-7925-4f73-a955-1c8237132a10",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fastcdn.hoyoverse.com",
+        "server_name": "www.adobe.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A",
-          "short_id": "e9d638b375f67e5b"
+          "public_key": "x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw",
+          "short_id": "b6ef5cbb70fb4d13"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) 🔓2 - sub"
+        "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) 🔓2 - sub"
+        "🇸🇨 塞舌尔 (Seychelles) 01 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

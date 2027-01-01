@@ -12,23 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
-      "server": "31.76.104.19",
-      "server_port": 2083,
-      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed",
+      "server": "87.82.206.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "onecloudstream.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {

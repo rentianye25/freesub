@@ -12,30 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub
-  server: 136.176.200.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
-  server: 35.236.181.93
-  port: 443
-  udp: true
-  type: vless
-  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
-    short-id: af7c64
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
   server: 136.176.200.15
   port: 11371
   udp: true
@@ -46,7 +22,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
+- name: 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
+  server: 136.176.200.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
   server: 130.94.36.68
   port: 443
   udp: true
@@ -68,7 +55,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,6 +64,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 03 🔓2 - sub
   - 🇹🇼 中国台湾 (Taiwan) 04 🔓2 - sub
-  - 🇹🇼 中国台湾 (Taiwan) 05 🔓2 - sub
 rules:
 - MATCH,PROXIES
