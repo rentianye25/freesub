@@ -22,6 +22,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub
+  server: lv.bloody-vpn.fun
+  port: 443
+  udp: true
+  type: trojan
+  password: YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm
+  sni: lv.bloody-vpn.fun
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: reserve
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub
+  - 🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub
   - 🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub
+  - 🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub
 rules:
 - MATCH,PROXIES

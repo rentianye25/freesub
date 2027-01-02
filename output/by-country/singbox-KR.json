@@ -12,8 +12,75 @@
       "security": "auto"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 02 🔓2 - sub",
+      "server": "49.254.204.134",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 03 🔓2 - sub",
+      "server": "49.254.204.133",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 04 🔓2 - sub",
+      "server": "140.238.2.81",
+      "server_port": 39892,
+      "uuid": "2f05e358-0758-45ef-98c0-23e975ad2c46",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
+        "headers": {
+          "Host": "www.bing.com"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 (South Korea) 05 🔓2 - sub",
+      "server": "132.145.80.230",
+      "server_port": 80,
+      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/cctv13.m3u8",
+        "headers": {
+          "Host": "kr02.a0a.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 06 🔓2 - sub",
+      "server": "72.155.88.50",
+      "server_port": 443,
+      "uuid": "679ac476-f488-4491-983e-c916c0972bbc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "s0MV-5CfLpqjx0-lGaYOuLZYoUDIX1RPsOfu2ieHuk4",
+          "short_id": "b78b992ea8516674"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 07 🔓2 - sub",
       "server": "152.70.237.123",
       "server_port": 2083,
       "uuid": "bb102209-6292-9dd3-573c-c32970a3a585",
@@ -33,50 +100,34 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 03 🔓2 - sub",
-      "server": "140.238.2.81",
-      "server_port": 39892,
-      "uuid": "2f05e358-0758-45ef-98c0-23e975ad2c46",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 08 🔓2 - sub",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
       "transport": {
         "type": "ws",
-        "path": "/2f05e358-0758-45ef-98c0-23e975ad2c46-vm",
+        "path": "/",
         "headers": {
-          "Host": "www.bing.com"
+          "Host": "152.69.226.63"
         }
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 04 🔓2 - sub",
-      "server": "152.69.231.175",
+      "tag": "🇰🇷 韩国 (South Korea) 09 🔓2 - sub",
+      "server": "132.226.226.189",
       "server_port": 50160,
-      "password": "1beb216e3f60aea9555dae60d219a5ca",
+      "password": "1671a252e2a97dc2bda4e515475931da",
       "tls": {
         "enabled": true,
-        "server_name": "152.69.231.175",
+        "server_name": "132.226.226.189",
         "insecure": true
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 05 🔓1 - sub",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/cctv13.m3u8",
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        }
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 06 🔓2 - sub",
+      "tag": "🇰🇷 韩国 (South Korea) 10 🔓1 - sub",
       "server": "108.165.140.148",
       "server_port": 8443,
       "uuid": "e7765aef-85f4-4462-a599-a07bbe3919b5",
@@ -104,8 +155,12 @@
         "🇰🇷 韩国 (South Korea) 02 🔓2 - sub",
         "🇰🇷 韩国 (South Korea) 03 🔓2 - sub",
         "🇰🇷 韩国 (South Korea) 04 🔓2 - sub",
-        "🇰🇷 韩国 (South Korea) 05 🔓1 - sub",
-        "🇰🇷 韩国 (South Korea) 06 🔓2 - sub"
+        "🇰🇷 韩国 (South Korea) 05 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 06 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 07 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 08 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 09 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 10 🔓1 - sub"
       ]
     },
     {
@@ -116,8 +171,12 @@
         "🇰🇷 韩国 (South Korea) 02 🔓2 - sub",
         "🇰🇷 韩国 (South Korea) 03 🔓2 - sub",
         "🇰🇷 韩国 (South Korea) 04 🔓2 - sub",
-        "🇰🇷 韩国 (South Korea) 05 🔓1 - sub",
-        "🇰🇷 韩国 (South Korea) 06 🔓2 - sub"
+        "🇰🇷 韩国 (South Korea) 05 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 06 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 07 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 08 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 09 🔓2 - sub",
+        "🇰🇷 韩国 (South Korea) 10 🔓1 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -20,12 +20,34 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub",
+      "server": "141.0.187.119",
+      "server_port": 443,
+      "uuid": "491819d4-486e-4f7f-83d5-d3b7e3824186",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "grafana.wetkiss.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
+          "short_id": "d27809ab7c93561d"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇪🇪 爱沙尼亚 (Estonia) 01 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub"
+        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub",
+        "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub"
       ]
     },
     {
@@ -33,7 +55,8 @@
       "tag": "auto",
       "outbounds": [
         "🇪🇪 爱沙尼亚 (Estonia) 01 🔓2 - sub",
-        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub"
+        "🇪🇪 爱沙尼亚 (Estonia) 02 🔓2 - sub",
+        "🇪🇪 爱沙尼亚 (Estonia) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

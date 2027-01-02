@@ -25,12 +25,36 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub",
+      "server": "lv.bloody-vpn.fun",
+      "server_port": 443,
+      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
+      "tls": {
+        "enabled": true,
+        "server_name": "lv.bloody-vpn.fun",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "reserve"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub"
       ]
     },
     {
@@ -38,7 +62,8 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇻 拉脱维亚 (Latvia) 01 🔓2 - sub",
-        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub"
+        "🇱🇻 拉脱维亚 (Latvia) 02 🔓2 - sub",
+        "🇱🇻 拉脱维亚 (Latvia) 03 🔓2 - sub"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
